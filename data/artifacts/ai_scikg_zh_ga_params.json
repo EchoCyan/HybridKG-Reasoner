@@ -1,0 +1,174 @@
+{
+  "best_params": {
+    "w_hop": 0.1268,
+    "w_rel": 0.6967,
+    "w_heur": 0.6335,
+    "c_puct": 1.8265,
+    "alpha_cal": 0.3399,
+    "gamma_contrast": 0.6743,
+    "beta_path": 0.5795,
+    "theta_abstain": 0.2911
+  },
+  "history": [
+    {
+      "generation": 1,
+      "best_fitness": 0.2917,
+      "gen_best_fitness": 0.2917,
+      "mean_fitness": 0.2635,
+      "std_fitness": 0.0218,
+      "best_hits1": 0.0625,
+      "best_f1": 0.0625,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.2686,
+        "w_rel": 1.0994,
+        "w_heur": 0.9003,
+        "c_puct": 1.0935,
+        "alpha_cal": 0.5577,
+        "gamma_contrast": 0.7329,
+        "beta_path": 0.5631,
+        "theta_abstain": 0.3953
+      }
+    },
+    {
+      "generation": 2,
+      "best_fitness": 0.2917,
+      "gen_best_fitness": 0.2915,
+      "mean_fitness": 0.2799,
+      "std_fitness": 0.0195,
+      "best_hits1": 0.0625,
+      "best_f1": 0.0625,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.2686,
+        "w_rel": 1.0994,
+        "w_heur": 0.9003,
+        "c_puct": 1.0935,
+        "alpha_cal": 0.5577,
+        "gamma_contrast": 0.7329,
+        "beta_path": 0.5631,
+        "theta_abstain": 0.3953
+      }
+    },
+    {
+      "generation": 3,
+      "best_fitness": 0.2917,
+      "gen_best_fitness": 0.2915,
+      "mean_fitness": 0.2913,
+      "std_fitness": 0.0001,
+      "best_hits1": 0.0625,
+      "best_f1": 0.0625,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.2686,
+        "w_rel": 1.0994,
+        "w_heur": 0.9003,
+        "c_puct": 1.0935,
+        "alpha_cal": 0.5577,
+        "gamma_contrast": 0.7329,
+        "beta_path": 0.5631,
+        "theta_abstain": 0.3953
+      }
+    },
+    {
+      "generation": 4,
+      "best_fitness": 0.3334,
+      "gen_best_fitness": 0.3334,
+      "mean_fitness": 0.2947,
+      "std_fitness": 0.0117,
+      "best_hits1": 0.125,
+      "best_f1": 0.125,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.0591,
+        "w_rel": 0.7861,
+        "w_heur": 0.7267,
+        "c_puct": 1.6962,
+        "alpha_cal": 0.2955,
+        "gamma_contrast": 0.6633,
+        "beta_path": 0.47,
+        "theta_abstain": 0.3586
+      }
+    },
+    {
+      "generation": 5,
+      "best_fitness": 0.3365,
+      "gen_best_fitness": 0.3365,
+      "mean_fitness": 0.2945,
+      "std_fitness": 0.0127,
+      "best_hits1": 0.125,
+      "best_f1": 0.125,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.0591,
+        "w_rel": 0.7861,
+        "w_heur": 0.7267,
+        "c_puct": 1.6962,
+        "alpha_cal": 0.2955,
+        "gamma_contrast": 0.6633,
+        "beta_path": 0.47,
+        "theta_abstain": 0.3586
+      }
+    },
+    {
+      "generation": 6,
+      "best_fitness": 0.3745,
+      "gen_best_fitness": 0.3745,
+      "mean_fitness": 0.3019,
+      "std_fitness": 0.0251,
+      "best_hits1": 0.1875,
+      "best_f1": 0.1562,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.1241,
+        "w_rel": 0.6942,
+        "w_heur": 0.6402,
+        "c_puct": 1.7164,
+        "alpha_cal": 0.3486,
+        "gamma_contrast": 0.7384,
+        "beta_path": 0.488,
+        "theta_abstain": 0.3147
+      }
+    },
+    {
+      "generation": 7,
+      "best_fitness": 0.4104,
+      "gen_best_fitness": 0.4104,
+      "mean_fitness": 0.3534,
+      "std_fitness": 0.0416,
+      "best_hits1": 0.25,
+      "best_f1": 0.1771,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.082,
+        "w_rel": 0.7082,
+        "w_heur": 0.6973,
+        "c_puct": 1.4633,
+        "alpha_cal": 0.3097,
+        "gamma_contrast": 0.7072,
+        "beta_path": 0.4894,
+        "theta_abstain": 0.3149
+      }
+    },
+    {
+      "generation": 8,
+      "best_fitness": 0.46,
+      "gen_best_fitness": 0.46,
+      "mean_fitness": 0.3973,
+      "std_fitness": 0.0486,
+      "best_hits1": 0.3125,
+      "best_f1": 0.2604,
+      "best_hallucination_rate": 0.0,
+      "best_params": {
+        "w_hop": 0.1268,
+        "w_rel": 0.6967,
+        "w_heur": 0.6335,
+        "c_puct": 1.8265,
+        "alpha_cal": 0.3399,
+        "gamma_contrast": 0.6743,
+        "beta_path": 0.5795,
+        "theta_abstain": 0.2911
+      }
+    }
+  ]
+}

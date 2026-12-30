@@ -1,0 +1,3699 @@
+{
+  "generated_at": "2026-12-30 10:24:33",
+  "device": "cuda",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "total_runtime_sec": 135.54,
+  "ai_scikg_zh": {
+    "dataset": "AI-SciKG-ZH",
+    "dataset_key": "ai_scikg_zh",
+    "stats": {
+      "num_entities": 133,
+      "num_relations": 8,
+      "num_triples": 224,
+      "min_degree": 1,
+      "max_degree": 12,
+      "mean_degree": 3.37,
+      "long_tail_count": 85,
+      "long_tail_ratio": 0.6391,
+      "total_qa": 146,
+      "train_val_count": 54,
+      "test_count": 92,
+      "test_answerable": 69,
+      "test_unanswerable": 23,
+      "test_long_tail": 45
+    },
+    "reranker_history": [
+      {
+        "epoch": 1,
+        "loss": 1.1328,
+        "pair_acc": 0.4
+      },
+      {
+        "epoch": 2,
+        "loss": 0.856,
+        "pair_acc": 0.56
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7655,
+        "pair_acc": 0.6
+      },
+      {
+        "epoch": 4,
+        "loss": 0.9249,
+        "pair_acc": 0.56
+      },
+      {
+        "epoch": 5,
+        "loss": 0.7654,
+        "pair_acc": 0.68
+      },
+      {
+        "epoch": 6,
+        "loss": 0.7676,
+        "pair_acc": 0.6
+      },
+      {
+        "epoch": 7,
+        "loss": 0.662,
+        "pair_acc": 0.68
+      },
+      {
+        "epoch": 8,
+        "loss": 0.595,
+        "pair_acc": 0.6
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5143,
+        "pair_acc": 0.64
+      },
+      {
+        "epoch": 10,
+        "loss": 0.5,
+        "pair_acc": 0.72
+      },
+      {
+        "epoch": 11,
+        "loss": 0.5094,
+        "pair_acc": 0.72
+      },
+      {
+        "epoch": 12,
+        "loss": 0.4704,
+        "pair_acc": 0.68
+      },
+      {
+        "epoch": 13,
+        "loss": 0.563,
+        "pair_acc": 0.6
+      },
+      {
+        "epoch": 14,
+        "loss": 0.4738,
+        "pair_acc": 0.68
+      },
+      {
+        "epoch": 15,
+        "loss": 0.4387,
+        "pair_acc": 0.64
+      },
+      {
+        "epoch": 16,
+        "loss": 0.4299,
+        "pair_acc": 0.76
+      },
+      {
+        "epoch": 17,
+        "loss": 0.3989,
+        "pair_acc": 0.76
+      },
+      {
+        "epoch": 18,
+        "loss": 0.4154,
+        "pair_acc": 0.68
+      },
+      {
+        "epoch": 19,
+        "loss": 0.4187,
+        "pair_acc": 0.76
+      },
+      {
+        "epoch": 20,
+        "loss": 0.3884,
+        "pair_acc": 0.64
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3327,
+        "pair_acc": 0.72
+      },
+      {
+        "epoch": 22,
+        "loss": 0.2689,
+        "pair_acc": 0.8
+      },
+      {
+        "epoch": 23,
+        "loss": 0.2335,
+        "pair_acc": 0.88
+      },
+      {
+        "epoch": 24,
+        "loss": 0.2022,
+        "pair_acc": 0.88
+      },
+      {
+        "epoch": 25,
+        "loss": 0.3601,
+        "pair_acc": 0.72
+      },
+      {
+        "epoch": 26,
+        "loss": 0.3139,
+        "pair_acc": 0.8
+      },
+      {
+        "epoch": 27,
+        "loss": 0.199,
+        "pair_acc": 0.88
+      },
+      {
+        "epoch": 28,
+        "loss": 0.2261,
+        "pair_acc": 0.84
+      },
+      {
+        "epoch": 29,
+        "loss": 0.2738,
+        "pair_acc": 0.84
+      },
+      {
+        "epoch": 30,
+        "loss": 0.3015,
+        "pair_acc": 0.76
+      },
+      {
+        "epoch": 31,
+        "loss": 0.1853,
+        "pair_acc": 0.92
+      },
+      {
+        "epoch": 32,
+        "loss": 0.1655,
+        "pair_acc": 0.96
+      },
+      {
+        "epoch": 33,
+        "loss": 0.2582,
+        "pair_acc": 0.84
+      },
+      {
+        "epoch": 34,
+        "loss": 0.2727,
+        "pair_acc": 0.88
+      },
+      {
+        "epoch": 35,
+        "loss": 0.1423,
+        "pair_acc": 0.96
+      }
+    ],
+    "ga_best_params": {
+      "w_hop": 0.1268,
+      "w_rel": 0.6967,
+      "w_heur": 0.6335,
+      "c_puct": 1.8265,
+      "alpha_cal": 0.3399,
+      "gamma_contrast": 0.6743,
+      "beta_path": 0.5795,
+      "theta_abstain": 0.2911
+    },
+    "ga_history": [
+      {
+        "generation": 1,
+        "best_fitness": 0.2917,
+        "gen_best_fitness": 0.2917,
+        "mean_fitness": 0.2635,
+        "std_fitness": 0.0218,
+        "best_hits1": 0.0625,
+        "best_f1": 0.0625,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.0994,
+          "w_heur": 0.9003,
+          "c_puct": 1.0935,
+          "alpha_cal": 0.5577,
+          "gamma_contrast": 0.7329,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3953
+        }
+      },
+      {
+        "generation": 2,
+        "best_fitness": 0.2917,
+        "gen_best_fitness": 0.2915,
+        "mean_fitness": 0.2799,
+        "std_fitness": 0.0195,
+        "best_hits1": 0.0625,
+        "best_f1": 0.0625,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.0994,
+          "w_heur": 0.9003,
+          "c_puct": 1.0935,
+          "alpha_cal": 0.5577,
+          "gamma_contrast": 0.7329,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3953
+        }
+      },
+      {
+        "generation": 3,
+        "best_fitness": 0.2917,
+        "gen_best_fitness": 0.2915,
+        "mean_fitness": 0.2913,
+        "std_fitness": 0.0001,
+        "best_hits1": 0.0625,
+        "best_f1": 0.0625,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.0994,
+          "w_heur": 0.9003,
+          "c_puct": 1.0935,
+          "alpha_cal": 0.5577,
+          "gamma_contrast": 0.7329,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3953
+        }
+      },
+      {
+        "generation": 4,
+        "best_fitness": 0.3334,
+        "gen_best_fitness": 0.3334,
+        "mean_fitness": 0.2947,
+        "std_fitness": 0.0117,
+        "best_hits1": 0.125,
+        "best_f1": 0.125,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.0591,
+          "w_rel": 0.7861,
+          "w_heur": 0.7267,
+          "c_puct": 1.6962,
+          "alpha_cal": 0.2955,
+          "gamma_contrast": 0.6633,
+          "beta_path": 0.47,
+          "theta_abstain": 0.3586
+        }
+      },
+      {
+        "generation": 5,
+        "best_fitness": 0.3365,
+        "gen_best_fitness": 0.3365,
+        "mean_fitness": 0.2945,
+        "std_fitness": 0.0127,
+        "best_hits1": 0.125,
+        "best_f1": 0.125,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.0591,
+          "w_rel": 0.7861,
+          "w_heur": 0.7267,
+          "c_puct": 1.6962,
+          "alpha_cal": 0.2955,
+          "gamma_contrast": 0.6633,
+          "beta_path": 0.47,
+          "theta_abstain": 0.3586
+        }
+      },
+      {
+        "generation": 6,
+        "best_fitness": 0.3745,
+        "gen_best_fitness": 0.3745,
+        "mean_fitness": 0.3019,
+        "std_fitness": 0.0251,
+        "best_hits1": 0.1875,
+        "best_f1": 0.1562,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.1241,
+          "w_rel": 0.6942,
+          "w_heur": 0.6402,
+          "c_puct": 1.7164,
+          "alpha_cal": 0.3486,
+          "gamma_contrast": 0.7384,
+          "beta_path": 0.488,
+          "theta_abstain": 0.3147
+        }
+      },
+      {
+        "generation": 7,
+        "best_fitness": 0.4104,
+        "gen_best_fitness": 0.4104,
+        "mean_fitness": 0.3534,
+        "std_fitness": 0.0416,
+        "best_hits1": 0.25,
+        "best_f1": 0.1771,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.082,
+          "w_rel": 0.7082,
+          "w_heur": 0.6973,
+          "c_puct": 1.4633,
+          "alpha_cal": 0.3097,
+          "gamma_contrast": 0.7072,
+          "beta_path": 0.4894,
+          "theta_abstain": 0.3149
+        }
+      },
+      {
+        "generation": 8,
+        "best_fitness": 0.46,
+        "gen_best_fitness": 0.46,
+        "mean_fitness": 0.3973,
+        "std_fitness": 0.0486,
+        "best_hits1": 0.3125,
+        "best_f1": 0.2604,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.1268,
+          "w_rel": 0.6967,
+          "w_heur": 0.6335,
+          "c_puct": 1.8265,
+          "alpha_cal": 0.3399,
+          "gamma_contrast": 0.6743,
+          "beta_path": 0.5795,
+          "theta_abstain": 0.2911
+        }
+      }
+    ],
+    "ablation_results": [
+      {
+        "key": "bfs_baseline",
+        "label": "BFS (无启发基线)",
+        "hits1": 0.4783,
+        "hits3": 0.6232,
+        "mrr": 0.5582,
+        "f1": 0.4565,
+        "hop1_hits1": 0.92,
+        "hop2_hits1": 0.24,
+        "hop3_hits1": 0.2105,
+        "long_tail_hits1": 0.5556,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 22.93,
+        "avg_expanded_nodes": 30.46,
+        "fitness": 0.3338
+      },
+      {
+        "key": "dense_rag",
+        "label": "Dense-RAG (纯向量检索)",
+        "hits1": 0.3188,
+        "hits3": 0.4928,
+        "mrr": 0.4123,
+        "f1": 0.3188,
+        "hop1_hits1": 0.68,
+        "hop2_hits1": 0.2,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.4222,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 0.08,
+        "avg_expanded_nodes": 54.0,
+        "fitness": 0.2295
+      },
+      {
+        "key": "astar_only",
+        "label": "A* 语义启发式搜索",
+        "hits1": 0.4928,
+        "hits3": 0.6232,
+        "mrr": 0.5691,
+        "f1": 0.471,
+        "hop1_hits1": 0.96,
+        "hop2_hits1": 0.24,
+        "hop3_hits1": 0.2105,
+        "long_tail_hits1": 0.5778,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 6.42,
+        "avg_expanded_nodes": 27.6,
+        "fitness": 0.3484
+      },
+      {
+        "key": "mcts_only",
+        "label": "MCTS 蒙特卡洛树搜索",
+        "hits1": 0.4928,
+        "hits3": 0.6232,
+        "mrr": 0.5691,
+        "f1": 0.471,
+        "hop1_hits1": 0.96,
+        "hop2_hits1": 0.24,
+        "hop3_hits1": 0.2105,
+        "long_tail_hits1": 0.5778,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 5.5,
+        "avg_expanded_nodes": 17.13,
+        "fitness": 0.3486
+      },
+      {
+        "key": "hybrid_base",
+        "label": "Hybrid (A*+MCTS)",
+        "hits1": 0.4928,
+        "hits3": 0.6087,
+        "mrr": 0.5638,
+        "f1": 0.471,
+        "hop1_hits1": 0.96,
+        "hop2_hits1": 0.24,
+        "hop3_hits1": 0.2105,
+        "long_tail_hits1": 0.5778,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 12.15,
+        "avg_expanded_nodes": 42.3,
+        "fitness": 0.347
+      },
+      {
+        "key": "hybrid_calib",
+        "label": "Hybrid + 小样本特征校准",
+        "hits1": 0.5507,
+        "hits3": 0.6377,
+        "mrr": 0.6019,
+        "f1": 0.529,
+        "hop1_hits1": 0.96,
+        "hop2_hits1": 0.4,
+        "hop3_hits1": 0.2105,
+        "long_tail_hits1": 0.6667,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 12.57,
+        "avg_expanded_nodes": 42.79,
+        "fitness": 0.3886
+      },
+      {
+        "key": "hybrid_calib_con",
+        "label": "Hybrid + 校准 + 对比式RAG",
+        "hits1": 0.5072,
+        "hits3": 0.7826,
+        "mrr": 0.6425,
+        "f1": 0.5121,
+        "hop1_hits1": 0.88,
+        "hop2_hits1": 0.44,
+        "hop3_hits1": 0.1053,
+        "long_tail_hits1": 0.6889,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 38.38,
+        "avg_expanded_nodes": 42.79,
+        "fitness": 0.3567
+      },
+      {
+        "key": "full_no_guard",
+        "label": "HybridKG (无幻觉门控消融)",
+        "hits1": 0.5217,
+        "hits3": 0.7536,
+        "mrr": 0.6454,
+        "f1": 0.5121,
+        "hop1_hits1": 0.84,
+        "hop2_hits1": 0.48,
+        "hop3_hits1": 0.1579,
+        "long_tail_hits1": 0.6889,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 22.4,
+        "avg_expanded_nodes": 42.49,
+        "fitness": 0.3679
+      },
+      {
+        "key": "full_system",
+        "label": "HybridKG-Reasoner (完整框架)",
+        "hits1": 0.4783,
+        "hits3": 0.6667,
+        "mrr": 0.5826,
+        "f1": 0.4638,
+        "hop1_hits1": 0.76,
+        "hop2_hits1": 0.44,
+        "hop3_hits1": 0.1579,
+        "long_tail_hits1": 0.6444,
+        "hallucination_rate": 0.2174,
+        "abstention_acc": 0.7826,
+        "safe_f1": 0.5937,
+        "false_abstention_rate": 0.1739,
+        "avg_latency_ms": 14.87,
+        "avg_expanded_nodes": 42.49,
+        "fitness": 0.5331
+      }
+    ],
+    "threshold_sweep": [
+      {
+        "theta_abstain": 0.25,
+        "hits1": 0.5217,
+        "hallucination_rate": 0.3043,
+        "false_abstention_rate": 0.0145,
+        "safe_f1": 0.5963
+      },
+      {
+        "theta_abstain": 0.32,
+        "hits1": 0.3913,
+        "hallucination_rate": 0.087,
+        "false_abstention_rate": 0.3913,
+        "safe_f1": 0.5478
+      },
+      {
+        "theta_abstain": 0.38,
+        "hits1": 0.3333,
+        "hallucination_rate": 0.0435,
+        "false_abstention_rate": 0.6087,
+        "safe_f1": 0.4944
+      },
+      {
+        "theta_abstain": 0.44,
+        "hits1": 0.2754,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.7246,
+        "safe_f1": 0.4318
+      },
+      {
+        "theta_abstain": 0.5,
+        "hits1": 0.1884,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.8116,
+        "safe_f1": 0.3171
+      },
+      {
+        "theta_abstain": 0.56,
+        "hits1": 0.1449,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.8551,
+        "safe_f1": 0.2532
+      },
+      {
+        "theta_abstain": 0.62,
+        "hits1": 0.0725,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.9275,
+        "safe_f1": 0.1351
+      },
+      {
+        "theta_abstain": 0.7,
+        "hits1": 0.029,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.971,
+        "safe_f1": 0.0563
+      }
+    ],
+    "calibration_diagnostics": {
+      "raw_anisotropy": 0.3096,
+      "calibrated_anisotropy": -0.004,
+      "isotropy_gain": 0.3136,
+      "long_tail_mean_shift": 0.0304,
+      "high_degree_mean_shift": 0.0014,
+      "num_relation_prototypes": 16,
+      "points": [
+        {
+          "entity": "A*算法",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3516,
+          "raw_y": 0.2017,
+          "cal_x": 0.4151,
+          "cal_y": 0.303,
+          "shift": 0.001
+        },
+        {
+          "entity": "AlexNet",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.1768,
+          "raw_y": -0.281,
+          "cal_x": 0.2505,
+          "cal_y": -0.1871,
+          "shift": 0.0014
+        },
+        {
+          "entity": "AlphaGo",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2334,
+          "raw_y": -0.0119,
+          "cal_x": 0.2969,
+          "cal_y": 0.0267,
+          "shift": 0.0001
+        },
+        {
+          "entity": "BERT",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2609,
+          "raw_y": 0.0231,
+          "cal_x": 0.3127,
+          "cal_y": -0.0271,
+          "shift": 0.0002
+        },
+        {
+          "entity": "CLIP",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3417,
+          "raw_y": -0.1422,
+          "cal_x": 0.4435,
+          "cal_y": -0.1075,
+          "shift": 0.0003
+        },
+        {
+          "entity": "CoT",
+          "degree": 8,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3001,
+          "raw_y": 0.1061,
+          "cal_x": 0.4141,
+          "cal_y": 0.2565,
+          "shift": 0.0
+        },
+        {
+          "entity": "DeepSeek-R1",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3081,
+          "raw_y": -0.1098,
+          "cal_x": 0.4158,
+          "cal_y": 0.0276,
+          "shift": 0.0011
+        },
+        {
+          "entity": "Distribution Calibration",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2465,
+          "raw_y": 0.301,
+          "cal_x": 0.3275,
+          "cal_y": 0.2213,
+          "shift": 0.0013
+        },
+        {
+          "entity": "G-Retriever",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2653,
+          "raw_y": 0.1768,
+          "cal_x": 0.4011,
+          "cal_y": 0.2374,
+          "shift": 0.0048
+        },
+        {
+          "entity": "GAT",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2067,
+          "raw_y": -0.0591,
+          "cal_x": 0.2483,
+          "cal_y": 0.0789,
+          "shift": 0.0001
+        },
+        {
+          "entity": "GCN",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2268,
+          "raw_y": -0.0102,
+          "cal_x": 0.3055,
+          "cal_y": 0.0925,
+          "shift": 0.0002
+        },
+        {
+          "entity": "GPT-4",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2031,
+          "raw_y": 0.061,
+          "cal_x": 0.3413,
+          "cal_y": -0.0,
+          "shift": 0.005
+        },
+        {
+          "entity": "Google Brain",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "机构",
+          "raw_x": -0.06,
+          "raw_y": -0.4737,
+          "cal_x": -0.093,
+          "cal_y": -0.4174,
+          "shift": 0.0001
+        },
+        {
+          "entity": "Google DeepMind",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "机构",
+          "raw_x": -0.0621,
+          "raw_y": -0.5387,
+          "cal_x": -0.1108,
+          "cal_y": -0.5637,
+          "shift": 0.0024
+        },
+        {
+          "entity": "ICLR",
+          "degree": 9,
+          "is_long_tail": false,
+          "category": "顶会期刊",
+          "raw_x": -0.0215,
+          "raw_y": -0.3032,
+          "cal_x": 0.0056,
+          "cal_y": -0.3919,
+          "shift": 0.0
+        },
+        {
+          "entity": "ImageNet",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "数据集",
+          "raw_x": 0.1487,
+          "raw_y": -0.3918,
+          "cal_x": 0.2532,
+          "cal_y": -0.3231,
+          "shift": 0.0044
+        },
+        {
+          "entity": "InfoNCE",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2771,
+          "raw_y": 0.0363,
+          "cal_x": 0.4012,
+          "cal_y": 0.0017,
+          "shift": 0.0003
+        },
+        {
+          "entity": "Kaiming He",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "学者",
+          "raw_x": -0.507,
+          "raw_y": -0.0222,
+          "cal_x": -0.6765,
+          "cal_y": 0.0438,
+          "shift": 0.0029
+        },
+        {
+          "entity": "LoRA",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3862,
+          "raw_y": 0.1962,
+          "cal_x": 0.4346,
+          "cal_y": 0.1914,
+          "shift": 0.0002
+        },
+        {
+          "entity": "MCTS",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2659,
+          "raw_y": 0.2959,
+          "cal_x": 0.3429,
+          "cal_y": 0.3429,
+          "shift": 0.0011
+        },
+        {
+          "entity": "Meta AI",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "机构",
+          "raw_x": 0.0211,
+          "raw_y": -0.1795,
+          "cal_x": -0.0223,
+          "cal_y": -0.3057,
+          "shift": 0.0011
+        },
+        {
+          "entity": "Microsoft Research",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "机构",
+          "raw_x": -0.1827,
+          "raw_y": -0.2841,
+          "cal_x": -0.2547,
+          "cal_y": -0.4355,
+          "shift": 0.0009
+        },
+        {
+          "entity": "MoCo",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.4197,
+          "raw_y": 0.009,
+          "cal_x": 0.521,
+          "cal_y": 0.0568,
+          "shift": 0.0
+        },
+        {
+          "entity": "NeurIPS",
+          "degree": 10,
+          "is_long_tail": false,
+          "category": "顶会期刊",
+          "raw_x": -0.0641,
+          "raw_y": -0.3722,
+          "cal_x": -0.0403,
+          "cal_y": -0.4881,
+          "shift": 0.0
+        },
+        {
+          "entity": "QLoRA",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2978,
+          "raw_y": 0.2223,
+          "cal_x": 0.396,
+          "cal_y": 0.1563,
+          "shift": 0.0013
+        },
+        {
+          "entity": "RAG",
+          "degree": 11,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3238,
+          "raw_y": -0.0834,
+          "cal_x": 0.4273,
+          "cal_y": -0.0085,
+          "shift": 0.0
+        },
+        {
+          "entity": "ReAct",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3632,
+          "raw_y": 0.0242,
+          "cal_x": 0.4787,
+          "cal_y": 0.1238,
+          "shift": 0.0002
+        },
+        {
+          "entity": "ResNet",
+          "degree": 9,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.1911,
+          "raw_y": -0.1305,
+          "cal_x": 0.2396,
+          "cal_y": -0.06,
+          "shift": 0.0
+        },
+        {
+          "entity": "RoG",
+          "degree": 11,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3491,
+          "raw_y": 0.2379,
+          "cal_x": 0.4268,
+          "cal_y": 0.3833,
+          "shift": 0.0
+        },
+        {
+          "entity": "RotatE",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2792,
+          "raw_y": 0.1593,
+          "cal_x": 0.3159,
+          "cal_y": 0.229,
+          "shift": 0.0002
+        },
+        {
+          "entity": "SARB",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3617,
+          "raw_y": -0.0467,
+          "cal_x": 0.419,
+          "cal_y": -0.0394,
+          "shift": 0.0001
+        },
+        {
+          "entity": "Self-RAG",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2941,
+          "raw_y": 0.128,
+          "cal_x": 0.3525,
+          "cal_y": 0.2462,
+          "shift": 0.0012
+        },
+        {
+          "entity": "SimCSE",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3935,
+          "raw_y": 0.1437,
+          "cal_x": 0.5251,
+          "cal_y": 0.0906,
+          "shift": 0.0044
+        },
+        {
+          "entity": "SubgraphRAG",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3086,
+          "raw_y": -0.0081,
+          "cal_x": 0.4269,
+          "cal_y": 0.0717,
+          "shift": 0.0012
+        },
+        {
+          "entity": "SupCon",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2906,
+          "raw_y": 0.0883,
+          "cal_x": 0.3789,
+          "cal_y": 0.118,
+          "shift": 0.0002
+        },
+        {
+          "entity": "ToG",
+          "degree": 11,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3628,
+          "raw_y": 0.1487,
+          "cal_x": 0.4187,
+          "cal_y": 0.2988,
+          "shift": 0.0
+        },
+        {
+          "entity": "ToT",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2679,
+          "raw_y": 0.2995,
+          "cal_x": 0.3315,
+          "cal_y": 0.3663,
+          "shift": 0.0002
+        },
+        {
+          "entity": "TransE",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.2979,
+          "raw_y": 0.0378,
+          "cal_x": 0.3897,
+          "cal_y": 0.0695,
+          "shift": 0.0011
+        },
+        {
+          "entity": "Transformer",
+          "degree": 12,
+          "is_long_tail": false,
+          "category": "算法模型",
+          "raw_x": 0.3328,
+          "raw_y": -0.0171,
+          "cal_x": 0.3603,
+          "cal_y": 0.0563,
+          "shift": 0.0
+        },
+        {
+          "entity": "WebQSP",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "数据集",
+          "raw_x": 0.2464,
+          "raw_y": -0.2674,
+          "cal_x": 0.3557,
+          "cal_y": -0.2454,
+          "shift": 0.0039
+        },
+        {
+          "entity": "图像分类与视觉识别",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "任务领域",
+          "raw_x": 0.1589,
+          "raw_y": -0.336,
+          "cal_x": 0.2626,
+          "cal_y": -0.3195,
+          "shift": 0.0047
+        },
+        {
+          "entity": "大模型幻觉抑制",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "任务领域",
+          "raw_x": 0.1479,
+          "raw_y": -0.1346,
+          "cal_x": 0.2842,
+          "cal_y": -0.181,
+          "shift": 0.0052
+        },
+        {
+          "entity": "对比损失重排",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "核心机制",
+          "raw_x": 0.2276,
+          "raw_y": 0.1901,
+          "cal_x": 0.3055,
+          "cal_y": 0.2143,
+          "shift": 0.0007
+        },
+        {
+          "entity": "检索增强问答",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "任务领域",
+          "raw_x": 0.1925,
+          "raw_y": -0.1335,
+          "cal_x": 0.3026,
+          "cal_y": -0.1089,
+          "shift": 0.0036
+        },
+        {
+          "entity": "知识图谱多跳推理",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "任务领域",
+          "raw_x": 0.18,
+          "raw_y": -0.0589,
+          "cal_x": 0.2738,
+          "cal_y": 0.0466,
+          "shift": 0.0002
+        },
+        {
+          "entity": "证据链忠实度校验",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "核心机制",
+          "raw_x": 0.1853,
+          "raw_y": 0.1251,
+          "cal_x": 0.271,
+          "cal_y": 0.223,
+          "shift": 0.0034
+        },
+        {
+          "entity": "路径规划与组合搜索",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "任务领域",
+          "raw_x": 0.2093,
+          "raw_y": 0.0433,
+          "cal_x": 0.3106,
+          "cal_y": 0.0453,
+          "shift": 0.0032
+        },
+        {
+          "entity": "邻域消息传递",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "核心机制",
+          "raw_x": 0.141,
+          "raw_y": 0.0463,
+          "cal_x": 0.2385,
+          "cal_y": 0.1598,
+          "shift": 0.0035
+        },
+        {
+          "entity": "AAAI",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": 0.0209,
+          "raw_y": -0.4091,
+          "cal_x": 0.0396,
+          "cal_y": -0.6382,
+          "shift": 0.0441
+        },
+        {
+          "entity": "ACL",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": -0.2318,
+          "raw_y": -0.1924,
+          "cal_x": -0.1334,
+          "cal_y": -0.5235,
+          "shift": 0.0336
+        },
+        {
+          "entity": "Aaron van den Oord",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3178,
+          "raw_y": 0.1009,
+          "cal_x": -0.5162,
+          "cal_y": 0.116,
+          "shift": 0.0338
+        },
+        {
+          "entity": "Albert Gu",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3088,
+          "raw_y": 0.1763,
+          "cal_x": -0.591,
+          "cal_y": 0.2324,
+          "shift": 0.0234
+        },
+        {
+          "entity": "Alec Radford",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3631,
+          "raw_y": 0.1942,
+          "cal_x": -0.5257,
+          "cal_y": 0.2693,
+          "shift": 0.0122
+        },
+        {
+          "entity": "Alibaba Qwen Team",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.1916,
+          "raw_y": -0.0616,
+          "cal_x": -0.124,
+          "cal_y": -0.2823,
+          "shift": 0.0525
+        },
+        {
+          "entity": "Antoine Bordes",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.5019,
+          "raw_y": 0.2694,
+          "cal_x": -0.6841,
+          "cal_y": 0.2787,
+          "shift": 0.0212
+        },
+        {
+          "entity": "Ashish Vaswani",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.347,
+          "raw_y": -0.0653,
+          "cal_x": -0.6166,
+          "cal_y": 0.0708,
+          "shift": 0.0224
+        },
+        {
+          "entity": "CVPR",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": -0.0574,
+          "raw_y": -0.3488,
+          "cal_x": 0.0029,
+          "cal_y": -0.5778,
+          "shift": 0.0288
+        },
+        {
+          "entity": "CWQ",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "数据集",
+          "raw_x": 0.2136,
+          "raw_y": -0.013,
+          "cal_x": 0.3599,
+          "cal_y": -0.0615,
+          "shift": 0.0133
+        },
+        {
+          "entity": "Carnegie Mellon University",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.5374,
+          "raw_y": 0.0473,
+          "cal_x": -0.5333,
+          "cal_y": -0.1628,
+          "shift": 0.0191
+        },
+        {
+          "entity": "David Silver",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3782,
+          "raw_y": -0.1278,
+          "cal_x": -0.5889,
+          "cal_y": 0.0405,
+          "shift": 0.0261
+        },
+        {
+          "entity": "DeepSeek AI",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": 0.0811,
+          "raw_y": -0.4826,
+          "cal_x": 0.1144,
+          "cal_y": -0.5093,
+          "shift": 0.0289
+        },
+        {
+          "entity": "EMNLP",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": -0.1777,
+          "raw_y": -0.1556,
+          "cal_x": -0.0895,
+          "cal_y": -0.4314,
+          "shift": 0.047
+        },
+        {
+          "entity": "Edward Hu",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.4143,
+          "raw_y": 0.2243,
+          "cal_x": -0.6544,
+          "cal_y": 0.2861,
+          "shift": 0.0188
+        },
+        {
+          "entity": "FB15k-237",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "数据集",
+          "raw_x": 0.2216,
+          "raw_y": -0.0126,
+          "cal_x": 0.4088,
+          "cal_y": -0.0586,
+          "shift": 0.0258
+        },
+        {
+          "entity": "FlashAttention",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.2502,
+          "raw_y": -0.2076,
+          "cal_x": 0.4299,
+          "cal_y": -0.1221,
+          "shift": 0.0172
+        },
+        {
+          "entity": "GAN",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.2471,
+          "raw_y": -0.1,
+          "cal_x": 0.4433,
+          "cal_y": 0.0436,
+          "shift": 0.0318
+        },
+        {
+          "entity": "Geoffrey Hinton",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3252,
+          "raw_y": 0.0025,
+          "cal_x": -0.5715,
+          "cal_y": 0.1659,
+          "shift": 0.0269
+        },
+        {
+          "entity": "GraphRAG",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.2838,
+          "raw_y": -0.1406,
+          "cal_x": 0.4623,
+          "cal_y": -0.0539,
+          "shift": 0.016
+        },
+        {
+          "entity": "HotpotQA",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "数据集",
+          "raw_x": 0.1385,
+          "raw_y": -0.113,
+          "cal_x": 0.3336,
+          "cal_y": -0.1506,
+          "shift": 0.0268
+        },
+        {
+          "entity": "ICML",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": -0.0347,
+          "raw_y": -0.4052,
+          "cal_x": 0.0158,
+          "cal_y": -0.671,
+          "shift": 0.0371
+        },
+        {
+          "entity": "IEEE TSSC",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": -0.1529,
+          "raw_y": -0.0332,
+          "cal_x": -0.0967,
+          "cal_y": -0.2974,
+          "shift": 0.0489
+        },
+        {
+          "entity": "Ian Goodfellow",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.5633,
+          "raw_y": 0.0803,
+          "cal_x": -0.724,
+          "cal_y": 0.1663,
+          "shift": 0.0209
+        },
+        {
+          "entity": "Ilya Sutskever",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.2527,
+          "raw_y": -0.1572,
+          "cal_x": -0.4824,
+          "cal_y": -0.0389,
+          "shift": 0.0143
+        },
+        {
+          "entity": "Jacob Devlin",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.2877,
+          "raw_y": 0.0779,
+          "cal_x": -0.5008,
+          "cal_y": 0.1512,
+          "shift": 0.0294
+        },
+        {
+          "entity": "Jason Wei",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.265,
+          "raw_y": 0.0603,
+          "cal_x": -0.5496,
+          "cal_y": 0.2149,
+          "shift": 0.0251
+        },
+        {
+          "entity": "Jiashuo Sun",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.1453,
+          "raw_y": 0.1489,
+          "cal_x": -0.4477,
+          "cal_y": 0.3347,
+          "shift": 0.026
+        },
+        {
+          "entity": "John Holland",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3289,
+          "raw_y": 0.079,
+          "cal_x": -0.5671,
+          "cal_y": 0.2054,
+          "shift": 0.0248
+        },
+        {
+          "entity": "LLaMA-3",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.2063,
+          "raw_y": 0.0595,
+          "cal_x": 0.4462,
+          "cal_y": 0.0105,
+          "shift": 0.0334
+        },
+        {
+          "entity": "Ledoit-Wolf收缩估计",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.3375,
+          "raw_y": 0.3225,
+          "cal_x": 0.5648,
+          "cal_y": 0.3193,
+          "shift": 0.0285
+        },
+        {
+          "entity": "Levente Kocsis",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.1598,
+          "raw_y": 0.2692,
+          "cal_x": -0.4649,
+          "cal_y": 0.433,
+          "shift": 0.0353
+        },
+        {
+          "entity": "Linhao Luo",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.0598,
+          "raw_y": 0.2303,
+          "cal_x": -0.3583,
+          "cal_y": 0.3826,
+          "shift": 0.0314
+        },
+        {
+          "entity": "MIT",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.4506,
+          "raw_y": -0.1921,
+          "cal_x": -0.5216,
+          "cal_y": -0.4166,
+          "shift": 0.0512
+        },
+        {
+          "entity": "MS-COCO",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "数据集",
+          "raw_x": 0.3052,
+          "raw_y": -0.13,
+          "cal_x": 0.4745,
+          "cal_y": -0.1843,
+          "shift": 0.0341
+        },
+        {
+          "entity": "Mamba",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.3628,
+          "raw_y": 0.167,
+          "cal_x": 0.5181,
+          "cal_y": 0.2129,
+          "shift": 0.0138
+        },
+        {
+          "entity": "MetaQA",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "数据集",
+          "raw_x": 0.1861,
+          "raw_y": -0.0795,
+          "cal_x": 0.3505,
+          "cal_y": -0.0748,
+          "shift": 0.0309
+        },
+        {
+          "entity": "Monash University",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.5473,
+          "raw_y": -0.0417,
+          "cal_x": -0.4919,
+          "cal_y": -0.3373,
+          "shift": 0.0456
+        },
+        {
+          "entity": "Nature",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "顶会期刊",
+          "raw_x": -0.5058,
+          "raw_y": -0.0139,
+          "cal_x": -0.4209,
+          "cal_y": -0.3731,
+          "shift": 0.0604
+        },
+        {
+          "entity": "OpenAI",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.0138,
+          "raw_y": -0.0417,
+          "cal_x": -0.0451,
+          "cal_y": -0.2453,
+          "shift": 0.0178
+        },
+        {
+          "entity": "PUCT探索策略",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "核心机制",
+          "raw_x": 0.2872,
+          "raw_y": 0.3278,
+          "cal_x": 0.3886,
+          "cal_y": 0.4133,
+          "shift": 0.0131
+        },
+        {
+          "entity": "Patrick Lewis",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3778,
+          "raw_y": 0.153,
+          "cal_x": -0.65,
+          "cal_y": 0.2733,
+          "shift": 0.0195
+        },
+        {
+          "entity": "Petar Velickovic",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.4734,
+          "raw_y": 0.1688,
+          "cal_x": -0.6583,
+          "cal_y": 0.2258,
+          "shift": 0.0111
+        },
+        {
+          "entity": "Peter Hart",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": 0.0326,
+          "raw_y": 0.0708,
+          "cal_x": -0.2777,
+          "cal_y": 0.2911,
+          "shift": 0.0364
+        },
+        {
+          "entity": "Prannay Khosla",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.5297,
+          "raw_y": 0.2285,
+          "cal_x": -0.7032,
+          "cal_y": 0.2417,
+          "shift": 0.0231
+        },
+        {
+          "entity": "Princeton University",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.5781,
+          "raw_y": -0.1123,
+          "cal_x": -0.5844,
+          "cal_y": -0.3403,
+          "shift": 0.0354
+        },
+        {
+          "entity": "Qwen2.5",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.1108,
+          "raw_y": 0.1404,
+          "cal_x": 0.321,
+          "cal_y": 0.0509,
+          "shift": 0.0176
+        },
+        {
+          "entity": "Rémi Coulom",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.0825,
+          "raw_y": 0.1416,
+          "cal_x": -0.3912,
+          "cal_y": 0.346,
+          "shift": 0.0444
+        },
+        {
+          "entity": "SRI International",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.026,
+          "raw_y": -0.1151,
+          "cal_x": -0.1155,
+          "cal_y": -0.206,
+          "shift": 0.0452
+        },
+        {
+          "entity": "Shunyu Yao",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.4411,
+          "raw_y": 0.1147,
+          "cal_x": -0.6327,
+          "cal_y": 0.1956,
+          "shift": 0.0103
+        },
+        {
+          "entity": "Shuo Yang",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.436,
+          "raw_y": 0.0632,
+          "cal_x": -0.6381,
+          "cal_y": 0.0857,
+          "shift": 0.0279
+        },
+        {
+          "entity": "Sun Yat-sen University",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.5684,
+          "raw_y": 0.0686,
+          "cal_x": -0.5642,
+          "cal_y": -0.2535,
+          "shift": 0.0615
+        },
+        {
+          "entity": "Thomas Kipf",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.5307,
+          "raw_y": 0.1899,
+          "cal_x": -0.7146,
+          "cal_y": 0.2366,
+          "shift": 0.019
+        },
+        {
+          "entity": "Tianshui Chen",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.2268,
+          "raw_y": 0.0004,
+          "cal_x": -0.5108,
+          "cal_y": 0.0959,
+          "shift": 0.0266
+        },
+        {
+          "entity": "Tim Dettmers",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.1741,
+          "raw_y": 0.2642,
+          "cal_x": -0.4683,
+          "cal_y": 0.3038,
+          "shift": 0.03
+        },
+        {
+          "entity": "Tri Dao",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "学者",
+          "raw_x": -0.3143,
+          "raw_y": 0.0916,
+          "cal_x": -0.5471,
+          "cal_y": 0.1314,
+          "shift": 0.0117
+        },
+        {
+          "entity": "TruthfulQA",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "数据集",
+          "raw_x": 0.0953,
+          "raw_y": -0.0779,
+          "cal_x": 0.2975,
+          "cal_y": -0.1687,
+          "shift": 0.0306
+        },
+        {
+          "entity": "Tsinghua University",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.5004,
+          "raw_y": 0.0843,
+          "cal_x": -0.4534,
+          "cal_y": -0.2567,
+          "shift": 0.0472
+        },
+        {
+          "entity": "UCT算法",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "算法模型",
+          "raw_x": 0.1924,
+          "raw_y": 0.3456,
+          "cal_x": 0.3922,
+          "cal_y": 0.3027,
+          "shift": 0.0164
+        },
+        {
+          "entity": "University of Amsterdam",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "机构",
+          "raw_x": -0.5391,
+          "raw_y": -0.0396,
+          "cal_x": -0.5797,
+          "cal_y": -0.2618,
+          "shift": 0.0583
+        }
+      ]
+    }
+  },
+  "webqsp_freebase": {
+    "dataset": "WebQSP-Freebase",
+    "dataset_key": "webqsp_freebase",
+    "stats": {
+      "num_entities": 6826,
+      "num_relations": 689,
+      "num_triples": 8520,
+      "min_degree": 1,
+      "max_degree": 196,
+      "mean_degree": 2.5,
+      "long_tail_count": 6361,
+      "long_tail_ratio": 0.9319,
+      "total_qa": 220,
+      "train_val_count": 88,
+      "test_count": 132,
+      "test_answerable": 108,
+      "test_unanswerable": 24,
+      "test_long_tail": 64,
+      "hop_distribution": {
+        "1-hop": 129,
+        "2-hop": 43,
+        "3-hop": 8
+      }
+    },
+    "reranker_history": [
+      {
+        "epoch": 1,
+        "loss": 1.2346,
+        "pair_acc": 0.4211
+      },
+      {
+        "epoch": 2,
+        "loss": 0.7004,
+        "pair_acc": 0.6842
+      },
+      {
+        "epoch": 3,
+        "loss": 0.5602,
+        "pair_acc": 0.7895
+      },
+      {
+        "epoch": 4,
+        "loss": 0.6556,
+        "pair_acc": 0.7368
+      },
+      {
+        "epoch": 5,
+        "loss": 0.5511,
+        "pair_acc": 0.7368
+      },
+      {
+        "epoch": 6,
+        "loss": 0.5375,
+        "pair_acc": 0.7895
+      },
+      {
+        "epoch": 7,
+        "loss": 0.554,
+        "pair_acc": 0.7895
+      },
+      {
+        "epoch": 8,
+        "loss": 0.5432,
+        "pair_acc": 0.7895
+      },
+      {
+        "epoch": 9,
+        "loss": 0.5347,
+        "pair_acc": 0.7895
+      },
+      {
+        "epoch": 10,
+        "loss": 0.4559,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 11,
+        "loss": 0.3648,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 12,
+        "loss": 0.474,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 13,
+        "loss": 0.5165,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 14,
+        "loss": 0.4376,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 15,
+        "loss": 0.5334,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 16,
+        "loss": 0.4689,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 17,
+        "loss": 0.4516,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 18,
+        "loss": 0.4039,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 19,
+        "loss": 0.3879,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 20,
+        "loss": 0.4226,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3372,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 22,
+        "loss": 0.2722,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 23,
+        "loss": 0.3022,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 24,
+        "loss": 0.2948,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 25,
+        "loss": 0.3839,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 26,
+        "loss": 0.3601,
+        "pair_acc": 0.8421
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2798,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 28,
+        "loss": 0.2996,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 29,
+        "loss": 0.2552,
+        "pair_acc": 0.9474
+      },
+      {
+        "epoch": 30,
+        "loss": 0.2099,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 31,
+        "loss": 0.2045,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 32,
+        "loss": 0.2785,
+        "pair_acc": 0.7895
+      },
+      {
+        "epoch": 33,
+        "loss": 0.3032,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 34,
+        "loss": 0.1882,
+        "pair_acc": 0.8947
+      },
+      {
+        "epoch": 35,
+        "loss": 0.2133,
+        "pair_acc": 0.8947
+      }
+    ],
+    "ga_best_params": {
+      "w_hop": 0.2557,
+      "w_rel": 1.156,
+      "w_heur": 0.6301,
+      "c_puct": 1.352,
+      "alpha_cal": 0.5568,
+      "gamma_contrast": 0.7246,
+      "beta_path": 0.5741,
+      "theta_abstain": 0.3111
+    },
+    "ga_history": [
+      {
+        "generation": 1,
+        "best_fitness": 0.3261,
+        "gen_best_fitness": 0.3261,
+        "mean_fitness": 0.2811,
+        "std_fitness": 0.0303,
+        "best_hits1": 0.1071,
+        "best_f1": 0.1156,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.0994,
+          "w_heur": 0.9003,
+          "c_puct": 1.0935,
+          "alpha_cal": 0.5577,
+          "gamma_contrast": 0.7329,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3953
+        }
+      },
+      {
+        "generation": 2,
+        "best_fitness": 0.3529,
+        "gen_best_fitness": 0.3529,
+        "mean_fitness": 0.3176,
+        "std_fitness": 0.0207,
+        "best_hits1": 0.1429,
+        "best_f1": 0.1561,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.1588,
+          "w_heur": 0.9003,
+          "c_puct": 1.1348,
+          "alpha_cal": 0.5848,
+          "gamma_contrast": 0.7373,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3549
+        }
+      },
+      {
+        "generation": 3,
+        "best_fitness": 0.3712,
+        "gen_best_fitness": 0.3712,
+        "mean_fitness": 0.3432,
+        "std_fitness": 0.0213,
+        "best_hits1": 0.1786,
+        "best_f1": 0.1585,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.1588,
+          "w_heur": 0.9003,
+          "c_puct": 1.1348,
+          "alpha_cal": 0.5848,
+          "gamma_contrast": 0.7373,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3024
+        }
+      },
+      {
+        "generation": 4,
+        "best_fitness": 0.3712,
+        "gen_best_fitness": 0.3712,
+        "mean_fitness": 0.3523,
+        "std_fitness": 0.0126,
+        "best_hits1": 0.1786,
+        "best_f1": 0.1585,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.1588,
+          "w_heur": 0.9003,
+          "c_puct": 1.1348,
+          "alpha_cal": 0.5848,
+          "gamma_contrast": 0.7373,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3024
+        }
+      },
+      {
+        "generation": 5,
+        "best_fitness": 0.3712,
+        "gen_best_fitness": 0.3712,
+        "mean_fitness": 0.3615,
+        "std_fitness": 0.0099,
+        "best_hits1": 0.1786,
+        "best_f1": 0.1585,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2686,
+          "w_rel": 1.1588,
+          "w_heur": 0.9003,
+          "c_puct": 1.1348,
+          "alpha_cal": 0.5848,
+          "gamma_contrast": 0.7373,
+          "beta_path": 0.5631,
+          "theta_abstain": 0.3024
+        }
+      },
+      {
+        "generation": 6,
+        "best_fitness": 0.3713,
+        "gen_best_fitness": 0.3713,
+        "mean_fitness": 0.3685,
+        "std_fitness": 0.0077,
+        "best_hits1": 0.1786,
+        "best_f1": 0.1585,
+        "best_hallucination_rate": 0.0,
+        "best_params": {
+          "w_hop": 0.2557,
+          "w_rel": 1.156,
+          "w_heur": 0.6301,
+          "c_puct": 1.352,
+          "alpha_cal": 0.5568,
+          "gamma_contrast": 0.7246,
+          "beta_path": 0.5741,
+          "theta_abstain": 0.3111
+        }
+      }
+    ],
+    "ablation_results": [
+      {
+        "key": "bfs_baseline",
+        "label": "BFS (无启发基线)",
+        "hits1": 0.1759,
+        "hits3": 0.2315,
+        "mrr": 0.2046,
+        "f1": 0.106,
+        "hop1_hits1": 0.25,
+        "hop2_hits1": 0.0,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.1875,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 15.36,
+        "avg_expanded_nodes": 20.2,
+        "fitness": 0.1074
+      },
+      {
+        "key": "dense_rag",
+        "label": "Dense-RAG (纯向量检索)",
+        "hits1": 0.25,
+        "hits3": 0.3704,
+        "mrr": 0.3159,
+        "f1": 0.1743,
+        "hop1_hits1": 0.3553,
+        "hop2_hits1": 0.0,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.2344,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 3.04,
+        "avg_expanded_nodes": 54.0,
+        "fitness": 0.1626
+      },
+      {
+        "key": "astar_only",
+        "label": "A* 语义启发式搜索",
+        "hits1": 0.287,
+        "hits3": 0.3981,
+        "mrr": 0.3497,
+        "f1": 0.189,
+        "hop1_hits1": 0.3816,
+        "hop2_hits1": 0.0769,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.3125,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 5.02,
+        "avg_expanded_nodes": 21.92,
+        "fitness": 0.1838
+      },
+      {
+        "key": "mcts_only",
+        "label": "MCTS 蒙特卡洛树搜索",
+        "hits1": 0.287,
+        "hits3": 0.3981,
+        "mrr": 0.3515,
+        "f1": 0.189,
+        "hop1_hits1": 0.3816,
+        "hop2_hits1": 0.0769,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.3125,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 4.46,
+        "avg_expanded_nodes": 12.58,
+        "fitness": 0.184
+      },
+      {
+        "key": "hybrid_base",
+        "label": "Hybrid (A*+MCTS)",
+        "hits1": 0.2778,
+        "hits3": 0.3981,
+        "mrr": 0.3435,
+        "f1": 0.189,
+        "hop1_hits1": 0.3816,
+        "hop2_hits1": 0.0385,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.2969,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 10.19,
+        "avg_expanded_nodes": 36.17,
+        "fitness": 0.1779
+      },
+      {
+        "key": "hybrid_calib",
+        "label": "Hybrid + 小样本特征校准",
+        "hits1": 0.2593,
+        "hits3": 0.3704,
+        "mrr": 0.3205,
+        "f1": 0.1705,
+        "hop1_hits1": 0.3553,
+        "hop2_hits1": 0.0385,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.2969,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 10.45,
+        "avg_expanded_nodes": 35.1,
+        "fitness": 0.1645
+      },
+      {
+        "key": "hybrid_calib_con",
+        "label": "Hybrid + 校准 + 对比式RAG",
+        "hits1": 0.2685,
+        "hits3": 0.4537,
+        "mrr": 0.3645,
+        "f1": 0.1906,
+        "hop1_hits1": 0.3421,
+        "hop2_hits1": 0.1154,
+        "hop3_hits1": 0.0,
+        "long_tail_hits1": 0.25,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 29.11,
+        "avg_expanded_nodes": 35.1,
+        "fitness": 0.1689
+      },
+      {
+        "key": "full_no_guard",
+        "label": "HybridKG (无幻觉门控消融)",
+        "hits1": 0.25,
+        "hits3": 0.4537,
+        "mrr": 0.3491,
+        "f1": 0.1908,
+        "hop1_hits1": 0.3158,
+        "hop2_hits1": 0.0769,
+        "hop3_hits1": 0.1667,
+        "long_tail_hits1": 0.2031,
+        "hallucination_rate": 1.0,
+        "abstention_acc": 0.0,
+        "safe_f1": 0.0,
+        "false_abstention_rate": 0.0,
+        "avg_latency_ms": 16.49,
+        "avg_expanded_nodes": 34.82,
+        "fitness": 0.1629
+      },
+      {
+        "key": "full_system",
+        "label": "HybridKG-Reasoner (完整框架)",
+        "hits1": 0.2222,
+        "hits3": 0.3981,
+        "mrr": 0.3074,
+        "f1": 0.1611,
+        "hop1_hits1": 0.2763,
+        "hop2_hits1": 0.0769,
+        "hop3_hits1": 0.1667,
+        "long_tail_hits1": 0.1875,
+        "hallucination_rate": 0.0,
+        "abstention_acc": 1.0,
+        "safe_f1": 0.3636,
+        "false_abstention_rate": 0.2963,
+        "avg_latency_ms": 13.13,
+        "avg_expanded_nodes": 34.82,
+        "fitness": 0.3933
+      }
+    ],
+    "threshold_sweep": [
+      {
+        "theta_abstain": 0.25,
+        "hits1": 0.25,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.1389,
+        "safe_f1": 0.4
+      },
+      {
+        "theta_abstain": 0.32,
+        "hits1": 0.2222,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.3148,
+        "safe_f1": 0.3636
+      },
+      {
+        "theta_abstain": 0.38,
+        "hits1": 0.1759,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.5926,
+        "safe_f1": 0.2992
+      },
+      {
+        "theta_abstain": 0.44,
+        "hits1": 0.1019,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.7593,
+        "safe_f1": 0.1849
+      },
+      {
+        "theta_abstain": 0.5,
+        "hits1": 0.0926,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.8148,
+        "safe_f1": 0.1695
+      },
+      {
+        "theta_abstain": 0.56,
+        "hits1": 0.0648,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.8796,
+        "safe_f1": 0.1217
+      },
+      {
+        "theta_abstain": 0.62,
+        "hits1": 0.0463,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.9352,
+        "safe_f1": 0.0885
+      },
+      {
+        "theta_abstain": 0.7,
+        "hits1": 0.0463,
+        "hallucination_rate": 0.0,
+        "false_abstention_rate": 0.9537,
+        "safe_f1": 0.0885
+      }
+    ],
+    "calibration_diagnostics": {
+      "raw_anisotropy": 0.2723,
+      "calibrated_anisotropy": 0.2062,
+      "isotropy_gain": 0.066,
+      "long_tail_mean_shift": 0.1194,
+      "high_degree_mean_shift": 0.0023,
+      "num_relation_prototypes": 1378,
+      "points": [
+        {
+          "entity": "10 Items or Less",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "film",
+          "raw_x": -0.3074,
+          "raw_y": -0.1289,
+          "cal_x": -0.3781,
+          "cal_y": -0.0158,
+          "shift": 0.0107
+        },
+        {
+          "entity": "102 Dalmatians",
+          "degree": 40,
+          "is_long_tail": false,
+          "category": "film",
+          "raw_x": -0.151,
+          "raw_y": -0.1623,
+          "cal_x": -0.2408,
+          "cal_y": -0.0754,
+          "shift": 0.0
+        },
+        {
+          "entity": "1936 Summer Olympics",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "olympic_participating_country",
+          "raw_x": 0.0495,
+          "raw_y": 0.6499,
+          "cal_x": 0.3778,
+          "cal_y": 0.6264,
+          "shift": 0.0023
+        },
+        {
+          "entity": "2003 AFC Championship Game",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "sports_championship_event",
+          "raw_x": 0.1242,
+          "raw_y": 0.6378,
+          "cal_x": 0.3387,
+          "cal_y": 0.6413,
+          "shift": 0.0035
+        },
+        {
+          "entity": "2003 World Series",
+          "degree": 12,
+          "is_long_tail": false,
+          "category": "sports_team",
+          "raw_x": 0.0553,
+          "raw_y": 0.6728,
+          "cal_x": 0.2641,
+          "cal_y": 0.6947,
+          "shift": 0.0
+        },
+        {
+          "entity": "2010 World Series",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "event",
+          "raw_x": 0.0704,
+          "raw_y": 0.5587,
+          "cal_x": 0.2617,
+          "cal_y": 0.5902,
+          "shift": 0.0042
+        },
+        {
+          "entity": "2012 World Series",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "participant",
+          "raw_x": 0.0321,
+          "raw_y": 0.5393,
+          "cal_x": 0.2317,
+          "cal_y": 0.5795,
+          "shift": 0.0052
+        },
+        {
+          "entity": "2014 Open Championship (British Open)",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "competition",
+          "raw_x": 0.05,
+          "raw_y": 0.5863,
+          "cal_x": 0.2217,
+          "cal_y": 0.5502,
+          "shift": 0.0063
+        },
+        {
+          "entity": "2014 Winter Olympics",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "olympic_participating_country",
+          "raw_x": 0.0683,
+          "raw_y": 0.6378,
+          "cal_x": 0.3723,
+          "cal_y": 0.5925,
+          "shift": 0.0025
+        },
+        {
+          "entity": "2014 World Series",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "sports_team",
+          "raw_x": 0.0639,
+          "raw_y": 0.6936,
+          "cal_x": 0.2597,
+          "cal_y": 0.7002,
+          "shift": 0.0081
+        },
+        {
+          "entity": "42",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "topic",
+          "raw_x": -0.1812,
+          "raw_y": -0.1374,
+          "cal_x": -0.2961,
+          "cal_y": -0.0879,
+          "shift": 0.0112
+        },
+        {
+          "entity": "5 Flights Up",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "film",
+          "raw_x": -0.1176,
+          "raw_y": -0.0704,
+          "cal_x": -0.168,
+          "cal_y": 0.0006,
+          "shift": 0.01
+        },
+        {
+          "entity": "ALDI",
+          "degree": 21,
+          "is_long_tail": false,
+          "category": "image",
+          "raw_x": -0.103,
+          "raw_y": -0.1532,
+          "cal_x": -0.1577,
+          "cal_y": -0.0759,
+          "shift": 0.0
+        },
+        {
+          "entity": "Abraham Lincoln",
+          "degree": 52,
+          "is_long_tail": false,
+          "category": "kwconnection",
+          "raw_x": -0.1481,
+          "raw_y": -0.0177,
+          "cal_x": -0.1497,
+          "cal_y": -0.0243,
+          "shift": 0.0
+        },
+        {
+          "entity": "Actor",
+          "degree": 64,
+          "is_long_tail": false,
+          "category": "person",
+          "raw_x": -0.3925,
+          "raw_y": -0.1642,
+          "cal_x": -0.4502,
+          "cal_y": -0.0019,
+          "shift": 0.0
+        },
+        {
+          "entity": "Adelphi",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "us_county",
+          "raw_x": 0.2568,
+          "raw_y": -0.0438,
+          "cal_x": 0.3051,
+          "cal_y": -0.2283,
+          "shift": 0.0001
+        },
+        {
+          "entity": "Adriatic Sea",
+          "degree": 48,
+          "is_long_tail": false,
+          "category": "location",
+          "raw_x": 0.1396,
+          "raw_y": 0.0107,
+          "cal_x": 0.22,
+          "cal_y": -0.1043,
+          "shift": 0.0
+        },
+        {
+          "entity": "Adventure Film",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "film",
+          "raw_x": -0.3183,
+          "raw_y": -0.1571,
+          "cal_x": -0.3997,
+          "cal_y": -0.0204,
+          "shift": 0.0105
+        },
+        {
+          "entity": "Afghanistan",
+          "degree": 56,
+          "is_long_tail": false,
+          "category": "ethnicity",
+          "raw_x": -0.0418,
+          "raw_y": 0.135,
+          "cal_x": 0.0896,
+          "cal_y": 0.0663,
+          "shift": 0.0
+        },
+        {
+          "entity": "Africa",
+          "degree": 17,
+          "is_long_tail": false,
+          "category": "location",
+          "raw_x": 0.0758,
+          "raw_y": -0.0011,
+          "cal_x": 0.2062,
+          "cal_y": -0.0452,
+          "shift": 0.0
+        },
+        {
+          "entity": "African American",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "person",
+          "raw_x": -0.2268,
+          "raw_y": -0.1174,
+          "cal_x": -0.243,
+          "cal_y": -0.0645,
+          "shift": 0.0001
+        },
+        {
+          "entity": "Albania",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "event",
+          "raw_x": -0.0104,
+          "raw_y": 0.207,
+          "cal_x": 0.2205,
+          "cal_y": 0.1981,
+          "shift": 0.0034
+        },
+        {
+          "entity": "Alex Borstein",
+          "degree": 18,
+          "is_long_tail": false,
+          "category": "valuenotation",
+          "raw_x": -0.2246,
+          "raw_y": -0.026,
+          "cal_x": -0.2684,
+          "cal_y": 0.052,
+          "shift": 0.0
+        },
+        {
+          "entity": "American Federation of Labor",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "topic",
+          "raw_x": -0.0091,
+          "raw_y": 0.0974,
+          "cal_x": 0.0642,
+          "cal_y": 0.0253,
+          "shift": 0.0007
+        },
+        {
+          "entity": "American Football League",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "sports_league",
+          "raw_x": 0.148,
+          "raw_y": 0.5064,
+          "cal_x": 0.276,
+          "cal_y": 0.398,
+          "shift": 0.0006
+        },
+        {
+          "entity": "American football",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "sports_league",
+          "raw_x": 0.1046,
+          "raw_y": 0.5176,
+          "cal_x": 0.2637,
+          "cal_y": 0.4321,
+          "shift": 0.0
+        },
+        {
+          "entity": "American football player",
+          "degree": 9,
+          "is_long_tail": false,
+          "category": "topic",
+          "raw_x": -0.0945,
+          "raw_y": 0.2509,
+          "cal_x": -0.0566,
+          "cal_y": 0.2661,
+          "shift": 0.0
+        },
+        {
+          "entity": "Ameriflight",
+          "degree": 13,
+          "is_long_tail": false,
+          "category": "airline",
+          "raw_x": 0.0314,
+          "raw_y": -0.0418,
+          "cal_x": 0.0321,
+          "cal_y": -0.0406,
+          "shift": 0.0
+        },
+        {
+          "entity": "Amitabha Sutra",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "religious_text",
+          "raw_x": -0.1771,
+          "raw_y": -0.2182,
+          "cal_x": -0.2558,
+          "cal_y": -0.1307,
+          "shift": 0.0102
+        },
+        {
+          "entity": "Amsterdam",
+          "degree": 25,
+          "is_long_tail": false,
+          "category": "bibs_location",
+          "raw_x": 0.1677,
+          "raw_y": -0.0268,
+          "cal_x": 0.236,
+          "cal_y": -0.1795,
+          "shift": 0.0
+        },
+        {
+          "entity": "Anderson Silva",
+          "degree": 13,
+          "is_long_tail": false,
+          "category": "person",
+          "raw_x": -0.2869,
+          "raw_y": -0.0782,
+          "cal_x": -0.3441,
+          "cal_y": 0.0375,
+          "shift": 0.0
+        },
+        {
+          "entity": "Andy Warhol",
+          "degree": 51,
+          "is_long_tail": false,
+          "category": "film",
+          "raw_x": -0.3958,
+          "raw_y": -0.1193,
+          "cal_x": -0.4624,
+          "cal_y": 0.0426,
+          "shift": 0.0
+        },
+        {
+          "entity": "Angelina Jolie",
+          "degree": 41,
+          "is_long_tail": false,
+          "category": "author",
+          "raw_x": -0.3237,
+          "raw_y": -0.1759,
+          "cal_x": -0.3428,
+          "cal_y": -0.0467,
+          "shift": 0.0
+        },
+        {
+          "entity": "Annapolis",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "administrative_area",
+          "raw_x": 0.306,
+          "raw_y": -0.0429,
+          "cal_x": 0.4074,
+          "cal_y": -0.2445,
+          "shift": 0.0003
+        },
+        {
+          "entity": "Arabic Language",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "human_language",
+          "raw_x": -0.0437,
+          "raw_y": -0.0252,
+          "cal_x": -0.0348,
+          "cal_y": 0.0246,
+          "shift": 0.0
+        },
+        {
+          "entity": "Argentina",
+          "degree": 56,
+          "is_long_tail": false,
+          "category": "government_agency",
+          "raw_x": 0.1544,
+          "raw_y": 0.1543,
+          "cal_x": 0.2692,
+          "cal_y": 0.0685,
+          "shift": 0.0
+        },
+        {
+          "entity": "Arizona Cardinals",
+          "degree": 49,
+          "is_long_tail": false,
+          "category": "football_team",
+          "raw_x": 0.1262,
+          "raw_y": 0.3756,
+          "cal_x": 0.2055,
+          "cal_y": 0.284,
+          "shift": 0.0
+        },
+        {
+          "entity": "Art song",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "artist",
+          "raw_x": -0.4882,
+          "raw_y": -0.3038,
+          "cal_x": -0.6193,
+          "cal_y": -0.1005,
+          "shift": 0.002
+        },
+        {
+          "entity": "Arthur Schopenhauer",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "influence_node",
+          "raw_x": -0.2285,
+          "raw_y": -0.0996,
+          "cal_x": -0.3465,
+          "cal_y": -0.0582,
+          "shift": 0.01
+        },
+        {
+          "entity": "Arthur Weasley",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "book",
+          "raw_x": -0.2893,
+          "raw_y": -0.0927,
+          "cal_x": -0.3971,
+          "cal_y": -0.0223,
+          "shift": 0.0073
+        },
+        {
+          "entity": "As I Lay Dying",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "film",
+          "raw_x": -0.3413,
+          "raw_y": -0.2538,
+          "cal_x": -0.4718,
+          "cal_y": -0.0289,
+          "shift": 0.0032
+        },
+        {
+          "entity": "Asia",
+          "degree": 45,
+          "is_long_tail": false,
+          "category": "countries",
+          "raw_x": 0.0529,
+          "raw_y": 0.1977,
+          "cal_x": 0.2089,
+          "cal_y": 0.1188,
+          "shift": 0.0
+        },
+        {
+          "entity": "Athlete",
+          "degree": 8,
+          "is_long_tail": false,
+          "category": "profession",
+          "raw_x": -0.1354,
+          "raw_y": 0.4523,
+          "cal_x": 0.0217,
+          "cal_y": 0.4485,
+          "shift": 0.0
+        },
+        {
+          "entity": "Atlanta Braves",
+          "degree": 38,
+          "is_long_tail": false,
+          "category": "topic",
+          "raw_x": -0.0623,
+          "raw_y": 0.1347,
+          "cal_x": 0.0106,
+          "cal_y": 0.1174,
+          "shift": 0.0
+        },
+        {
+          "entity": "Atomic bombings of Hiroshima and Nagasaki",
+          "degree": 23,
+          "is_long_tail": false,
+          "category": "location",
+          "raw_x": 0.0298,
+          "raw_y": -0.0212,
+          "cal_x": 0.0896,
+          "cal_y": -0.1014,
+          "shift": 0.0
+        },
+        {
+          "entity": "Audi",
+          "degree": 45,
+          "is_long_tail": false,
+          "category": "make",
+          "raw_x": -0.0985,
+          "raw_y": -0.0713,
+          "cal_x": -0.0847,
+          "cal_y": -0.0342,
+          "shift": 0.0
+        },
+        {
+          "entity": "Australia",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "person",
+          "raw_x": -0.0558,
+          "raw_y": 0.1501,
+          "cal_x": 0.0144,
+          "cal_y": 0.152,
+          "shift": 0.0001
+        },
+        {
+          "entity": "Author",
+          "degree": 7,
+          "is_long_tail": false,
+          "category": "topic",
+          "raw_x": -0.3469,
+          "raw_y": -0.1503,
+          "cal_x": -0.4304,
+          "cal_y": -0.0678,
+          "shift": 0.0001
+        },
+        {
+          "entity": "Avril Lavigne",
+          "degree": 48,
+          "is_long_tail": false,
+          "category": "artist",
+          "raw_x": -0.415,
+          "raw_y": -0.1953,
+          "cal_x": -0.4723,
+          "cal_y": -0.0125,
+          "shift": -0.0
+        },
+        {
+          "entity": "Ayrton Senna",
+          "degree": 44,
+          "is_long_tail": false,
+          "category": "valuenotation",
+          "raw_x": -0.0765,
+          "raw_y": -0.0815,
+          "cal_x": -0.1348,
+          "cal_y": -0.044,
+          "shift": 0.0
+        },
+        {
+          "entity": "Bangkok",
+          "degree": 33,
+          "is_long_tail": false,
+          "category": "tourist_attraction",
+          "raw_x": 0.0454,
+          "raw_y": -0.0386,
+          "cal_x": 0.133,
+          "cal_y": -0.1312,
+          "shift": 0.0
+        },
+        {
+          "entity": "Barack Obama",
+          "degree": 53,
+          "is_long_tail": false,
+          "category": "book_edition",
+          "raw_x": -0.1963,
+          "raw_y": -0.0498,
+          "cal_x": -0.2218,
+          "cal_y": 0.0174,
+          "shift": 0.0
+        },
+        {
+          "entity": "Bart Simpson",
+          "degree": 22,
+          "is_long_tail": false,
+          "category": "fictional_character",
+          "raw_x": -0.3025,
+          "raw_y": -0.1624,
+          "cal_x": -0.3852,
+          "cal_y": -0.0488,
+          "shift": 0.0
+        },
+        {
+          "entity": "Bebop",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "artist",
+          "raw_x": -0.4252,
+          "raw_y": -0.16,
+          "cal_x": -0.5244,
+          "cal_y": 0.0183,
+          "shift": 0.0077
+        },
+        {
+          "entity": "Bella Abzug",
+          "degree": 5,
+          "is_long_tail": false,
+          "category": "person",
+          "raw_x": -0.2623,
+          "raw_y": -0.1665,
+          "cal_x": -0.3865,
+          "cal_y": -0.0203,
+          "shift": 0.0038
+        },
+        {
+          "entity": "Belladonna Took",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "named_mythical_creature",
+          "raw_x": -0.241,
+          "raw_y": -0.1971,
+          "cal_x": -0.3648,
+          "cal_y": -0.0462,
+          "shift": 0.008
+        },
+        {
+          "entity": "Ben Hall",
+          "degree": 6,
+          "is_long_tail": false,
+          "category": "topic",
+          "raw_x": -0.2667,
+          "raw_y": -0.1791,
+          "cal_x": -0.3365,
+          "cal_y": -0.1399,
+          "shift": 0.0007
+        },
+        {
+          "entity": "Ben Shahn",
+          "degree": 4,
+          "is_long_tail": false,
+          "category": "visual_artist",
+          "raw_x": -0.4096,
+          "raw_y": -0.2577,
+          "cal_x": -0.5819,
+          "cal_y": -0.0651,
+          "shift": 0.0111
+        },
+        {
+          "entity": "Benito Mussolini",
+          "degree": 52,
+          "is_long_tail": false,
+          "category": "person",
+          "raw_x": -0.2855,
+          "raw_y": 0.0327,
+          "cal_x": -0.216,
+          "cal_y": 0.1214,
+          "shift": 0.0
+        },
+        {
+          "entity": "Beyoncé Knowles",
+          "degree": 55,
+          "is_long_tail": false,
+          "category": "featured_artist",
+          "raw_x": -0.337,
+          "raw_y": -0.1655,
+          "cal_x": -0.3829,
+          "cal_y": -0.05,
+          "shift": -0.0
+        },
+        {
+          "entity": "'...blood, toil, tears, and sweat...'",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "recording",
+          "raw_x": -0.4538,
+          "raw_y": -0.209,
+          "cal_x": -0.6015,
+          "cal_y": 0.0041,
+          "shift": 0.0947
+        },
+        {
+          "entity": "'03 Bonnie & Clyde",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "featured_artist",
+          "raw_x": -0.5096,
+          "raw_y": -0.2523,
+          "cal_x": -0.6862,
+          "cal_y": -0.0348,
+          "shift": 0.0452
+        },
+        {
+          "entity": "'03 Bonnie & Clyde / Daddy",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "featured_artist",
+          "raw_x": -0.5165,
+          "raw_y": -0.2914,
+          "cal_x": -0.721,
+          "cal_y": -0.0721,
+          "shift": 0.0838
+        },
+        {
+          "entity": "'03 Bonnie and Clyde",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "featured_artist",
+          "raw_x": -0.502,
+          "raw_y": -0.2365,
+          "cal_x": -0.6952,
+          "cal_y": -0.0373,
+          "shift": 0.093
+        },
+        {
+          "entity": "'Never in the field of human conflict...'",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "artist",
+          "raw_x": -0.489,
+          "raw_y": -0.0453,
+          "cal_x": -0.6952,
+          "cal_y": 0.0522,
+          "shift": 0.1196
+        },
+        {
+          "entity": "'Parsifal' and Wagner's Christianity",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "book_subject",
+          "raw_x": -0.285,
+          "raw_y": -0.2188,
+          "cal_x": -0.4373,
+          "cal_y": -0.0581,
+          "shift": 0.137
+        },
+        {
+          "entity": "(Dear Mr. Gable) You Made Me Love You / You Can't Have Everything",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "artist",
+          "raw_x": -0.5129,
+          "raw_y": -0.1872,
+          "cal_x": -0.6533,
+          "cal_y": -0.0172,
+          "shift": 0.1701
+        },
+        {
+          "entity": ".997 Radiostorm Oldies",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "artist",
+          "raw_x": -0.1513,
+          "raw_y": -0.2858,
+          "cal_x": -0.5679,
+          "cal_y": -0.1842,
+          "shift": 0.0995
+        },
+        {
+          "entity": "003.jpg",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": -0.1797,
+          "raw_y": -0.2721,
+          "cal_x": -0.371,
+          "cal_y": -0.1552,
+          "shift": 0.0593
+        },
+        {
+          "entity": "02453",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "citytown",
+          "raw_x": 0.3803,
+          "raw_y": -0.2314,
+          "cal_x": 0.3792,
+          "cal_y": -0.4692,
+          "shift": 0.0378
+        },
+        {
+          "entity": "08601",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6872,
+          "raw_y": -0.2834,
+          "cal_x": 0.4676,
+          "cal_y": -0.4319,
+          "shift": 0.037
+        },
+        {
+          "entity": "08603",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": 0.3443,
+          "raw_y": -0.3164,
+          "cal_x": -0.1461,
+          "cal_y": -0.2822,
+          "shift": 0.2339
+        },
+        {
+          "entity": "08604",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "citytown",
+          "raw_x": 0.4863,
+          "raw_y": -0.2587,
+          "cal_x": 0.4277,
+          "cal_y": -0.5068,
+          "shift": 0.0333
+        },
+        {
+          "entity": "08605",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": 0.3492,
+          "raw_y": -0.301,
+          "cal_x": 0.1104,
+          "cal_y": -0.4575,
+          "shift": 0.1238
+        },
+        {
+          "entity": "08607",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6809,
+          "raw_y": -0.3039,
+          "cal_x": 0.2134,
+          "cal_y": -0.3699,
+          "shift": 0.0918
+        },
+        {
+          "entity": "08611",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6927,
+          "raw_y": -0.3022,
+          "cal_x": 0.4655,
+          "cal_y": -0.4351,
+          "shift": 0.0392
+        },
+        {
+          "entity": "08618",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6872,
+          "raw_y": -0.3012,
+          "cal_x": 0.4643,
+          "cal_y": -0.4297,
+          "shift": 0.0394
+        },
+        {
+          "entity": "08619",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.638,
+          "raw_y": -0.2998,
+          "cal_x": 0.7183,
+          "cal_y": -0.4812,
+          "shift": 0.1445
+        },
+        {
+          "entity": "08620",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.6348,
+          "raw_y": -0.2912,
+          "cal_x": 0.7188,
+          "cal_y": -0.4746,
+          "shift": 0.141
+        },
+        {
+          "entity": "08625",
+          "degree": 3,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": 0.3675,
+          "raw_y": -0.2989,
+          "cal_x": 0.2787,
+          "cal_y": -0.4659,
+          "shift": 0.0548
+        },
+        {
+          "entity": "08638",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6874,
+          "raw_y": -0.3049,
+          "cal_x": 0.2161,
+          "cal_y": -0.364,
+          "shift": 0.0902
+        },
+        {
+          "entity": "08646",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6807,
+          "raw_y": -0.2892,
+          "cal_x": 0.4548,
+          "cal_y": -0.4258,
+          "shift": 0.0398
+        },
+        {
+          "entity": "08647",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "postal_code",
+          "raw_x": 0.6903,
+          "raw_y": -0.3083,
+          "cal_x": 0.4684,
+          "cal_y": -0.4488,
+          "shift": 0.0382
+        },
+        {
+          "entity": "08690",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": 0.3013,
+          "raw_y": -0.2741,
+          "cal_x": 0.2265,
+          "cal_y": -0.3707,
+          "shift": 0.1547
+        },
+        {
+          "entity": "08691",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.6286,
+          "raw_y": -0.2845,
+          "cal_x": 0.7156,
+          "cal_y": -0.4733,
+          "shift": 0.1467
+        },
+        {
+          "entity": "1 Kingsbury Square",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.1367,
+          "raw_y": -0.089,
+          "cal_x": 0.5256,
+          "cal_y": -0.2681,
+          "shift": 0.1662
+        },
+        {
+          "entity": "1.FM Top 40",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "content",
+          "raw_x": 0.0501,
+          "raw_y": -0.0741,
+          "cal_x": -0.1724,
+          "cal_y": -0.1264,
+          "shift": 0.1102
+        },
+        {
+          "entity": "101 Dalmatians",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "film",
+          "raw_x": -0.1692,
+          "raw_y": -0.1587,
+          "cal_x": -0.3325,
+          "cal_y": -0.062,
+          "shift": 0.0554
+        },
+        {
+          "entity": "1125 17th Street",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.3186,
+          "raw_y": -0.2928,
+          "cal_x": 0.5592,
+          "cal_y": -0.4516,
+          "shift": 0.15
+        },
+        {
+          "entity": "1132 Hollandia",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "namesake",
+          "raw_x": 0.0702,
+          "raw_y": -0.0671,
+          "cal_x": 0.1183,
+          "cal_y": -0.2214,
+          "shift": 0.1857
+        },
+        {
+          "entity": "11945 Amsterdam",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "namesake",
+          "raw_x": 0.0995,
+          "raw_y": 0.0519,
+          "cal_x": 0.1662,
+          "cal_y": -0.1901,
+          "shift": 0.1285
+        },
+        {
+          "entity": "11th Florida Infantry",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "military_unit",
+          "raw_x": 0.2632,
+          "raw_y": 0.0823,
+          "cal_x": 0.3571,
+          "cal_y": -0.0688,
+          "shift": 0.0404
+        },
+        {
+          "entity": "11th New Jersey Volunteer Infantry Regiment",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "military_unit_place_of_origin",
+          "raw_x": 0.2392,
+          "raw_y": 0.0301,
+          "cal_x": 0.2989,
+          "cal_y": -0.1057,
+          "shift": 0.0363
+        },
+        {
+          "entity": "13 Most Beautiful... Songs for Andy Warhol's Screen Tests",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "film",
+          "raw_x": -0.4345,
+          "raw_y": -0.1169,
+          "cal_x": -0.5871,
+          "cal_y": 0.0552,
+          "shift": 0.1411
+        },
+        {
+          "entity": "140th New York Volunteer Infantry Regiment",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "military_unit",
+          "raw_x": 0.1416,
+          "raw_y": 0.0759,
+          "cal_x": 0.2888,
+          "cal_y": 0.031,
+          "shift": 0.0735
+        },
+        {
+          "entity": "14835_front.jpg",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": -0.0412,
+          "raw_y": -0.2789,
+          "cal_x": -0.2634,
+          "cal_y": -0.1853,
+          "shift": 0.0719
+        },
+        {
+          "entity": "14th Dalai Lama",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "person",
+          "raw_x": -0.2016,
+          "raw_y": -0.0952,
+          "cal_x": -0.4503,
+          "cal_y": -0.0243,
+          "shift": 0.1676
+        },
+        {
+          "entity": "157th New York Volunteer Infantry Regiment",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "military_unit_place_of_origin",
+          "raw_x": 0.1701,
+          "raw_y": 0.0406,
+          "cal_x": 0.3094,
+          "cal_y": -0.0772,
+          "shift": 0.0285
+        },
+        {
+          "entity": "15th Maine Volunteer Infantry Regiment",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "military_unit_place_of_origin",
+          "raw_x": 0.2014,
+          "raw_y": 0.0736,
+          "cal_x": 0.3543,
+          "cal_y": -0.1381,
+          "shift": 0.0271
+        },
+        {
+          "entity": "16 Kurdish people",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "topic",
+          "raw_x": -0.0359,
+          "raw_y": 0.0013,
+          "cal_x": -0.0924,
+          "cal_y": -0.1124,
+          "shift": 0.1951
+        },
+        {
+          "entity": "1801 California Street",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.2991,
+          "raw_y": -0.163,
+          "cal_x": 0.585,
+          "cal_y": -0.3611,
+          "shift": 0.1491
+        },
+        {
+          "entity": "181-kickincountry",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "artist",
+          "raw_x": -0.3515,
+          "raw_y": -0.1967,
+          "cal_x": -0.6471,
+          "cal_y": -0.0847,
+          "shift": 0.0992
+        },
+        {
+          "entity": "181-power",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "content",
+          "raw_x": 0.1352,
+          "raw_y": -0.1778,
+          "cal_x": -0.1492,
+          "cal_y": -0.1827,
+          "shift": 0.1394
+        },
+        {
+          "entity": "1896 Summer Olympics",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "olympic_games",
+          "raw_x": 0.0331,
+          "raw_y": 0.5893,
+          "cal_x": 0.3576,
+          "cal_y": 0.5902,
+          "shift": 0.0327
+        },
+        {
+          "entity": "18th & California/18th & Stout",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.2135,
+          "raw_y": 0.0207,
+          "cal_x": 0.6064,
+          "cal_y": -0.2398,
+          "shift": 0.1577
+        },
+        {
+          "entity": "18th Street NW",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "road",
+          "raw_x": 0.1763,
+          "raw_y": -0.2012,
+          "cal_x": 0.1582,
+          "cal_y": -0.3733,
+          "shift": 0.1185
+        },
+        {
+          "entity": "1900 Summer Olympics",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "olympic_participating_country",
+          "raw_x": 0.0467,
+          "raw_y": 0.6111,
+          "cal_x": 0.4108,
+          "cal_y": 0.5929,
+          "shift": 0.0505
+        },
+        {
+          "entity": "1915 New Orleans hurricane",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "cyclone_affected_area",
+          "raw_x": 0.0628,
+          "raw_y": -0.0285,
+          "cal_x": 0.2041,
+          "cal_y": -0.0835,
+          "shift": 0.0768
+        },
+        {
+          "entity": "1920",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "book_subject",
+          "raw_x": -0.2515,
+          "raw_y": 0.0148,
+          "cal_x": -0.3898,
+          "cal_y": 0.0674,
+          "shift": 0.1556
+        },
+        {
+          "entity": "1921 Persian coup d'état",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.0488,
+          "raw_y": 0.0856,
+          "cal_x": 0.3575,
+          "cal_y": 0.2512,
+          "shift": 0.1606
+        },
+        {
+          "entity": "1924 Summer Olympics",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "olympic_participating_country",
+          "raw_x": 0.0137,
+          "raw_y": 0.6399,
+          "cal_x": 0.4053,
+          "cal_y": 0.6132,
+          "shift": 0.0388
+        },
+        {
+          "entity": "1925 Florida tropical storm",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "tropical_cyclone",
+          "raw_x": 0.059,
+          "raw_y": 0.0116,
+          "cal_x": 0.1306,
+          "cal_y": 0.0014,
+          "shift": 0.0871
+        },
+        {
+          "entity": "1927 NFL Championship Game",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "sports_team",
+          "raw_x": 0.0774,
+          "raw_y": 0.558,
+          "cal_x": 0.3193,
+          "cal_y": 0.6366,
+          "shift": 0.0873
+        },
+        {
+          "entity": "1932 Cuba hurricane",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "cyclone_affected_area",
+          "raw_x": 0.0505,
+          "raw_y": -0.0056,
+          "cal_x": 0.1878,
+          "cal_y": -0.048,
+          "shift": 0.0514
+        },
+        {
+          "entity": "1934 NFL Championship Game",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "sports_championship_event",
+          "raw_x": 0.0641,
+          "raw_y": 0.5729,
+          "cal_x": 0.3245,
+          "cal_y": 0.6375,
+          "shift": 0.0791
+        },
+        {
+          "entity": "1938 lunar eclipse",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "location",
+          "raw_x": 0.0507,
+          "raw_y": 0.0585,
+          "cal_x": 0.1856,
+          "cal_y": 0.3573,
+          "shift": 0.2091
+        },
+        {
+          "entity": "1945",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "author",
+          "raw_x": -0.271,
+          "raw_y": 0.0509,
+          "cal_x": -0.4332,
+          "cal_y": 0.0991,
+          "shift": 0.202
+        },
+        {
+          "entity": "1947 Brooklyn Dodgers season",
+          "degree": 2,
+          "is_long_tail": true,
+          "category": "event",
+          "raw_x": 0.0168,
+          "raw_y": 0.3682,
+          "cal_x": 0.0024,
+          "cal_y": 0.3496,
+          "shift": 0.0829
+        },
+        {
+          "entity": "1947 Major League Baseball season",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "event",
+          "raw_x": 0.037,
+          "raw_y": 0.4062,
+          "cal_x": 0.1813,
+          "cal_y": 0.4275,
+          "shift": 0.033
+        },
+        {
+          "entity": "1948 Winter Olympics",
+          "degree": 1,
+          "is_long_tail": true,
+          "category": "olympic_participating_country",
+          "raw_x": 0.0089,
+          "raw_y": 0.6048,
+          "cal_x": 0.3758,
+          "cal_y": 0.576,
+          "shift": 0.0488
+        }
+      ]
+    }
+  }
+}

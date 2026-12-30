@@ -1,0 +1,33 @@
+[project]
+name = "kg-hybrid-reasoning"
+version = "0.1.0"
+description = "Hybrid Heuristic Search (A*/MCTS), Genetic Optimization, Few-Shot Calibration, and Contrastive RAG for Knowledge Graph Multi-Hop Reasoning & Hallucination Suppression"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "transformers",
+    "accelerate",
+    "sentence-transformers",
+    "networkx",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "httpx",
+    "openai",
+    "python-dotenv",
+    "tqdm",
+    "pyarrow>=27.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend/app"]

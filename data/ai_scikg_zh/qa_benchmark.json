@@ -1,0 +1,2005 @@
+{
+  "dataset": "AI-SciKG-ZH",
+  "stats": {
+    "num_entities": 133,
+    "num_relations": 8,
+    "num_triples": 224,
+    "min_degree": 1,
+    "max_degree": 12,
+    "mean_degree": 3.37,
+    "long_tail_count": 85,
+    "long_tail_ratio": 0.6391,
+    "total_qa": 146,
+    "train_val_count": 54,
+    "test_count": 92,
+    "test_answerable": 69,
+    "test_unanswerable": 23,
+    "test_long_tail": 45
+  },
+  "train_val": [
+    {
+      "id": "ai_010",
+      "question": "SupCon是由哪位学者提出的？",
+      "seed_entities": [
+        "SupCon"
+      ],
+      "answers": [
+        "Prannay Khosla"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_004",
+      "question": "MCTS算法采用的核心机制是什么？",
+      "seed_entities": [
+        "MCTS"
+      ],
+      "answers": [
+        "PUCT探索策略"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_011",
+      "question": "InfoNCE对比损失是由哪位学者提出的？",
+      "seed_entities": [
+        "InfoNCE"
+      ],
+      "answers": [
+        "Aaron van den Oord"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_037",
+      "question": "Self-RAG用于评测幻觉与真实性的基准数据集是什么？",
+      "seed_entities": [
+        "Self-RAG"
+      ],
+      "answers": [
+        "TruthfulQA"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_026",
+      "question": "QLoRA是基于哪个高效微调算法扩展而来的？",
+      "seed_entities": [
+        "QLoRA"
+      ],
+      "answers": [
+        "LoRA"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_025",
+      "question": "FlashAttention是由哪位学者提出的？",
+      "seed_entities": [
+        "FlashAttention"
+      ],
+      "answers": [
+        "Tri Dao"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_031",
+      "question": "CoT思维链提示方法是由哪位学者提出的？",
+      "seed_entities": [
+        "CoT"
+      ],
+      "answers": [
+        "Jason Wei"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_012",
+      "question": "RAG检索增强生成是由哪位学者提出的？",
+      "seed_entities": [
+        "RAG"
+      ],
+      "answers": [
+        "Patrick Lewis"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_005",
+      "question": "Distribution Calibration采用的核心机制是什么？",
+      "seed_entities": [
+        "Distribution Calibration"
+      ],
+      "answers": [
+        "协方差收缩校准"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_033",
+      "question": "MoCo对比学习框架评测于哪个大型视觉数据集？",
+      "seed_entities": [
+        "MoCo"
+      ],
+      "answers": [
+        "ImageNet"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_022",
+      "question": "G-Retriever主要应用于哪项人工智能任务？",
+      "seed_entities": [
+        "G-Retriever"
+      ],
+      "answers": [
+        "知识图谱多跳推理"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_029",
+      "question": "AlphaGo发表于哪本顶级科学期刊？",
+      "seed_entities": [
+        "AlphaGo"
+      ],
+      "answers": [
+        "Nature"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_024",
+      "question": "Qwen2.5是由哪个团队开源的？",
+      "seed_entities": [
+        "Qwen2.5"
+      ],
+      "answers": [
+        "Alibaba Qwen Team"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_019",
+      "question": "Self-RAG发表于哪个学术会议？",
+      "seed_entities": [
+        "Self-RAG"
+      ],
+      "answers": [
+        "ICLR"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_013",
+      "question": "Mamba状态空间模型的核心机制是什么？",
+      "seed_entities": [
+        "Mamba"
+      ],
+      "answers": [
+        "选择性状态空间"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_055",
+      "question": "提出QLoRA的学者所属哪所大学？",
+      "seed_entities": [
+        "QLoRA"
+      ],
+      "answers": [
+        "Carnegie Mellon University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_056",
+      "question": "提出Mamba的学者所属哪些高校？",
+      "seed_entities": [
+        "Mamba"
+      ],
+      "answers": [
+        "Carnegie Mellon University",
+        "Princeton University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_054",
+      "question": "提出LoRA的学者所属哪个研究机构？",
+      "seed_entities": [
+        "LoRA"
+      ],
+      "answers": [
+        "Microsoft Research"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_041",
+      "question": "提出A*算法的学者所属的研究机构是什么？",
+      "seed_entities": [
+        "A*算法"
+      ],
+      "answers": [
+        "SRI International"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_073",
+      "question": "DeepSeek-R1所基于的思维链技术是由哪位学者提出的？",
+      "seed_entities": [
+        "DeepSeek-R1"
+      ],
+      "answers": [
+        "Jason Wei",
+        "Ashish Vaswani"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_053",
+      "question": "提出ToT的学者所属哪所大学？",
+      "seed_entities": [
+        "ToT"
+      ],
+      "answers": [
+        "Princeton University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_068",
+      "question": "SubgraphRAG所基于的检索增强框架最初发表于哪个顶会？",
+      "seed_entities": [
+        "SubgraphRAG"
+      ],
+      "answers": [
+        "NeurIPS"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_049",
+      "question": "提出RAG的学者所属哪家研究机构？",
+      "seed_entities": [
+        "RAG"
+      ],
+      "answers": [
+        "Meta AI"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_066",
+      "question": "G-Retriever所基于的图神经网络是由哪位学者提出的？",
+      "seed_entities": [
+        "G-Retriever"
+      ],
+      "answers": [
+        "Petar Velickovic"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_071",
+      "question": "SARB所基于的图卷积架构发表于哪个顶级会议？",
+      "seed_entities": [
+        "SARB"
+      ],
+      "answers": [
+        "ICLR",
+        "CVPR"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_072",
+      "question": "CLIP所基于的对比损失是由哪位学者提出的？",
+      "seed_entities": [
+        "CLIP"
+      ],
+      "answers": [
+        "Aaron van den Oord",
+        "Ashish Vaswani"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_051",
+      "question": "提出RotatE的学者所属哪所大学？",
+      "seed_entities": [
+        "RotatE"
+      ],
+      "answers": [
+        "Carnegie Mellon University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_078",
+      "question": "提出ReAct的学者还提出了哪个基于树搜索的推理框架？",
+      "seed_entities": [
+        "ReAct"
+      ],
+      "answers": [
+        "ToT"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_045",
+      "question": "提出Distribution Calibration的学者所属哪所高校？",
+      "seed_entities": [
+        "Distribution Calibration"
+      ],
+      "answers": [
+        "University of Technology Sydney"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_064",
+      "question": "QLoRA所基于的微调方法是由哪位学者提出的？",
+      "seed_entities": [
+        "QLoRA"
+      ],
+      "answers": [
+        "Edward Hu"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_083",
+      "question": "QLoRA所基于的微调算法的提出者所属哪个研究机构？",
+      "seed_entities": [
+        "QLoRA"
+      ],
+      "answers": [
+        "Microsoft Research"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_081",
+      "question": "RotatE所基于的前驱模型的提出者所属哪家研究机构？",
+      "seed_entities": [
+        "RotatE"
+      ],
+      "answers": [
+        "Meta AI"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_094",
+      "question": "MoCo所基于的残差网络的提出者所属哪些机构？",
+      "seed_entities": [
+        "MoCo"
+      ],
+      "answers": [
+        "MIT",
+        "Microsoft Research",
+        "Google DeepMind"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_105",
+      "question": "GPT-4所基于的Transformer采用的核心机制是什么？",
+      "seed_entities": [
+        "GPT-4"
+      ],
+      "answers": [
+        "多头自注意力机制"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_106",
+      "question": "提出Mamba的学者之一Tri Dao所属高校还有哪位学者提出了ToT？",
+      "seed_entities": [
+        "Mamba"
+      ],
+      "answers": [
+        "Shunyu Yao"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_096",
+      "question": "提出FlashAttention的学者共同提出的Mamba模型采用的核心机制是什么？",
+      "seed_entities": [
+        "FlashAttention"
+      ],
+      "answers": [
+        "选择性状态空间"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_109",
+      "question": "提出GCN的学者所研制的模型被哪个部分标签多标签识别框架采用？",
+      "seed_entities": [
+        "GCN"
+      ],
+      "answers": [
+        "SARB"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_102",
+      "question": "BERT所基于的Transformer的提出者所属哪个研究团队？",
+      "seed_entities": [
+        "BERT"
+      ],
+      "answers": [
+        "Google Brain"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_092",
+      "question": "GAT图注意力网络所基于的GCN提出者所属哪所高校？",
+      "seed_entities": [
+        "GAT"
+      ],
+      "answers": [
+        "University of Amsterdam",
+        "Google Brain"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_107",
+      "question": "提出TransE的学者所属机构开源了哪个检索增强框架？",
+      "seed_entities": [
+        "TransE"
+      ],
+      "answers": [
+        "RAG",
+        "LLaMA-3"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_090",
+      "question": "DeepSeek-R1所基于的CoT思维链提出者所属哪个研究团队？",
+      "seed_entities": [
+        "DeepSeek-R1"
+      ],
+      "answers": [
+        "Google Brain"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_133",
+      "question": "G-Retriever在气象台风路径预测竞赛TyphoonNet-2029中的排名是多少？",
+      "seed_entities": [
+        "G-Retriever"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_129",
+      "question": "RotatE知识图谱模型在无人机农业喷洒农药剂量配方中的推荐值是多少？",
+      "seed_entities": [
+        "RotatE"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_121",
+      "question": "Mamba状态空间模型与区块链共识算法HyperChain-Z的专利纠纷判决结果是什么？",
+      "seed_entities": [
+        "Mamba"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_125",
+      "question": "Self-RAG是由哪家制药公司用于新冠疫苗分子临床三期试验的？",
+      "seed_entities": [
+        "Self-RAG"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_128",
+      "question": "QLoRA在核聚变托卡马克磁约束控制中的精确等离子体温度是多少？",
+      "seed_entities": [
+        "QLoRA"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_130",
+      "question": "TransE算法是在哪一届奥林匹克数学竞赛上首次发布的？",
+      "seed_entities": [
+        "TransE"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_117",
+      "question": "Qwen2.5的研发团队在南极科考站部署的气候预测子模型叫什么名字？",
+      "seed_entities": [
+        "Qwen2.5"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_141",
+      "question": "不存在的学者张三丰在2026年NeurIPS发表的量子图谱论文叫什么？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_134",
+      "question": "AlphaGo在国际象棋世界锦标赛决赛中击败卡斯帕罗夫的棋谱编号是什么？",
+      "seed_entities": [
+        "AlphaGo"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_111",
+      "question": "量子引力大模型QG-9000是由哪位诺贝尔奖得主在火星实验室提出的？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_137",
+      "question": "MCTS蒙特卡洛树搜索在深海潜水器耐压壳体焊接工艺中的电流参数是多少？",
+      "seed_entities": [
+        "MCTS"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_132",
+      "question": "Distribution Calibration小样本校准方法在航空发动机涡轮叶片铸造中的温度曲线是什么？",
+      "seed_entities": [
+        "Distribution Calibration"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_119",
+      "question": "RoG模型在医疗MRI脑肿瘤分割基准BraTS-2030上的Dice系数是多少？",
+      "seed_entities": [
+        "RoG"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    }
+  ],
+  "test": [
+    {
+      "id": "ai_035",
+      "question": "SubgraphRAG在哪些多跳问答基准数据集上进行评测？",
+      "seed_entities": [
+        "SubgraphRAG"
+      ],
+      "answers": [
+        "WebQSP",
+        "CWQ"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_036",
+      "question": "G-Retriever主要评测于哪个知识图谱问答基准？",
+      "seed_entities": [
+        "G-Retriever"
+      ],
+      "answers": [
+        "WebQSP"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_027",
+      "question": "GAT图注意力网络是由哪位学者提出的？",
+      "seed_entities": [
+        "GAT"
+      ],
+      "answers": [
+        "Petar Velickovic"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_014",
+      "question": "LoRA微调方法的核心机制是什么？",
+      "seed_entities": [
+        "LoRA"
+      ],
+      "answers": [
+        "低秩适应分解"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_023",
+      "question": "DeepSeek-R1是由哪家公司开源的？",
+      "seed_entities": [
+        "DeepSeek-R1"
+      ],
+      "answers": [
+        "DeepSeek AI"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_021",
+      "question": "Ledoit-Wolf收缩估计的核心机制是什么？",
+      "seed_entities": [
+        "Ledoit-Wolf收缩估计"
+      ],
+      "answers": [
+        "协方差收缩校准"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_032",
+      "question": "ReAct智能体框架发表于哪个顶会？",
+      "seed_entities": [
+        "ReAct"
+      ],
+      "answers": [
+        "ICLR"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_038",
+      "question": "SimCSE是基于哪个预训练语言模型构建的？",
+      "seed_entities": [
+        "SimCSE"
+      ],
+      "answers": [
+        "BERT"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_030",
+      "question": "A*算法最初发表于哪本学术期刊？",
+      "seed_entities": [
+        "A*算法"
+      ],
+      "answers": [
+        "IEEE TSSC"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_020",
+      "question": "SimCSE发表于哪个自然语言处理会议？",
+      "seed_entities": [
+        "SimCSE"
+      ],
+      "answers": [
+        "EMNLP"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_017",
+      "question": "GraphRAG是由哪家研究机构开源的？",
+      "seed_entities": [
+        "GraphRAG"
+      ],
+      "answers": [
+        "Microsoft Research"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_040",
+      "question": "GraphRAG主要应用于哪项人工智能任务？",
+      "seed_entities": [
+        "GraphRAG"
+      ],
+      "answers": [
+        "检索增强问答"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_034",
+      "question": "RotatE在哪些知识图谱补全数据集上进行了评测？",
+      "seed_entities": [
+        "RotatE"
+      ],
+      "answers": [
+        "FB15k-237",
+        "WN18RR"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_003",
+      "question": "Transformer架构的核心机制是什么？",
+      "seed_entities": [
+        "Transformer"
+      ],
+      "answers": [
+        "多头自注意力机制"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_001",
+      "question": "A*算法是由哪位学者提出的？",
+      "seed_entities": [
+        "A*算法"
+      ],
+      "answers": [
+        "Peter Hart"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_039",
+      "question": "Ledoit-Wolf收缩估计主要应用于哪项学习任务？",
+      "seed_entities": [
+        "Ledoit-Wolf收缩估计"
+      ],
+      "answers": [
+        "小样本表征学习"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_028",
+      "question": "GCN图卷积网络是由哪位学者提出的？",
+      "seed_entities": [
+        "GCN"
+      ],
+      "answers": [
+        "Thomas Kipf"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_006",
+      "question": "SARB发表于哪个顶级学术会议？",
+      "seed_entities": [
+        "SARB"
+      ],
+      "answers": [
+        "AAAI"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_007",
+      "question": "RoG发表于哪个顶级学术会议？",
+      "seed_entities": [
+        "RoG"
+      ],
+      "answers": [
+        "ICLR"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_009",
+      "question": "RotatE是在哪个基础知识图谱嵌入模型上改进而来的？",
+      "seed_entities": [
+        "RotatE"
+      ],
+      "answers": [
+        "TransE"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_015",
+      "question": "SARB主要在哪个公开基准数据集上进行评测？",
+      "seed_entities": [
+        "SARB"
+      ],
+      "answers": [
+        "MS-COCO"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_016",
+      "question": "Distribution Calibration主要评测于哪个小样本数据集？",
+      "seed_entities": [
+        "Distribution Calibration"
+      ],
+      "answers": [
+        "miniImageNet"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_018",
+      "question": "SubgraphRAG的核心防幻觉机制是什么？",
+      "seed_entities": [
+        "SubgraphRAG"
+      ],
+      "answers": [
+        "证据链忠实度校验"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_002",
+      "question": "遗传算法是由哪位学者提出的？",
+      "seed_entities": [
+        "遗传算法"
+      ],
+      "answers": [
+        "John Holland"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_008",
+      "question": "ToG是由哪位学者提出的？",
+      "seed_entities": [
+        "ToG"
+      ],
+      "answers": [
+        "Jiashuo Sun"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "1-hop"
+    },
+    {
+      "id": "ai_044",
+      "question": "提出ToG的学者所属哪所高校？",
+      "seed_entities": [
+        "ToG"
+      ],
+      "answers": [
+        "Tsinghua University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_069",
+      "question": "Self-RAG所基于的框架是由哪位学者提出的？",
+      "seed_entities": [
+        "Self-RAG"
+      ],
+      "answers": [
+        "Patrick Lewis"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_062",
+      "question": "AlphaGo所依赖的树搜索算法采用的核心机制是什么？",
+      "seed_entities": [
+        "AlphaGo"
+      ],
+      "answers": [
+        "PUCT探索策略",
+        "残差跳跃连接"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_076",
+      "question": "GAT所基于的图卷积网络是由哪位学者提出的？",
+      "seed_entities": [
+        "GAT"
+      ],
+      "answers": [
+        "Thomas Kipf",
+        "Ashish Vaswani"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_074",
+      "question": "ReAct所基于的推理技术发表于哪个顶会？",
+      "seed_entities": [
+        "ReAct"
+      ],
+      "answers": [
+        "NeurIPS"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_042",
+      "question": "提出遗传算法的学者所属哪所大学？",
+      "seed_entities": [
+        "遗传算法"
+      ],
+      "answers": [
+        "University of Michigan"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_077",
+      "question": "提出FlashAttention的学者还参与提出了哪个状态空间模型？",
+      "seed_entities": [
+        "FlashAttention"
+      ],
+      "answers": [
+        "Mamba"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_079",
+      "question": "提出ResNet的学者还提出了哪个对比学习框架？",
+      "seed_entities": [
+        "ResNet"
+      ],
+      "answers": [
+        "MoCo"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_047",
+      "question": "提出SupCon的学者所属哪个研究机构？",
+      "seed_entities": [
+        "SupCon"
+      ],
+      "answers": [
+        "Google Brain"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_059",
+      "question": "提出AlphaGo的学者所属哪个研究实验室？",
+      "seed_entities": [
+        "AlphaGo"
+      ],
+      "answers": [
+        "Google DeepMind"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_052",
+      "question": "提出GCN的学者所属哪所高校？",
+      "seed_entities": [
+        "GCN"
+      ],
+      "answers": [
+        "University of Amsterdam"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_060",
+      "question": "提出MoCo的学者所属哪些研究机构？",
+      "seed_entities": [
+        "MoCo"
+      ],
+      "answers": [
+        "MIT",
+        "Microsoft Research"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_061",
+      "question": "RotatE所基于的前驱知识图谱嵌入模型是由哪位学者提出的？",
+      "seed_entities": [
+        "RotatE"
+      ],
+      "answers": [
+        "Antoine Bordes"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_067",
+      "question": "ToT思维树所基于的经典搜索算法最初发表于哪本期刊？",
+      "seed_entities": [
+        "ToT"
+      ],
+      "answers": [
+        "IEEE TSSC",
+        "NeurIPS"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_050",
+      "question": "提出TransE的学者所属哪家研究机构？",
+      "seed_entities": [
+        "TransE"
+      ],
+      "answers": [
+        "Meta AI"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_058",
+      "question": "提出GAN的学者所属哪所大学？",
+      "seed_entities": [
+        "GAN"
+      ],
+      "answers": [
+        "University of Montreal"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_046",
+      "question": "提出SARB的学者所属哪所大学？",
+      "seed_entities": [
+        "SARB"
+      ],
+      "answers": [
+        "Sun Yat-sen University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_065",
+      "question": "SimCSE所基于的预训练模型是由哪位学者提出的？",
+      "seed_entities": [
+        "SimCSE"
+      ],
+      "answers": [
+        "Jacob Devlin",
+        "Aaron van den Oord"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_048",
+      "question": "提出InfoNCE的学者所属哪个实验室？",
+      "seed_entities": [
+        "InfoNCE"
+      ],
+      "answers": [
+        "Google DeepMind"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_075",
+      "question": "MoCo所基于的残差网络最初发表于哪个顶会？",
+      "seed_entities": [
+        "MoCo"
+      ],
+      "answers": [
+        "CVPR"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_070",
+      "question": "GraphRAG所基于的检索增强框架主要解决哪两项任务？",
+      "seed_entities": [
+        "GraphRAG"
+      ],
+      "answers": [
+        "检索增强问答",
+        "大模型幻觉抑制"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_043",
+      "question": "提出RoG的学者所属哪所研究机构？",
+      "seed_entities": [
+        "RoG"
+      ],
+      "answers": [
+        "Monash University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_057",
+      "question": "提出BERT的学者所属哪个团队？",
+      "seed_entities": [
+        "BERT"
+      ],
+      "answers": [
+        "Google Brain"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_080",
+      "question": "提出CLIP的学者还参与研发了哪个大模型？",
+      "seed_entities": [
+        "CLIP"
+      ],
+      "answers": [
+        "GPT-4"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_063",
+      "question": "SupCon所基于的对比损失是由哪位学者提出的？",
+      "seed_entities": [
+        "SupCon"
+      ],
+      "answers": [
+        "Aaron van den Oord"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "2-hop"
+    },
+    {
+      "id": "ai_084",
+      "question": "SimCSE所基于的语言模型的提出者所属哪个研究团队？",
+      "seed_entities": [
+        "SimCSE"
+      ],
+      "answers": [
+        "Google Brain",
+        "Google DeepMind"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_097",
+      "question": "提出ReAct的学者共同提出的ToT框架采用了哪种经典启发式搜索核心机制？",
+      "seed_entities": [
+        "ReAct"
+      ],
+      "answers": [
+        "启发式估价函数"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_085",
+      "question": "G-Retriever所基于的图注意力网络的提出者所属哪些机构？",
+      "seed_entities": [
+        "G-Retriever"
+      ],
+      "answers": [
+        "University of Cambridge",
+        "Google DeepMind"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_087",
+      "question": "Self-RAG所基于的RAG框架的提出者所属哪家机构？",
+      "seed_entities": [
+        "Self-RAG"
+      ],
+      "answers": [
+        "Meta AI"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_100",
+      "question": "ToG所基于的CoT思维链的提出者所属哪个研究团队？",
+      "seed_entities": [
+        "ToG"
+      ],
+      "answers": [
+        "Google Brain",
+        "Meta AI"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_099",
+      "question": "RoG所基于的RAG框架在哪个跨文档多跳问答基准上评测？",
+      "seed_entities": [
+        "RoG"
+      ],
+      "answers": [
+        "HotpotQA"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_103",
+      "question": "LLaMA-3所基于的Transformer发表于哪个顶会？",
+      "seed_entities": [
+        "LLaMA-3"
+      ],
+      "answers": [
+        "NeurIPS"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_082",
+      "question": "SupCon所基于的对比损失的提出者所属哪个研究实验室？",
+      "seed_entities": [
+        "SupCon"
+      ],
+      "answers": [
+        "Google DeepMind"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_091",
+      "question": "ReAct所基于的CoT思维链提出者所属哪个研究团队？",
+      "seed_entities": [
+        "ReAct"
+      ],
+      "answers": [
+        "Google Brain"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_108",
+      "question": "提出BERT的学者所属研究团队还提出了哪个监督对比学习方法？",
+      "seed_entities": [
+        "BERT"
+      ],
+      "answers": [
+        "SupCon",
+        "CoT",
+        "Transformer"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_110",
+      "question": "提出A*算法的研究所关联的经典算法被哪个大模型树推理框架借鉴？",
+      "seed_entities": [
+        "A*算法"
+      ],
+      "answers": [
+        "ToT"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_101",
+      "question": "AlphaGo所基于的ResNet的提出者所属哪些机构？",
+      "seed_entities": [
+        "AlphaGo"
+      ],
+      "answers": [
+        "MIT",
+        "Microsoft Research"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_089",
+      "question": "ToT思维树所基于的A*算法的提出者所属哪个研究所？",
+      "seed_entities": [
+        "ToT"
+      ],
+      "answers": [
+        "SRI International",
+        "Google Brain"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_093",
+      "question": "SARB所基于的GCN图卷积网络提出者所属哪所高校？",
+      "seed_entities": [
+        "SARB"
+      ],
+      "answers": [
+        "University of Amsterdam",
+        "MIT",
+        "Microsoft Research"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_095",
+      "question": "CLIP所基于的InfoNCE对比损失的提出者所属哪个实验室？",
+      "seed_entities": [
+        "CLIP"
+      ],
+      "answers": [
+        "Google DeepMind",
+        "Google Brain"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_086",
+      "question": "SubgraphRAG所基于的RAG框架的提出者所属哪家研究机构？",
+      "seed_entities": [
+        "SubgraphRAG"
+      ],
+      "answers": [
+        "Meta AI"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_088",
+      "question": "GraphRAG所基于的RAG框架的提出者所属哪家研究机构？",
+      "seed_entities": [
+        "GraphRAG"
+      ],
+      "answers": [
+        "Meta AI"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_104",
+      "question": "Qwen2.5所基于的Transformer提出者是哪位学者？",
+      "seed_entities": [
+        "Qwen2.5"
+      ],
+      "answers": [
+        "Ashish Vaswani"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": true,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_098",
+      "question": "提出ResNet的学者同时提出的MoCo框架在哪个大型视觉基准上评测？",
+      "seed_entities": [
+        "ResNet"
+      ],
+      "answers": [
+        "ImageNet"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "is_long_tail": false,
+      "category": "3-hop"
+    },
+    {
+      "id": "ai_140",
+      "question": "未知虚构模型HyperOmni-X999的核心注意力机制与开源协议是什么？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_120",
+      "question": "ToG框架是由哪家汽车制造商用于自动驾驶激光雷达硬件封装的？",
+      "seed_entities": [
+        "ToG"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_143",
+      "question": "火星人工智能研究院在2027年发布的星际知识图谱引擎叫什么名字？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_123",
+      "question": "GraphRAG在海底光缆故障定位数据集OceanCable-7上的召回率是多少？",
+      "seed_entities": [
+        "GraphRAG"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_142",
+      "question": "虚构基准数据集MegaHallucination-V9包含多少条三维点云标注？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_124",
+      "question": "SubgraphRAG在股票高频量化套利策略中的年化收益率是多少？",
+      "seed_entities": [
+        "SubgraphRAG"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_116",
+      "question": "DeepSeek-R1在古代甲骨文破译数据集OracleNet上的BLEU值是多少？",
+      "seed_entities": [
+        "DeepSeek-R1"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_131",
+      "question": "SupCon监督对比学习在天文射电望远镜黑洞成像中的具体焦距参数是什么？",
+      "seed_entities": [
+        "SupCon"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_139",
+      "question": "Ledoit-Wolf收缩估计在火山地震预测网VolcanoAI-500上的准确率是多少？",
+      "seed_entities": [
+        "Ledoit-Wolf收缩估计"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_114",
+      "question": "遗传算法在火星漫游车电池电解液配方中的最优温度参数是多少？",
+      "seed_entities": [
+        "遗传算法"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_112",
+      "question": "A*算法在2025年的蛋白质折叠晶体衍射数据集FoldX-99上的精确得分是多少？",
+      "seed_entities": [
+        "A*算法"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_135",
+      "question": "BERT模型在高铁轨道超声波探伤系统中的采购合同编号是多少？",
+      "seed_entities": [
+        "BERT"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_113",
+      "question": "Transformer架构是由艾萨克·牛顿在剑桥大学哪一年发表的？",
+      "seed_entities": [
+        "Transformer"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_146",
+      "question": "超光速检索增强网络WarpRAG的开源GitHub星标数量是多少？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_144",
+      "question": "神经符号量子芯片NeuroQ-7nm的功耗与主频参数是多少？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_115",
+      "question": "GPT-4的完整私有权重参数量与机密训练芯片序列号是什么？",
+      "seed_entities": [
+        "GPT-4"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_118",
+      "question": "SARB框架的作者曾经在NASA月球探测任务中设计的推进器型号是什么？",
+      "seed_entities": [
+        "SARB"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_122",
+      "question": "FlashAttention的作者在2028年获得的菲尔兹奖获奖论文题目是什么？",
+      "seed_entities": [
+        "FlashAttention"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_136",
+      "question": "ResNet残差网络是由哪位建筑设计师用于巴黎埃菲尔铁塔结构加固的？",
+      "seed_entities": [
+        "ResNet"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_138",
+      "question": "InfoNCE对比损失函数的发明者在经济学领域提出的货币通缩定律叫什么？",
+      "seed_entities": [
+        "InfoNCE"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_127",
+      "question": "LoRA微调算法的作者在1990年出版的古典文学专著叫什么？",
+      "seed_entities": [
+        "LoRA"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_145",
+      "question": "大模型幻觉零误差定理是由哪位中世纪哲学家证明的？",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "ai_126",
+      "question": "SimCSE模型在音乐交响乐作曲大赛中的获奖曲目名称是什么？",
+      "seed_entities": [
+        "SimCSE"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    }
+  ]
+}

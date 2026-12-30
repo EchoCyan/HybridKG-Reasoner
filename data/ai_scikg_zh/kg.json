@@ -1,0 +1,1400 @@
+{
+  "name": "AI-SciKG-ZH",
+  "language": "zh",
+  "triples": [
+    [
+      "Ashish Vaswani",
+      "所属机构",
+      "Google Brain"
+    ],
+    [
+      "Geoffrey Hinton",
+      "所属机构",
+      "University of Toronto"
+    ],
+    [
+      "Yann LeCun",
+      "所属机构",
+      "Meta AI"
+    ],
+    [
+      "Yoshua Bengio",
+      "所属机构",
+      "University of Montreal"
+    ],
+    [
+      "Kaiming He",
+      "所属机构",
+      "MIT"
+    ],
+    [
+      "Kaiming He",
+      "所属机构",
+      "Microsoft Research"
+    ],
+    [
+      "Jacob Devlin",
+      "所属机构",
+      "Google Brain"
+    ],
+    [
+      "Alec Radford",
+      "所属机构",
+      "OpenAI"
+    ],
+    [
+      "Ilya Sutskever",
+      "所属机构",
+      "OpenAI"
+    ],
+    [
+      "Ilya Sutskever",
+      "所属机构",
+      "University of Toronto"
+    ],
+    [
+      "David Silver",
+      "所属机构",
+      "Google DeepMind"
+    ],
+    [
+      "Ian Goodfellow",
+      "所属机构",
+      "University of Montreal"
+    ],
+    [
+      "Peter Hart",
+      "所属机构",
+      "SRI International"
+    ],
+    [
+      "John Holland",
+      "所属机构",
+      "University of Michigan"
+    ],
+    [
+      "Antoine Bordes",
+      "所属机构",
+      "Meta AI"
+    ],
+    [
+      "Thomas Kipf",
+      "所属机构",
+      "University of Amsterdam"
+    ],
+    [
+      "Petar Velickovic",
+      "所属机构",
+      "University of Cambridge"
+    ],
+    [
+      "Petar Velickovic",
+      "所属机构",
+      "Google DeepMind"
+    ],
+    [
+      "Patrick Lewis",
+      "所属机构",
+      "Meta AI"
+    ],
+    [
+      "Jason Wei",
+      "所属机构",
+      "Google Brain"
+    ],
+    [
+      "Shunyu Yao",
+      "所属机构",
+      "Princeton University"
+    ],
+    [
+      "Prannay Khosla",
+      "所属机构",
+      "Google Brain"
+    ],
+    [
+      "Aaron van den Oord",
+      "所属机构",
+      "Google DeepMind"
+    ],
+    [
+      "Linhao Luo",
+      "所属机构",
+      "Monash University"
+    ],
+    [
+      "Jiashuo Sun",
+      "所属机构",
+      "Tsinghua University"
+    ],
+    [
+      "Zhiqing Sun",
+      "所属机构",
+      "Carnegie Mellon University"
+    ],
+    [
+      "Tim Dettmers",
+      "所属机构",
+      "Carnegie Mellon University"
+    ],
+    [
+      "Edward Hu",
+      "所属机构",
+      "Microsoft Research"
+    ],
+    [
+      "Albert Gu",
+      "所属机构",
+      "Carnegie Mellon University"
+    ],
+    [
+      "Tri Dao",
+      "所属机构",
+      "Princeton University"
+    ],
+    [
+      "Shuo Yang",
+      "所属机构",
+      "University of Technology Sydney"
+    ],
+    [
+      "Tianshui Chen",
+      "所属机构",
+      "Sun Yat-sen University"
+    ],
+    [
+      "Ashish Vaswani",
+      "提出",
+      "Transformer"
+    ],
+    [
+      "Geoffrey Hinton",
+      "提出",
+      "AlexNet"
+    ],
+    [
+      "Ilya Sutskever",
+      "提出",
+      "AlexNet"
+    ],
+    [
+      "Kaiming He",
+      "提出",
+      "ResNet"
+    ],
+    [
+      "Kaiming He",
+      "提出",
+      "MoCo"
+    ],
+    [
+      "Jacob Devlin",
+      "提出",
+      "BERT"
+    ],
+    [
+      "Alec Radford",
+      "提出",
+      "CLIP"
+    ],
+    [
+      "Alec Radford",
+      "提出",
+      "GPT-4"
+    ],
+    [
+      "David Silver",
+      "提出",
+      "AlphaGo"
+    ],
+    [
+      "Ian Goodfellow",
+      "提出",
+      "GAN"
+    ],
+    [
+      "Peter Hart",
+      "提出",
+      "A*算法"
+    ],
+    [
+      "John Holland",
+      "提出",
+      "遗传算法"
+    ],
+    [
+      "Antoine Bordes",
+      "提出",
+      "TransE"
+    ],
+    [
+      "Thomas Kipf",
+      "提出",
+      "GCN"
+    ],
+    [
+      "Petar Velickovic",
+      "提出",
+      "GAT"
+    ],
+    [
+      "Patrick Lewis",
+      "提出",
+      "RAG"
+    ],
+    [
+      "Jason Wei",
+      "提出",
+      "CoT"
+    ],
+    [
+      "Shunyu Yao",
+      "提出",
+      "ReAct"
+    ],
+    [
+      "Shunyu Yao",
+      "提出",
+      "ToT"
+    ],
+    [
+      "Prannay Khosla",
+      "提出",
+      "SupCon"
+    ],
+    [
+      "Aaron van den Oord",
+      "提出",
+      "InfoNCE"
+    ],
+    [
+      "Linhao Luo",
+      "提出",
+      "RoG"
+    ],
+    [
+      "Jiashuo Sun",
+      "提出",
+      "ToG"
+    ],
+    [
+      "Zhiqing Sun",
+      "提出",
+      "RotatE"
+    ],
+    [
+      "Edward Hu",
+      "提出",
+      "LoRA"
+    ],
+    [
+      "Tim Dettmers",
+      "提出",
+      "QLoRA"
+    ],
+    [
+      "Albert Gu",
+      "提出",
+      "Mamba"
+    ],
+    [
+      "Tri Dao",
+      "提出",
+      "FlashAttention"
+    ],
+    [
+      "Tri Dao",
+      "提出",
+      "Mamba"
+    ],
+    [
+      "Rémi Coulom",
+      "提出",
+      "MCTS"
+    ],
+    [
+      "Levente Kocsis",
+      "提出",
+      "UCT算法"
+    ],
+    [
+      "Shuo Yang",
+      "提出",
+      "Distribution Calibration"
+    ],
+    [
+      "Tianshui Chen",
+      "提出",
+      "SARB"
+    ],
+    [
+      "GPT-4",
+      "开源方",
+      "OpenAI"
+    ],
+    [
+      "Qwen2.5",
+      "开源方",
+      "Alibaba Qwen Team"
+    ],
+    [
+      "DeepSeek-R1",
+      "开源方",
+      "DeepSeek AI"
+    ],
+    [
+      "LLaMA-3",
+      "开源方",
+      "Meta AI"
+    ],
+    [
+      "RAG",
+      "开源方",
+      "Meta AI"
+    ],
+    [
+      "BERT",
+      "开源方",
+      "Google Brain"
+    ],
+    [
+      "Transformer",
+      "开源方",
+      "Google Brain"
+    ],
+    [
+      "AlphaGo",
+      "开源方",
+      "Google DeepMind"
+    ],
+    [
+      "ResNet",
+      "开源方",
+      "Microsoft Research"
+    ],
+    [
+      "LoRA",
+      "开源方",
+      "Microsoft Research"
+    ],
+    [
+      "GraphRAG",
+      "开源方",
+      "Microsoft Research"
+    ],
+    [
+      "RoG",
+      "开源方",
+      "Monash University"
+    ],
+    [
+      "ToG",
+      "开源方",
+      "Tsinghua University"
+    ],
+    [
+      "BERT",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "GPT-4",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "Qwen2.5",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "DeepSeek-R1",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "DeepSeek-R1",
+      "基于",
+      "CoT"
+    ],
+    [
+      "LLaMA-3",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "CLIP",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "CLIP",
+      "基于",
+      "InfoNCE"
+    ],
+    [
+      "AlphaGo",
+      "基于",
+      "MCTS"
+    ],
+    [
+      "AlphaGo",
+      "基于",
+      "ResNet"
+    ],
+    [
+      "MCTS",
+      "基于",
+      "UCT算法"
+    ],
+    [
+      "ToT",
+      "基于",
+      "CoT"
+    ],
+    [
+      "ToT",
+      "基于",
+      "A*算法"
+    ],
+    [
+      "ReAct",
+      "基于",
+      "CoT"
+    ],
+    [
+      "RoG",
+      "基于",
+      "RAG"
+    ],
+    [
+      "RoG",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "ToG",
+      "基于",
+      "RAG"
+    ],
+    [
+      "ToG",
+      "基于",
+      "CoT"
+    ],
+    [
+      "RotatE",
+      "基于",
+      "TransE"
+    ],
+    [
+      "GAT",
+      "基于",
+      "GCN"
+    ],
+    [
+      "GAT",
+      "基于",
+      "Transformer"
+    ],
+    [
+      "QLoRA",
+      "基于",
+      "LoRA"
+    ],
+    [
+      "SupCon",
+      "基于",
+      "InfoNCE"
+    ],
+    [
+      "MoCo",
+      "基于",
+      "InfoNCE"
+    ],
+    [
+      "MoCo",
+      "基于",
+      "ResNet"
+    ],
+    [
+      "SARB",
+      "基于",
+      "ResNet"
+    ],
+    [
+      "SARB",
+      "基于",
+      "GCN"
+    ],
+    [
+      "GraphRAG",
+      "基于",
+      "RAG"
+    ],
+    [
+      "SubgraphRAG",
+      "基于",
+      "RAG"
+    ],
+    [
+      "Self-RAG",
+      "基于",
+      "RAG"
+    ],
+    [
+      "G-Retriever",
+      "基于",
+      "GAT"
+    ],
+    [
+      "SimCSE",
+      "基于",
+      "BERT"
+    ],
+    [
+      "SimCSE",
+      "基于",
+      "InfoNCE"
+    ],
+    [
+      "Transformer",
+      "核心机制",
+      "多头自注意力机制"
+    ],
+    [
+      "BERT",
+      "核心机制",
+      "多头自注意力机制"
+    ],
+    [
+      "FlashAttention",
+      "核心机制",
+      "多头自注意力机制"
+    ],
+    [
+      "A*算法",
+      "核心机制",
+      "启发式估价函数"
+    ],
+    [
+      "ToT",
+      "核心机制",
+      "启发式估价函数"
+    ],
+    [
+      "MCTS",
+      "核心机制",
+      "PUCT探索策略"
+    ],
+    [
+      "AlphaGo",
+      "核心机制",
+      "PUCT探索策略"
+    ],
+    [
+      "UCT算法",
+      "核心机制",
+      "PUCT探索策略"
+    ],
+    [
+      "遗传算法",
+      "核心机制",
+      "交叉与变异算子"
+    ],
+    [
+      "SupCon",
+      "核心机制",
+      "对比损失重排"
+    ],
+    [
+      "InfoNCE",
+      "核心机制",
+      "对比损失重排"
+    ],
+    [
+      "CLIP",
+      "核心机制",
+      "对比损失重排"
+    ],
+    [
+      "MoCo",
+      "核心机制",
+      "对比损失重排"
+    ],
+    [
+      "SimCSE",
+      "核心机制",
+      "对比损失重排"
+    ],
+    [
+      "Distribution Calibration",
+      "核心机制",
+      "协方差收缩校准"
+    ],
+    [
+      "Ledoit-Wolf收缩估计",
+      "核心机制",
+      "协方差收缩校准"
+    ],
+    [
+      "RoG",
+      "核心机制",
+      "证据链忠实度校验"
+    ],
+    [
+      "ToG",
+      "核心机制",
+      "证据链忠实度校验"
+    ],
+    [
+      "SubgraphRAG",
+      "核心机制",
+      "证据链忠实度校验"
+    ],
+    [
+      "Self-RAG",
+      "核心机制",
+      "证据链忠实度校验"
+    ],
+    [
+      "ResNet",
+      "核心机制",
+      "残差跳跃连接"
+    ],
+    [
+      "LoRA",
+      "核心机制",
+      "低秩适应分解"
+    ],
+    [
+      "QLoRA",
+      "核心机制",
+      "低秩适应分解"
+    ],
+    [
+      "GCN",
+      "核心机制",
+      "邻域消息传递"
+    ],
+    [
+      "GAT",
+      "核心机制",
+      "邻域消息传递"
+    ],
+    [
+      "SARB",
+      "核心机制",
+      "邻域消息传递"
+    ],
+    [
+      "G-Retriever",
+      "核心机制",
+      "邻域消息传递"
+    ],
+    [
+      "CoT",
+      "核心机制",
+      "思维链逐步推理"
+    ],
+    [
+      "ReAct",
+      "核心机制",
+      "思维链逐步推理"
+    ],
+    [
+      "DeepSeek-R1",
+      "核心机制",
+      "思维链逐步推理"
+    ],
+    [
+      "Mamba",
+      "核心机制",
+      "选择性状态空间"
+    ],
+    [
+      "A*算法",
+      "应用于",
+      "路径规划与组合搜索"
+    ],
+    [
+      "MCTS",
+      "应用于",
+      "路径规划与组合搜索"
+    ],
+    [
+      "AlphaGo",
+      "应用于",
+      "路径规划与组合搜索"
+    ],
+    [
+      "遗传算法",
+      "应用于",
+      "多目标超参数优化"
+    ],
+    [
+      "RoG",
+      "应用于",
+      "知识图谱多跳推理"
+    ],
+    [
+      "ToG",
+      "应用于",
+      "知识图谱多跳推理"
+    ],
+    [
+      "SubgraphRAG",
+      "应用于",
+      "知识图谱多跳推理"
+    ],
+    [
+      "G-Retriever",
+      "应用于",
+      "知识图谱多跳推理"
+    ],
+    [
+      "RAG",
+      "应用于",
+      "检索增强问答"
+    ],
+    [
+      "RAG",
+      "应用于",
+      "大模型幻觉抑制"
+    ],
+    [
+      "RoG",
+      "应用于",
+      "大模型幻觉抑制"
+    ],
+    [
+      "ToG",
+      "应用于",
+      "大模型幻觉抑制"
+    ],
+    [
+      "GraphRAG",
+      "应用于",
+      "检索增强问答"
+    ],
+    [
+      "Self-RAG",
+      "应用于",
+      "大模型幻觉抑制"
+    ],
+    [
+      "TransE",
+      "应用于",
+      "知识图谱补全"
+    ],
+    [
+      "RotatE",
+      "应用于",
+      "知识图谱补全"
+    ],
+    [
+      "GCN",
+      "应用于",
+      "图节点分类与推理"
+    ],
+    [
+      "GAT",
+      "应用于",
+      "图节点分类与推理"
+    ],
+    [
+      "ResNet",
+      "应用于",
+      "图像分类与视觉识别"
+    ],
+    [
+      "AlexNet",
+      "应用于",
+      "图像分类与视觉识别"
+    ],
+    [
+      "CLIP",
+      "应用于",
+      "图像分类与视觉识别"
+    ],
+    [
+      "MoCo",
+      "应用于",
+      "图像分类与视觉识别"
+    ],
+    [
+      "SARB",
+      "应用于",
+      "部分标签多标签识别"
+    ],
+    [
+      "Distribution Calibration",
+      "应用于",
+      "小样本表征学习"
+    ],
+    [
+      "SupCon",
+      "应用于",
+      "小样本表征学习"
+    ],
+    [
+      "Ledoit-Wolf收缩估计",
+      "应用于",
+      "小样本表征学习"
+    ],
+    [
+      "LoRA",
+      "应用于",
+      "大语言模型高效微调"
+    ],
+    [
+      "QLoRA",
+      "应用于",
+      "大语言模型高效微调"
+    ],
+    [
+      "CoT",
+      "应用于",
+      "知识图谱多跳推理"
+    ],
+    [
+      "ReAct",
+      "应用于",
+      "检索增强问答"
+    ],
+    [
+      "ToT",
+      "应用于",
+      "路径规划与组合搜索"
+    ],
+    [
+      "DeepSeek-R1",
+      "应用于",
+      "知识图谱多跳推理"
+    ],
+    [
+      "Qwen2.5",
+      "应用于",
+      "检索增强问答"
+    ],
+    [
+      "Transformer",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "AlexNet",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "GAN",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "TransE",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "RAG",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "CoT",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "ToT",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "SupCon",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "QLoRA",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "FlashAttention",
+      "发表于",
+      "NeurIPS"
+    ],
+    [
+      "BERT",
+      "发表于",
+      "ACL"
+    ],
+    [
+      "ResNet",
+      "发表于",
+      "CVPR"
+    ],
+    [
+      "MoCo",
+      "发表于",
+      "CVPR"
+    ],
+    [
+      "CLIP",
+      "发表于",
+      "ICML"
+    ],
+    [
+      "GCN",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "GAT",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "RotatE",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "LoRA",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "ReAct",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "RoG",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "ToG",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "Distribution Calibration",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "Self-RAG",
+      "发表于",
+      "ICLR"
+    ],
+    [
+      "SARB",
+      "发表于",
+      "AAAI"
+    ],
+    [
+      "AlphaGo",
+      "发表于",
+      "Nature"
+    ],
+    [
+      "A*算法",
+      "发表于",
+      "IEEE TSSC"
+    ],
+    [
+      "SimCSE",
+      "发表于",
+      "EMNLP"
+    ],
+    [
+      "RoG",
+      "评测于",
+      "WebQSP"
+    ],
+    [
+      "RoG",
+      "评测于",
+      "CWQ"
+    ],
+    [
+      "ToG",
+      "评测于",
+      "WebQSP"
+    ],
+    [
+      "ToG",
+      "评测于",
+      "CWQ"
+    ],
+    [
+      "SubgraphRAG",
+      "评测于",
+      "WebQSP"
+    ],
+    [
+      "SubgraphRAG",
+      "评测于",
+      "CWQ"
+    ],
+    [
+      "G-Retriever",
+      "评测于",
+      "WebQSP"
+    ],
+    [
+      "TransE",
+      "评测于",
+      "FB15k-237"
+    ],
+    [
+      "RotatE",
+      "评测于",
+      "FB15k-237"
+    ],
+    [
+      "RotatE",
+      "评测于",
+      "WN18RR"
+    ],
+    [
+      "RAG",
+      "评测于",
+      "HotpotQA"
+    ],
+    [
+      "ReAct",
+      "评测于",
+      "HotpotQA"
+    ],
+    [
+      "Self-RAG",
+      "评测于",
+      "TruthfulQA"
+    ],
+    [
+      "GPT-4",
+      "评测于",
+      "TruthfulQA"
+    ],
+    [
+      "ResNet",
+      "评测于",
+      "ImageNet"
+    ],
+    [
+      "AlexNet",
+      "评测于",
+      "ImageNet"
+    ],
+    [
+      "MoCo",
+      "评测于",
+      "ImageNet"
+    ],
+    [
+      "SARB",
+      "评测于",
+      "MS-COCO"
+    ],
+    [
+      "Distribution Calibration",
+      "评测于",
+      "miniImageNet"
+    ],
+    [
+      "SupCon",
+      "评测于",
+      "ImageNet"
+    ],
+    [
+      "ToG",
+      "评测于",
+      "MetaQA"
+    ],
+    [
+      "RoG",
+      "评测于",
+      "MetaQA"
+    ]
+  ],
+  "entity_types": {
+    "Ashish Vaswani": "学者",
+    "Geoffrey Hinton": "学者",
+    "Yann LeCun": "学者",
+    "Yoshua Bengio": "学者",
+    "Kaiming He": "学者",
+    "Jacob Devlin": "学者",
+    "Alec Radford": "学者",
+    "Ilya Sutskever": "学者",
+    "David Silver": "学者",
+    "Ian Goodfellow": "学者",
+    "Peter Hart": "学者",
+    "John Holland": "学者",
+    "Antoine Bordes": "学者",
+    "Thomas Kipf": "学者",
+    "Petar Velickovic": "学者",
+    "Patrick Lewis": "学者",
+    "Jason Wei": "学者",
+    "Shunyu Yao": "学者",
+    "Prannay Khosla": "学者",
+    "Aaron van den Oord": "学者",
+    "Linhao Luo": "学者",
+    "Jiashuo Sun": "学者",
+    "Zhiqing Sun": "学者",
+    "Tim Dettmers": "学者",
+    "Edward Hu": "学者",
+    "Albert Gu": "学者",
+    "Tri Dao": "学者",
+    "Rémi Coulom": "学者",
+    "Levente Kocsis": "学者",
+    "Kaiming Shen": "学者",
+    "Shuo Yang": "学者",
+    "Tianshui Chen": "学者",
+    "Google Brain": "机构",
+    "Google DeepMind": "机构",
+    "OpenAI": "机构",
+    "Meta AI": "机构",
+    "MIT": "机构",
+    "Stanford University": "机构",
+    "University of Toronto": "机构",
+    "University of Montreal": "机构",
+    "SRI International": "机构",
+    "University of Michigan": "机构",
+    "Microsoft Research": "机构",
+    "Princeton University": "机构",
+    "Carnegie Mellon University": "机构",
+    "University of Amsterdam": "机构",
+    "University of Cambridge": "机构",
+    "Monash University": "机构",
+    "Tsinghua University": "机构",
+    "Alibaba Qwen Team": "机构",
+    "DeepSeek AI": "机构",
+    "University of Technology Sydney": "机构",
+    "Sun Yat-sen University": "机构",
+    "A*算法": "算法模型",
+    "MCTS": "算法模型",
+    "UCT算法": "算法模型",
+    "遗传算法": "算法模型",
+    "Transformer": "算法模型",
+    "BERT": "算法模型",
+    "GPT-4": "算法模型",
+    "Qwen2.5": "算法模型",
+    "DeepSeek-R1": "算法模型",
+    "LLaMA-3": "算法模型",
+    "ResNet": "算法模型",
+    "AlexNet": "算法模型",
+    "GAN": "算法模型",
+    "AlphaGo": "算法模型",
+    "TransE": "算法模型",
+    "RotatE": "算法模型",
+    "GCN": "算法模型",
+    "GAT": "算法模型",
+    "RAG": "算法模型",
+    "CoT": "算法模型",
+    "ReAct": "算法模型",
+    "ToT": "算法模型",
+    "RoG": "算法模型",
+    "ToG": "算法模型",
+    "SupCon": "算法模型",
+    "InfoNCE": "算法模型",
+    "Distribution Calibration": "算法模型",
+    "SARB": "算法模型",
+    "LoRA": "算法模型",
+    "QLoRA": "算法模型",
+    "Mamba": "算法模型",
+    "FlashAttention": "算法模型",
+    "CLIP": "算法模型",
+    "MoCo": "算法模型",
+    "GraphRAG": "算法模型",
+    "SubgraphRAG": "算法模型",
+    "Self-RAG": "算法模型",
+    "G-Retriever": "算法模型",
+    "SimCSE": "算法模型",
+    "Ledoit-Wolf收缩估计": "算法模型",
+    "多头自注意力机制": "核心机制",
+    "启发式估价函数": "核心机制",
+    "PUCT探索策略": "核心机制",
+    "交叉与变异算子": "核心机制",
+    "对比损失重排": "核心机制",
+    "协方差收缩校准": "核心机制",
+    "证据链忠实度校验": "核心机制",
+    "残差跳跃连接": "核心机制",
+    "低秩适应分解": "核心机制",
+    "邻域消息传递": "核心机制",
+    "思维链逐步推理": "核心机制",
+    "选择性状态空间": "核心机制",
+    "知识图谱多跳推理": "任务领域",
+    "大模型幻觉抑制": "任务领域",
+    "路径规划与组合搜索": "任务领域",
+    "多目标超参数优化": "任务领域",
+    "小样本表征学习": "任务领域",
+    "检索增强问答": "任务领域",
+    "知识图谱补全": "任务领域",
+    "图节点分类与推理": "任务领域",
+    "图像分类与视觉识别": "任务领域",
+    "部分标签多标签识别": "任务领域",
+    "大语言模型高效微调": "任务领域",
+    "WebQSP": "数据集",
+    "CWQ": "数据集",
+    "MetaQA": "数据集",
+    "FB15k-237": "数据集",
+    "WN18RR": "数据集",
+    "MS-COCO": "数据集",
+    "ImageNet": "数据集",
+    "miniImageNet": "数据集",
+    "HotpotQA": "数据集",
+    "TruthfulQA": "数据集",
+    "NeurIPS": "顶会期刊",
+    "ICLR": "顶会期刊",
+    "ICML": "顶会期刊",
+    "AAAI": "顶会期刊",
+    "CVPR": "顶会期刊",
+    "ACL": "顶会期刊",
+    "EMNLP": "顶会期刊",
+    "Nature": "顶会期刊",
+    "IEEE TSSC": "顶会期刊"
+  },
+  "entity_descriptions": {
+    "Ashish Vaswani": "Transformer架构第一作者，曾任Google Brain研究员",
+    "Geoffrey Hinton": "深度学习奠基人之一、反向传播与胶囊网络提出者、图灵奖得主",
+    "Yann LeCun": "卷积神经网络LeNet提出者、Meta首席AI科学家、图灵奖得主",
+    "Yoshua Bengio": "神经语言模型与注意力机制先驱、蒙特利尔大学教授、图灵奖得主",
+    "Kaiming He": "残差网络ResNet、MoCo与MAE第一作者，MIT教授",
+    "Jacob Devlin": "BERT预训练语言模型第一作者",
+    "Alec Radford": "GPT系列与CLIP核心作者",
+    "Ilya Sutskever": "AlexNet与Seq2Seq核心作者、OpenAI联合创始人",
+    "David Silver": "AlphaGo与AlphaZero核心作者、DeepMind首席科学家",
+    "Ian Goodfellow": "生成对抗网络GAN提出者",
+    "Peter Hart": "A*启发式搜索算法核心提出者之一",
+    "John Holland": "遗传算法创始人，密歇根大学教授",
+    "Antoine Bordes": "知识图谱嵌入TransE提出者",
+    "Thomas Kipf": "图卷积网络GCN第一作者",
+    "Petar Velickovic": "图注意力网络GAT第一作者",
+    "Patrick Lewis": "检索增强生成RAG开创性论文第一作者",
+    "Jason Wei": "思维链CoT提示方法核心提出者",
+    "Shunyu Yao": "ReAct与Tree of Thoughts核心提出者",
+    "Prannay Khosla": "监督对比学习SupCon第一作者",
+    "Aaron van den Oord": "InfoNCE对比损失与CPC提出者",
+    "Linhao Luo": "Reasoning on Graphs(RoG)知识图谱大模型推理作者",
+    "Jiashuo Sun": "Think-on-Graph(ToG)知识图谱迭代推理作者",
+    "Zhiqing Sun": "RotatE复数旋转知识图谱嵌入第一作者",
+    "Tim Dettmers": "QLoRA量化微调方法作者",
+    "Edward Hu": "LoRA低秩适应微调第一作者",
+    "Albert Gu": "Mamba状态空间模型第一作者",
+    "Tri Dao": "FlashAttention与Mamba核心作者",
+    "Rémi Coulom": "蒙特卡洛树搜索MCTS术语与早期算法奠基者",
+    "Levente Kocsis": "UCT上置信界树搜索算法第一作者",
+    "Kaiming Shen": "优化理论与稀疏校准领域研究者",
+    "Shuo Yang": "Free Lunch小样本分布校准第一作者",
+    "Tianshui Chen": "语义感知多标签图像融合SARB核心作者",
+    "Google Brain": "谷歌人工智能研究团队，现并入Google DeepMind",
+    "Google DeepMind": "全球领先的通用人工智能研究实验室",
+    "OpenAI": "大语言模型GPT系列研发机构",
+    "Meta AI": "原FAIR，推出LLaMA、PyTorch与RAG等工作",
+    "MIT": "麻省理工学院",
+    "Stanford University": "斯坦福大学",
+    "University of Toronto": "多伦多大学",
+    "University of Montreal": "蒙特利尔大学与Mila研究所",
+    "SRI International": "斯坦福国际研究所，Shakey机器人与A*算法诞生地",
+    "University of Michigan": "密歇根大学，遗传算法发源地",
+    "Microsoft Research": "微软研究院，提出ResNet、LoRA等经典成果",
+    "Princeton University": "普林斯顿大学",
+    "Carnegie Mellon University": "卡内基梅隆大学",
+    "University of Amsterdam": "阿姆斯特丹大学",
+    "University of Cambridge": "剑桥大学",
+    "Monash University": "莫纳什大学",
+    "Tsinghua University": "清华大学",
+    "Alibaba Qwen Team": "阿里云通义千问大模型研发团队",
+    "DeepSeek AI": "深度求索人工智能研究公司",
+    "University of Technology Sydney": "悉尼科技大学",
+    "Sun Yat-sen University": "中山大学",
+    "A*算法": "结合路径代价g(n)与启发函数h(n)的经典最优图搜索算法",
+    "MCTS": "蒙特卡洛树搜索，通过选择-扩展-模拟-回传平衡探索与利用",
+    "UCT算法": "基于上置信界(UCB1)的蒙特卡洛树选择策略",
+    "遗传算法": "模拟自然选择、交叉与变异的经典进化计算与群智能优化方法",
+    "Transformer": "基于多头自注意力机制的序列建模基础架构",
+    "BERT": "基于双向Transformer编码器与掩码语言建模的预训练模型",
+    "GPT-4": "OpenAI推出的多模态大语言模型",
+    "Qwen2.5": "阿里云通义千问开源大语言模型系列",
+    "DeepSeek-R1": "结合强化学习与长思维链的开源推理大模型",
+    "LLaMA-3": "Meta开源大语言模型系列",
+    "ResNet": "引入跨层残差连接的深度卷积神经网络",
+    "AlexNet": "2012年引爆深度学习浪潮的深度卷积网络",
+    "GAN": "由生成器与判别器博弈训练的生成对抗网络",
+    "AlphaGo": "结合深度策略/价值网络与MCTS的围棋AI系统",
+    "TransE": "将知识图谱关系建模为向量空间平移操作的嵌入算法",
+    "RotatE": "在复数向量空间中将关系建模为旋转的知识图谱嵌入模型",
+    "GCN": "基于谱图卷积的图神经网络经典架构",
+    "GAT": "引入注意力权重聚合邻域特征的图注意力网络",
+    "RAG": "检索增强生成框架，利用外部知识库降低大模型幻觉",
+    "CoT": "思维链提示技术，引导大模型逐步显式推理",
+    "ReAct": "融合显式推理轨迹与外部动作交互的大模型智能体框架",
+    "ToT": "思维树框架，将启发式树搜索引入大模型多路径推理",
+    "RoG": "Reasoning on Graphs，通过规划关系路径引导大模型忠实图谱推理",
+    "ToG": "Think-on-Graph，大模型在知识图谱上进行迭代束搜索推理",
+    "SupCon": "监督对比学习，利用类别标签拉近同类样本并推远异类样本",
+    "InfoNCE": "噪声对比估计损失，对比学习与对比式检索重排的核心目标函数",
+    "Distribution Calibration": "小样本分布校准方法，借助基类均值与协方差统计校准长尾小样本特征",
+    "SARB": "语义感知表征混合框架，用于部分标签多标签图像识别",
+    "LoRA": "低秩矩阵分解参数高效微调方法",
+    "QLoRA": "4-bit量化结合LoRA的低显存大模型微调方法",
+    "Mamba": "基于选择性状态空间模型的高效线性复杂度序列架构",
+    "FlashAttention": "IO感知的分块精确注意力加速算法",
+    "CLIP": "基于图文大规模对比学习的跨模态视觉语言表征模型",
+    "MoCo": "基于动量编码器与动态队列的自监督对比表征学习框架",
+    "GraphRAG": "微软提出的基于实体社区摘要的图增强检索生成框架",
+    "SubgraphRAG": "通过轻量方向距离编码检索高相关子图以抑制LLM幻觉",
+    "Self-RAG": "引入反思令牌自适应触发检索与事实验证的检索增强框架",
+    "G-Retriever": "结合Prize-Collecting Steiner Tree子图检索与图提示的图问答模型",
+    "SimCSE": "基于Dropout噪声构造正样本对的对比式句向量表示方法",
+    "Ledoit-Wolf收缩估计": "面向高维小样本协方差矩阵奇异问题的线性收缩正则化估计方法",
+    "多头自注意力机制": "并行计算多子空间全局依赖关系的注意力机制",
+    "启发式估价函数": "估计当前状态到目标状态最小代价的引导函数h(n)",
+    "PUCT探索策略": "融合先验概率与访问次数置信上界的树搜索选择公式",
+    "交叉与变异算子": "进化计算中维护种群多样性并逼近全局最优的核心操作",
+    "对比损失重排": "拉近正样本证据路径、推远硬负干扰样本的判别式排序机制",
+    "协方差收缩校准": "通过高频基类统计与收缩正则稳定长尾小样本高维特征分布",
+    "证据链忠实度校验": "校验生成回答是否被图谱路径严格蕴含以拦截幻觉",
+    "残差跳跃连接": "缓解深层网络梯度消失与退化问题的恒等映射结构",
+    "低秩适应分解": "冻结主干权重仅训练低秩旁路矩阵的参数高效微调机制",
+    "邻域消息传递": "图神经网络中聚合邻居特征更新节点表示的通用范式",
+    "思维链逐步推理": "将复杂多跳问题拆解为中间推理步骤的提示与解码策略",
+    "选择性状态空间": "输入依赖的参数化状态转移机制，实现线性时间序列建模",
+    "知识图谱多跳推理": "在知识图谱上跨越多个关系跳数推导隐含答案的任务",
+    "大模型幻觉抑制": "减少大语言模型生成无事实依据或虚构内容的安全可靠性任务",
+    "路径规划与组合搜索": "在庞大状态空间中高效寻找最优或近似最优路径",
+    "多目标超参数优化": "在准确率、幻觉率与延迟等多冲突目标间搜索帕累托最优解",
+    "小样本表征学习": "在极少标注样本或长尾稀疏分布下学习稳定判别特征",
+    "检索增强问答": "结合外部知识检索与生成模型的开放域问答任务",
+    "知识图谱补全": "预测知识图谱中缺失的头尾实体或关系链接",
+    "图节点分类与推理": "基于图拓扑结构与节点特征进行预测",
+    "图像分类与视觉识别": "计算机视觉基础识别与表征任务",
+    "部分标签多标签识别": "在仅提供部分正负标注条件下完成多标签视觉识别",
+    "大语言模型高效微调": "在有限显存与算力下适配大模型至下游领域",
+    "WebQSP": "基于Freebase的经典知识图谱问答基准数据集",
+    "CWQ": "ComplexWebQuestions，面向复杂多跳与组合约束的KGQA基准",
+    "MetaQA": "涵盖1-hop、2-hop与3-hop的大规模电影领域多跳知识图谱问答基准",
+    "FB15k-237": "去除逆关系泄露的标准知识图谱链接预测基准",
+    "WN18RR": "基于WordNet的层次语义关系知识图谱推理基准",
+    "MS-COCO": "大规模多标签目标检测与场景理解视觉基准",
+    "ImageNet": "推动深度视觉表征革命的大规模图像分类基准",
+    "miniImageNet": "小样本图像分类与特征校准常用基准数据集",
+    "HotpotQA": "需要跨文档多跳推理与支撑句验证的维基百科问答基准",
+    "TruthfulQA": "评测大语言模型真实性与幻觉倾向的代表性基准",
+    "NeurIPS": "神经信息处理系统大会，人工智能顶级会议",
+    "ICLR": "国际表征学习大会，深度学习与大模型推理核心顶会",
+    "ICML": "国际机器学习大会",
+    "AAAI": "美国人工智能协会年会，涵盖搜索、知识图谱与机器学习",
+    "CVPR": "国际计算机视觉与模式识别会议",
+    "ACL": "国际计算语言学协会年会，自然语言处理顶级会议",
+    "EMNLP": "自然语言处理经验方法大会",
+    "Nature": "国际顶级综合科学期刊",
+    "IEEE TSSC": "IEEE系统科学与控制汇刊，A*算法发表期刊"
+  }
+}

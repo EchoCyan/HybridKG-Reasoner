@@ -1,0 +1,5523 @@
+{
+  "dataset": "WebQSP-Freebase",
+  "source": "HuggingFace rmanluo/RoG-webqsp (ICLR 2024 RoG / Freebase WebQuestionsSP)",
+  "stats": {
+    "num_entities": 6826,
+    "num_relations": 689,
+    "num_triples": 8520,
+    "min_degree": 1,
+    "max_degree": 196,
+    "mean_degree": 2.5,
+    "long_tail_count": 6361,
+    "long_tail_ratio": 0.9319,
+    "total_qa": 220,
+    "train_val_count": 88,
+    "test_count": 132,
+    "test_answerable": 108,
+    "test_unanswerable": 24,
+    "test_long_tail": 64,
+    "hop_distribution": {
+      "1-hop": 129,
+      "2-hop": 43,
+      "3-hop": 8
+    }
+  },
+  "train_val": [
+    {
+      "id": "webqsp_170",
+      "question": "who does jodelle ferland play in eclipse",
+      "seed_entities": [
+        "Eclipse",
+        "Jodelle Ferland"
+      ],
+      "answers": [
+        "Bree Tanner"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_054",
+      "question": "who was judy collins married to",
+      "seed_entities": [
+        "Judy Collins"
+      ],
+      "answers": [
+        "Louis Nelson",
+        "Peter Taylor"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_016",
+      "question": "what kind of government did benito mussolini have",
+      "seed_entities": [
+        "Benito Mussolini"
+      ],
+      "answers": [
+        "Republican Fascist Party",
+        "National Fascist Party",
+        "Italian Socialist Party"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_043",
+      "question": "what is calabria italy",
+      "seed_entities": [
+        "Calabria"
+      ],
+      "answers": [
+        "Italian region"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_014",
+      "question": "who was real housewives brandi married to",
+      "seed_entities": [
+        "Brandi Glanville"
+      ],
+      "answers": [
+        "Eddie Cibrian"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_037",
+      "question": "what style of art does andy warhol do",
+      "seed_entities": [
+        "Andy Warhol"
+      ],
+      "answers": [
+        "Modern art",
+        "Pop art"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_061",
+      "question": "where is the mozambique located",
+      "seed_entities": [
+        "Mozambique"
+      ],
+      "answers": [
+        "Africa",
+        "Southern Sun Hotel Group"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_124",
+      "question": "what college did michael jordan play basketball for",
+      "seed_entities": [
+        "Michael Jordan"
+      ],
+      "answers": [
+        "University of North Carolina at Chapel Hill"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_062",
+      "question": "what is the money of argentina called",
+      "seed_entities": [
+        "Argentina"
+      ],
+      "answers": [
+        "Argentine peso"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_020",
+      "question": "what company did henry ford work for",
+      "seed_entities": [
+        "Henry Ford"
+      ],
+      "answers": [
+        "James F. Flower & Bros",
+        "Ford Motor Company",
+        "Detroit Dry Dock Co",
+        "Henry Ford Company",
+        "Edison Illuminating Company"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_066",
+      "question": "what was liam neeson 's character in star wars",
+      "seed_entities": [
+        "Liam Neeson"
+      ],
+      "answers": [
+        "Qui-Gon Jinn"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_031",
+      "question": "where is the best place to vacation in the dominican republic",
+      "seed_entities": [
+        "Dominican Republic"
+      ],
+      "answers": [
+        "Playa Fronton",
+        "National Palace",
+        "Columbus Lighthouse",
+        "Macao Beach",
+        "Damajaqua Cascades",
+        "Punta Espada Golf Course",
+        "Samaná Bay",
+        "Haitian Batey",
+        "Los Haitises National Park",
+        "Pico Duarte"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_150",
+      "question": "what art movement was vincent van gogh apart of",
+      "seed_entities": [
+        "Vincent van Gogh"
+      ],
+      "answers": [
+        "Post-Impressionism"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_003",
+      "question": "what county is heathrow airport in",
+      "seed_entities": [
+        "London Heathrow Airport"
+      ],
+      "answers": [
+        "Hillingdon"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_119",
+      "question": "what influenced andy warhol 's work",
+      "seed_entities": [
+        "Andy Warhol"
+      ],
+      "answers": [
+        "John Cage",
+        "Jasper Johns",
+        "Jack Smith",
+        "Marcel Duchamp",
+        "Jean-Michel Basquiat",
+        "Ben Shahn",
+        "Robert Rauschenberg",
+        "Frank Stella",
+        "Man Ray",
+        "Truman Capote",
+        "Tom of Finland"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_128",
+      "question": "what did ben hall do",
+      "seed_entities": [
+        "Ben Hall"
+      ],
+      "answers": [
+        "Bushranger"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_120",
+      "question": "who is angelina jolie husband name",
+      "seed_entities": [
+        "Angelina Jolie"
+      ],
+      "answers": [
+        "Brad Pitt"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_161",
+      "question": "who invented facebook wikipedia",
+      "seed_entities": [
+        "Facebook, Inc."
+      ],
+      "answers": [
+        "Andrew McCollum",
+        "Mark Zuckerberg",
+        "Eduardo Saverin",
+        "Dustin Moskovitz",
+        "Chris Hughes"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_171",
+      "question": "what films have taylor lautner starred in",
+      "seed_entities": [
+        "Taylor Lautner"
+      ],
+      "answers": [
+        "Field of Dreams 2: Lockout",
+        "The Twilight Saga: Breaking Dawn - Part 1",
+        "Grown Ups 2",
+        "The Twilight Saga: Breaking Dawn - Part 2",
+        "Abduction",
+        "Valentine's Day",
+        "The Nick and Jessica Variety Hour",
+        "Northern Lights",
+        "Tracers",
+        "Shadow Fury",
+        "The Adventures of Sharkboy and Lavagirl",
+        "He's a Bully, Charlie Brown",
+        "Cheaper by the Dozen 2",
+        "Run the Tide",
+        "The Twilight Saga: New Moon",
+        "Twilight",
+        "The Ridiculous Six",
+        "Eclipse",
+        "Incarceron"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_067",
+      "question": "who plays the voice of lois griffin",
+      "seed_entities": [
+        "Lois Griffin"
+      ],
+      "answers": [
+        "Alex Borstein"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_096",
+      "question": "when was the last time the ny giants played in the superbowl",
+      "seed_entities": [
+        "New York Giants"
+      ],
+      "answers": [
+        "Super Bowl XLVI"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_175",
+      "question": "what college did kris humphries play for",
+      "seed_entities": [
+        "Kris Humphries"
+      ],
+      "answers": [
+        "University of Minnesota"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_026",
+      "question": "where is abraham lincoln hometown",
+      "seed_entities": [
+        "Abraham Lincoln"
+      ],
+      "answers": [
+        "Hodgenville"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_095",
+      "question": "where is oceania on a map",
+      "seed_entities": [
+        "Oceania"
+      ],
+      "answers": [
+        "Pacific Ocean",
+        "DVD Region 4"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_122",
+      "question": "what is beyonce 's daughters name",
+      "seed_entities": [
+        "Beyoncé Knowles"
+      ],
+      "answers": [
+        "Blue Ivy"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_145",
+      "question": "what county is stockton ca located in",
+      "seed_entities": [
+        "Stockton"
+      ],
+      "answers": [
+        "San Joaquin County"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_176",
+      "question": "what type of government does japan currently have",
+      "seed_entities": [
+        "Japan"
+      ],
+      "answers": [
+        "Parliamentary system",
+        "Unitary state",
+        "Constitutional monarchy"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_075",
+      "question": "what team does drogba play for 2013",
+      "seed_entities": [
+        "Didier Drogba"
+      ],
+      "answers": [
+        "Galatasaray S.K.",
+        "Shanghai Greenland Shenhua F.C.",
+        "Ivory Coast national football team"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_143",
+      "question": "who is lleyton hewitt",
+      "seed_entities": [
+        "Lleyton Hewitt"
+      ],
+      "answers": [
+        "Tennis player"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_147",
+      "question": "what language do iraqi people speak",
+      "seed_entities": [
+        "Iraq"
+      ],
+      "answers": [
+        "South Azeri language",
+        "Assyrian Neo-Aramaic Language",
+        "Syriac language",
+        "Armenian Language",
+        "Kurdish languages",
+        "Persian Language",
+        "Arabic Language",
+        "Turkmen Language"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_015",
+      "question": "what time zone is new york under",
+      "seed_entities": [
+        "New York"
+      ],
+      "answers": [
+        "UTC−05:00",
+        "Eastern Time Zone"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_053",
+      "question": "where did john howard live",
+      "seed_entities": [
+        "John Howard"
+      ],
+      "answers": [
+        "Sydney"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_163",
+      "question": "what do michelle obama do for a living",
+      "seed_entities": [
+        "Michelle Obama"
+      ],
+      "answers": [
+        "Lawyer",
+        "Writer"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_106",
+      "question": "what characters does seth macfarlane voice",
+      "seed_entities": [
+        "Seth MacFarlane"
+      ],
+      "answers": [
+        "Giodano Bruno",
+        "Tom Tucker",
+        "Brian Griffin",
+        "Dr. Elmer Hartman",
+        "God",
+        "Roger: American Dad!",
+        "Glenn Quagmire",
+        "Stan Smith",
+        "Jasper",
+        "Jake Tucker",
+        "Nate Griffin",
+        "Carter Pewterschmidt",
+        "Lion-O",
+        "Peter Griffin",
+        "Stewie Griffin",
+        "Jeff McGarland",
+        "Tim the Bear",
+        "Kevin Swanson",
+        "Mickey McFinnegan",
+        "Seamus",
+        "Kool-aid Guy"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_045",
+      "question": "what clubs has peter crouch played for",
+      "seed_entities": [
+        "Peter Crouch"
+      ],
+      "answers": [
+        "Aston Villa F.C.",
+        "Queens Park Rangers F.C. in European football",
+        "Tottenham Hotspur F.C.",
+        "Portsmouth F.C.",
+        "Stoke City F.C.",
+        "Liverpool F.C.",
+        "Southampton F.C."
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_100",
+      "question": "what countries do they speak italian",
+      "seed_entities": [
+        "Italian Language"
+      ],
+      "answers": [
+        "Gozo",
+        "Italy",
+        "San Marino",
+        "Mexico",
+        "Argentina",
+        "Brazil",
+        "Slovenia",
+        "Switzerland",
+        "Vatican City",
+        "Croatia",
+        "Republic of Genoa"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_070",
+      "question": "what timezone is texas san antonio in",
+      "seed_entities": [
+        "San Antonio"
+      ],
+      "answers": [
+        "Central Time Zone"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_081",
+      "question": "what language is mainly spoken in england",
+      "seed_entities": [
+        "England"
+      ],
+      "answers": [
+        "Old English"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_156",
+      "question": "where is port charlotte florida located",
+      "seed_entities": [
+        "Port Charlotte"
+      ],
+      "answers": [
+        "United States of America",
+        "Charlotte County",
+        "Florida"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_001",
+      "question": "what time zone am i in cleveland ohio",
+      "seed_entities": [
+        "Cleveland"
+      ],
+      "answers": [
+        "Eastern Time Zone"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_117",
+      "question": "what kind of money do you use in costa rica",
+      "seed_entities": [
+        "Costa Rica"
+      ],
+      "answers": [
+        "Costa Rican colón"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_017",
+      "question": "who is chelsea kane",
+      "seed_entities": [
+        "Chelsea Kane"
+      ],
+      "answers": [
+        "Voice Actor",
+        "Actor",
+        "Singer",
+        "Dancer"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_138",
+      "question": "where was tommy emmanuel born",
+      "seed_entities": [
+        "Tommy Emmanuel"
+      ],
+      "answers": [
+        "Muswellbrook"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_127",
+      "question": "what part does seth macfarlane play in family guy",
+      "seed_entities": [
+        "Family Guy"
+      ],
+      "answers": [
+        "Glenn Quagmire",
+        "Kevin Swanson",
+        "Jasper",
+        "Mickey McFinnegan",
+        "Peter Griffin",
+        "Tom Tucker",
+        "Brian Griffin",
+        "Stewie Griffin",
+        "God",
+        "Seamus",
+        "Dr. Elmer Hartman",
+        "Jake Tucker",
+        "Nate Griffin",
+        "Carter Pewterschmidt",
+        "Kool-aid Guy"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_102",
+      "question": "where was lance armstrong born and in what year",
+      "seed_entities": [
+        "Lance Armstrong"
+      ],
+      "answers": [
+        "Plano"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_065",
+      "question": "what money is used in the maldives",
+      "seed_entities": [
+        "Maldives"
+      ],
+      "answers": [
+        "Maldivian rufiyaa"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_141",
+      "question": "who played carl fredricksen in up",
+      "seed_entities": [
+        "Up"
+      ],
+      "answers": [
+        "Jeremy Leary",
+        "Ed Asner"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_084",
+      "question": "who became president when jfk was killed",
+      "seed_entities": [
+        "John F. Kennedy"
+      ],
+      "answers": [
+        "Lyndon B. Johnson"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_039",
+      "question": "what is shakira 's nationality",
+      "seed_entities": [
+        "Shakira"
+      ],
+      "answers": [
+        "Colombia"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_132",
+      "question": "what form of government does afghanistan have",
+      "seed_entities": [
+        "Afghanistan"
+      ],
+      "answers": [
+        "Islamic republic"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_044",
+      "question": "who did heinrich himmler marry",
+      "seed_entities": [
+        "Heinrich Himmler"
+      ],
+      "answers": [
+        "Margarete Boden"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_074",
+      "question": "what is the name of the new orleans saints football stadium",
+      "seed_entities": [
+        "New Orleans Saints"
+      ],
+      "answers": [
+        "Mercedes-Benz Superdome"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_123",
+      "question": "when did the colts last win the superbowl",
+      "seed_entities": [
+        "Indianapolis Colts"
+      ],
+      "answers": [
+        "Super Bowl XLI"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_077",
+      "question": "what currency does brazil use",
+      "seed_entities": [
+        "Brazil"
+      ],
+      "answers": [
+        "Brazilian real"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_103",
+      "question": "where did phil mickelson go to college",
+      "seed_entities": [
+        "Phil Mickelson"
+      ],
+      "answers": [
+        "Arizona State University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_157",
+      "question": "who helped form the american federation of labor",
+      "seed_entities": [
+        "American Federation of Labor"
+      ],
+      "answers": [
+        "Samuel Gompers"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_146",
+      "question": "what form of government does czech republic have",
+      "seed_entities": [
+        "Czech Republic"
+      ],
+      "answers": [
+        "Parliamentary republic"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_004",
+      "question": "what form of government was practiced in sparta",
+      "seed_entities": [
+        "Sparta"
+      ],
+      "answers": [
+        "Monarchy",
+        "Aristocracy",
+        "Diarchy",
+        "Republic"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_142",
+      "question": "what did robert koch do",
+      "seed_entities": [
+        "Robert Koch"
+      ],
+      "answers": [
+        "Physician"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_006",
+      "question": "where to visit near bangkok",
+      "seed_entities": [
+        "Bangkok"
+      ],
+      "answers": [
+        "Bangkok International Trade and Exhibition Centre",
+        "Dusit Zoo",
+        "Wat Arun",
+        "Magic Land",
+        "Wat Ratchanatdaram",
+        "Erawan Shrine",
+        "Wat Pho",
+        "Khaosan Road",
+        "Wat Saket",
+        "Grand Palace",
+        "Wat Benchamabophit",
+        "Golden Buddha",
+        "Vimanmek Mansion",
+        "Samutprakarn Crocodile Farm and Zoo",
+        "Chatuchak Park",
+        "Ananta Samakhom Throne Hall",
+        "Democracy Monument",
+        "Thonburi",
+        "Rajamangala Stadium",
+        "Wat Suthat",
+        "Jim Thompson House",
+        "Bangkok Aquarium",
+        "Siam Park City",
+        "Safari World",
+        "Lumphini Park",
+        "Wat Phra Kaew",
+        "Bangkok National Museum"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_125",
+      "question": "what countries are located in the netherlands",
+      "seed_entities": [
+        "Netherlands"
+      ],
+      "answers": [
+        "Limburg",
+        "Flevoland",
+        "Friesland",
+        "Utrecht",
+        "North Brabant",
+        "North Holland",
+        "Overijssel",
+        "Groningen",
+        "Drenthe",
+        "Gelderland",
+        "Zeeland",
+        "South Holland"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_033",
+      "question": "in what country is amsterdam",
+      "seed_entities": [
+        "Amsterdam"
+      ],
+      "answers": [
+        "Netherlands"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_080",
+      "question": "what state was hillary clinton a senator for",
+      "seed_entities": [
+        "Hillary Rodham Clinton"
+      ],
+      "answers": [
+        "New York"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_091",
+      "question": "what city is the university of maryland university college in",
+      "seed_entities": [
+        "University of Maryland University College"
+      ],
+      "answers": [
+        "Adelphi",
+        "United States of America",
+        "Maryland"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_113",
+      "question": "where is washington d.c. at",
+      "seed_entities": [
+        "Washington, D.C."
+      ],
+      "answers": [
+        "Mid-Atlantic states",
+        "South Atlantic States"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_158",
+      "question": "where was brad paisley born and raised",
+      "seed_entities": [
+        "Brad Paisley"
+      ],
+      "answers": [
+        "Glen Dale"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_055",
+      "question": "what else did eli whitney invent",
+      "seed_entities": [
+        "Eli Whitney"
+      ],
+      "answers": [
+        "Milling",
+        "Interchangeable parts",
+        "Cotton gin"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_177",
+      "question": "what airlines fly into ontario international airport",
+      "seed_entities": [
+        "Ontario International Airport"
+      ],
+      "answers": [
+        "UPS Airlines",
+        "Great Lakes Airlines",
+        "Ameriflight",
+        "West Air"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_134",
+      "question": "what movies did james franco play in",
+      "seed_entities": [
+        "James Franco"
+      ],
+      "answers": [
+        "The Car Kid",
+        "1973",
+        "Rebel",
+        "Oz the Great and Powerful",
+        "Homefront",
+        "Annapolis",
+        "Some Body",
+        "127 Hours",
+        "The Green Hornet",
+        "The Sound and the Fury",
+        "The Adderall Diaries",
+        "Tar",
+        "As I Lay Dying",
+        "The Garden of Last Days",
+        "Grasshopper",
+        "Blind Spot",
+        "The Ten O'Clock People",
+        "The Long Home",
+        "Finishing the Game",
+        "Spider-Man 3",
+        "Fool's Gold",
+        "Dawn of the Planet of the Apes",
+        "Never Been Kissed",
+        "Mother Ghost",
+        "Eat Pray Love",
+        "Date Night",
+        "Zeroville",
+        "The Broken Tower",
+        "If Tomorrow Comes",
+        "James Dean",
+        "Nights in Rodanthe",
+        "City by the Sea",
+        "Good People",
+        "Sonny",
+        "About Cherry",
+        "Shadows and Lies",
+        "Every Thing Will Be Fine",
+        "True Story",
+        "Wild Horses",
+        "Interview",
+        "In Dubious Battle",
+        "Celebrating AFI",
+        "The Holiday",
+        "At Any Cost",
+        "Child of God",
+        "In the Valley of Elah",
+        "Spring Breakers",
+        "An American Crime",
+        "Camille",
+        "Love & Distrust",
+        "Maladies",
+        "This Is the End",
+        "Spider-Man 2",
+        "The Ape",
+        "The Interview",
+        "Knocked Up",
+        "Milk",
+        "The Third Person",
+        "The Great Raid",
+        "Sal",
+        "Sausage Party",
+        "Flyboys",
+        "Pineapple Express",
+        "Your Highness",
+        "The Wicker Man",
+        "Deuces Wild",
+        "Tristan & Isolde",
+        "The Letter",
+        "To Serve and Protect",
+        "Charles & Ray Eames: The Architect and the Painter",
+        "Masculinity & Me",
+        "Interior. Leather Bar.",
+        "Howl",
+        "Wholphin: Issue 8",
+        "The Dead Girl",
+        "Rise of the Planet of the Apes",
+        "Palo Alto",
+        "The Iceman",
+        "The Company",
+        "Mean People Suck",
+        "Whatever It Takes",
+        "Queen of the Desert",
+        "Lovelace",
+        "Spider-Man",
+        "Good Time Max",
+        "Veronica Mars"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_129",
+      "question": "who played cruella deville in 102 dalmatians",
+      "seed_entities": [
+        "Cruella de Vil",
+        "102 Dalmatians"
+      ],
+      "answers": [
+        "Glenn Close"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_034",
+      "question": "who does michael vick play for",
+      "seed_entities": [
+        "Michael Vick"
+      ],
+      "answers": [
+        "New York Jets"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_019",
+      "question": "what movies has taylor lautner been in 2011",
+      "seed_entities": [
+        "Taylor Lautner"
+      ],
+      "answers": [
+        "Field of Dreams 2: Lockout",
+        "Abduction",
+        "The Ridiculous Six",
+        "Northern Lights",
+        "He's a Bully, Charlie Brown",
+        "The Twilight Saga: Breaking Dawn - Part 1",
+        "Run the Tide"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_neg_011",
+      "question": "What secret Mars colony spaceship license number belongs to Tia Mowry?",
+      "seed_entities": [
+        "Tia Mowry"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_008",
+      "question": "Which fictional Atlantean submarine patent was filed by Henry Clay?",
+      "seed_entities": [
+        "Henry Clay"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_003",
+      "question": "Which fictional Atlantean submarine patent was filed by London Heathrow Airport?",
+      "seed_entities": [
+        "London Heathrow Airport"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_022",
+      "question": "What was the 2099 Olympic quantum fencing gold medal won by Missouri River?",
+      "seed_entities": [
+        "Missouri River"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_021",
+      "question": "What secret Mars colony spaceship license number belongs to Persian Language?",
+      "seed_entities": [
+        "Persian Language"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_019",
+      "question": "What confidential nuclear fusion reactor serial code was invented by Taylor Lautner?",
+      "seed_entities": [
+        "Taylor Lautner"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_035",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #134 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_026",
+      "question": "What secret Mars colony spaceship license number belongs to Abraham Lincoln?",
+      "seed_entities": [
+        "Abraham Lincoln"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_028",
+      "question": "Which fictional Atlantean submarine patent was filed by American Football League?",
+      "seed_entities": [
+        "American Football League"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_001",
+      "question": "What secret Mars colony spaceship license number belongs to Cleveland?",
+      "seed_entities": [
+        "Cleveland"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_029",
+      "question": "What confidential nuclear fusion reactor serial code was invented by Arizona Cardinals?",
+      "seed_entities": [
+        "Arizona Cardinals"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_040",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #139 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_025",
+      "question": "Which nonexistent dinosaur species was cloned in Antarctica by Judy Garland?",
+      "seed_entities": [
+        "Judy Garland"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_004",
+      "question": "What confidential nuclear fusion reactor serial code was invented by Sparta?",
+      "seed_entities": [
+        "Sparta"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_002",
+      "question": "What was the 2099 Olympic quantum fencing gold medal won by Nina Dobrev?",
+      "seed_entities": [
+        "Nina Dobrev"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_023",
+      "question": "Which fictional Atlantean submarine patent was filed by French?",
+      "seed_entities": [
+        "French"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    }
+  ],
+  "test": [
+    {
+      "id": "webqsp_116",
+      "question": "what movies did chris farley do",
+      "seed_entities": [
+        "Chris Farley"
+      ],
+      "answers": [
+        "Beverly Hills Ninja",
+        "Black Sheep",
+        "Wayne's World 2",
+        "Wayne's World",
+        "Almost Heroes",
+        "Coneheads",
+        "Dirty Work",
+        "Tommy Boy",
+        "Billy Madison",
+        "Airheads"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_159",
+      "question": "what are all songs by taylor swift",
+      "seed_entities": [
+        "Taylor Swift"
+      ],
+      "answers": [
+        "Enchanted",
+        "Clean",
+        "Mine (live 2011)",
+        "State of Grace (acoustic version)",
+        "Ours (Live)",
+        "Should've Said No",
+        "Love Story",
+        "The Story of Us",
+        "Back to December (acoustic version)",
+        "If This Was a Movie",
+        "When Love and Hate Collide",
+        "Mean",
+        "Sad Beautiful Tragic",
+        "The Last Time",
+        "Better Than Revenge (live 2011)",
+        "On The Set\\\": Behind the Scenes \\\"Mine\\\" Music Video (part 1)",
+        "22",
+        "Change",
+        "Invisible",
+        "Fearless",
+        "Bette Davis Eyes",
+        "Fearless/I'm Yours/Hey, Soul Sister",
+        "Umbrella (live iTunes SoHo Sessions)",
+        "I Want You Back (live 2011)",
+        "Begin Again",
+        "White Horse",
+        "On The Set\\\": Behind the Scenes \\\"Mine\\\" Music Video (part 2)",
+        "Picture to Burn",
+        "22",
+        "Should’ve Said No (alternate version)",
+        "Haunted (acoustic version)",
+        "Cold as You",
+        "The Outside",
+        "Haunted",
+        "Hysteria",
+        "We Are Never Ever Getting Back Together",
+        "I Wish You Would",
+        "Home Movies",
+        "Forever & Always",
+        "Mine",
+        "Safe & Sound",
+        "A Place in This World",
+        "Shake It Off",
+        "Fifteen",
+        "You Are In Love",
+        "Bette Davis Eyes",
+        "Style",
+        "Teardrops on My Guitar (radio single remix)",
+        "Beautiful Eyes",
+        "Both of Us",
+        "Two Steps Behind",
+        "Better Than Revenge",
+        "Shake it Off (Neon NiteClub Remix)",
+        "Our Song",
+        "Last Christmas",
+        "Teardrops on My Guitar (acoustic version)",
+        "The Other Side of the Door",
+        "Last Kiss (live 2011)",
+        "Back to December/Apologize/You're Not Sorry",
+        "I Know Places",
+        "Tim McGraw",
+        "I Knew You Were Trouble",
+        "I Almost Do",
+        "Behind the Scenes \\\"Mine\\\" Music Video",
+        "Jump Then Fall",
+        "I Wish You Would (Voice Memo)",
+        "Blank Space (Music Video)",
+        "Pour Some Sugar on Me",
+        "Our Song (radio single version)",
+        "Pour Some Sugar on Me",
+        "Starlight",
+        "Love Story",
+        "Wildest Dreams",
+        "Story of Us",
+        "Everything Has Changed",
+        "Half of My Heart (pop mix)",
+        "Change",
+        "Love Story (Digital Dog radio mix)",
+        "State of Grace",
+        "Everything Has Changed",
+        "Medley: Back to December / Apologize / You're Not Sorry (live 2011)",
+        "Forever & Always",
+        "Eyes Open",
+        "You Belong With Me (Behind the Scenes)",
+        "SuperStar",
+        "Drops of Jupiter",
+        "Breathless",
+        "Innocent",
+        "Stay Stay Stay",
+        "Begin Again",
+        "Both of Us",
+        "I Almost Do",
+        "The Outside",
+        "Fifteen",
+        "I'm Only Me When I'm With You",
+        "Love",
+        "Sparks Fly",
+        "Picture to Burn",
+        "Never Grow Up",
+        "Red (demo)",
+        "Long Live",
+        "On The Set\\\": Behind the Scenes \\\"Mine\\\" Music Video",
+        "Superman",
+        "Speak Now",
+        "Love Story Oooh Baby Just Say Yes",
+        "Half of My Heart",
+        "Speak Now",
+        "Long Live",
+        "Girl at Home",
+        "White Horse (Behind the Scenes)",
+        "You're Not Sorry",
+        "Back to December/Apologize/You're Not Sorry",
+        "Photograph",
+        "We Are Never Ever Getting Back Together",
+        "Sweeter Than Fiction",
+        "Love Story (Stripped)",
+        "Bad Blood",
+        "Starlight",
+        "I Heart ?",
+        "State of Grace",
+        "I Want You Back",
+        "The Lucky One",
+        "Tell Me Why",
+        "Teardrops on My Guitar",
+        "Come Back... Be Here",
+        "Breathe",
+        "Treacherous",
+        "Bette Davis Eyes (live 2011)",
+        "Taylor Swift - Love Story (Aviators remix)",
+        "Cold as You",
+        "Enchanted",
+        "Teardrops on My Guitar (radio single version)",
+        "Fearless",
+        "Mine",
+        "Long Live (live 2011)",
+        "Ours",
+        "Ronan",
+        "The Story of Us",
+        "Dear John",
+        "Speak Now - World Tour Live Concert (live 2011)",
+        "Crazier",
+        "Welcome To New York",
+        "Speak Now (live 2011)",
+        "Blank Space",
+        "All Too Well",
+        "I Know Places (Voice Memo)",
+        "Teardrops on My Guitar",
+        "Style",
+        "Mine",
+        "The Story of Us",
+        "Christmas Must Be Something More",
+        "Long Live",
+        "The Last Time",
+        "White Christmas",
+        "Untouchable",
+        "Tell Me Why",
+        "Out Of The Woods",
+        "Sparks Fly (live 2011)",
+        "You Belong With Me",
+        "Better Than Revenge",
+        "Shake It Off",
+        "Mine",
+        "Bad Blood",
+        "Jungles of Jupiter",
+        "The Way I Loved You",
+        "Today Was a Fairytale",
+        "I Knew You Were Trouble",
+        "Fearless Tour 2009 First Show Behind the Scenes",
+        "Teardrops on My Guitar",
+        "All Too Well",
+        "The Moment I Knew",
+        "The Best Day",
+        "Santa Baby",
+        "Tied Together With a Smile",
+        "Dear John",
+        "Last Kiss",
+        "Safe & Sound",
+        "Mary's Song (Oh My My My) [live iTunes SoHo Sessions]",
+        "Stay Stay Stay",
+        "Stay Beautiful",
+        "Back to December",
+        "Shake It Off (Music Video)",
+        "Style",
+        "Silent Night",
+        "Love Story",
+        "Treacherous",
+        "Sparks Fly",
+        "Ours",
+        "Tim McGraw",
+        "Audio Interview Piece",
+        "Bad Blood",
+        "Breathe",
+        "Wonderland",
+        "Change",
+        "Holy Ground",
+        "Mean",
+        "Everything Has Changed",
+        "A Place in This World",
+        "CMT Awards \\\"Thug Story\\\"",
+        "The Way I Loved You",
+        "American Girl",
+        "Everything Has Changed (Remix)",
+        "Teardrops on My Guitar",
+        "Sad Beautiful Tragic",
+        "You Belong With Me",
+        "All You Had To Do Was Stay",
+        "Story of Us",
+        "Teardrops on My Guitar",
+        "Stay Beautiful",
+        "Blank Space",
+        "We Are Never Ever Getting Back Together (Neon NiteClub Remix)",
+        "Bad Blood",
+        "Haunted",
+        "Umbrella",
+        "Style (Neon NiteClub Remix)",
+        "You're Not Sorry (CSI Remix)",
+        "Treacherous (original demo recording)",
+        "Taylor's 1st Phone Call With Tim McGraw",
+        "Mine",
+        "White Horse",
+        "Love Story (Behind the Scenes)",
+        "The Story of Us (live 2011)",
+        "The Best Day",
+        "Love Story (Digital Dog mix)",
+        "I'm Only Me When I'm With You",
+        "Red",
+        "We Are Never Ever Getting Back Together",
+        "Red",
+        "Our Song",
+        "Hey Stephen",
+        "You're Not Sorry",
+        "Picture to Burn",
+        "New Romantics",
+        "Mine",
+        "Holy Ground",
+        "The Lucky One",
+        "This Love",
+        "Our Song",
+        "Christmases When You Were Mine",
+        "A Perfectly Good Heart",
+        "How You Get The Girl",
+        "You Belong With Me",
+        "Red (2013 CMA Awards Performance)",
+        "I Want You Back",
+        "Hey Stephen",
+        "Mary's Song (Oh My My My)",
+        "Rehearsals of the Speak Now World Tour",
+        "22",
+        "Enchanted (live 2011)",
+        "Forever & Always (piano version)",
+        "Should've Said No",
+        "The Best Day",
+        "Come in With the Rain",
+        "Perfectly Good Heart",
+        "Love Story (U.S. Pop mix)",
+        "On The Set\\\": Behind the Scenes \\\"Mine\\\" Music Video (part 3)",
+        "Blank Space (Voice Memo)",
+        "Sparks Fly"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_064",
+      "question": "what sights to see in madrid",
+      "seed_entities": [
+        "Madrid"
+      ],
+      "answers": [
+        "Madrid Arena",
+        "Festimad",
+        "Parque Warner Madrid",
+        "Plaza de Cibeles",
+        "Puerta del Sol",
+        "Summercase",
+        "Thyssen-Bornemisza Museum",
+        "Madrid Marathon",
+        "Museum of Lázaro Galdiano",
+        "Gran Vía",
+        "Paseo del Prado",
+        "El Escorial",
+        "Temple of Debod",
+        "Palace of la Bolsa de Madrid",
+        "Royal Palace of Madrid",
+        "Plaza Mayor, Madrid",
+        "Museo Nacional Del Prado",
+        "Almudena Cathedral",
+        "La Vaguada",
+        "Museo Nacional Centro de Arte Reina Sofía",
+        "Buen Retiro Park",
+        "Sorolla Museum"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_079",
+      "question": "where did galileo go to school",
+      "seed_entities": [
+        "Galileo Galilei"
+      ],
+      "answers": [
+        "University of Pisa"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_104",
+      "question": "what other languages does switzerland speak",
+      "seed_entities": [
+        "Switzerland"
+      ],
+      "answers": [
+        "French",
+        "Romansh language",
+        "Italian Language",
+        "German Language"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_073",
+      "question": "what language group does polish belong to",
+      "seed_entities": [
+        "Polish Language"
+      ],
+      "answers": [
+        "Lechitic languages"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_028",
+      "question": "who was the first leader of the afl",
+      "seed_entities": [
+        "American Football League"
+      ],
+      "answers": [
+        "Bud Adams",
+        "Lamar Hunt"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_168",
+      "question": "where did newt gingrich attend college",
+      "seed_entities": [
+        "Newt Gingrich"
+      ],
+      "answers": [
+        "Tulane University",
+        "Emory University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_131",
+      "question": "who is the publisher of the wall street journal",
+      "seed_entities": [
+        "The Wall Street Journal"
+      ],
+      "answers": [
+        "News Corporation",
+        "Dow Jones & Company"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_052",
+      "question": "who play luke skywalker",
+      "seed_entities": [
+        "Luke Skywalker"
+      ],
+      "answers": [
+        "Bob Bergen",
+        "Mark Hamill"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_154",
+      "question": "what college did ron jaworski go to",
+      "seed_entities": [
+        "Ron Jaworski"
+      ],
+      "answers": [
+        "Youngstown State University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_005",
+      "question": "who was the president after jfk died",
+      "seed_entities": [
+        "John F. Kennedy"
+      ],
+      "answers": [
+        "Lyndon B. Johnson"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_121",
+      "question": "what is the present form of government in iran",
+      "seed_entities": [
+        "Iran"
+      ],
+      "answers": [
+        "Parliamentary system",
+        "Theocracy",
+        "Presidential system",
+        "Unitary state",
+        "Islamic republic"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_167",
+      "question": "who did hermione granger marry",
+      "seed_entities": [
+        "Hermione Granger"
+      ],
+      "answers": [
+        "Ronald Weasley"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_042",
+      "question": "what is the current government system in france",
+      "seed_entities": [
+        "France"
+      ],
+      "answers": [
+        "Semi-presidential system",
+        "Unitary state",
+        "Constitutional republic"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_105",
+      "question": "what timezone is toronto gmt",
+      "seed_entities": [
+        "Toronto"
+      ],
+      "answers": [
+        "Eastern Time Zone"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_179",
+      "question": "what is the syracuse university mascot",
+      "seed_entities": [
+        "Syracuse University"
+      ],
+      "answers": [
+        "Syracuse University Otto the Orange"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_148",
+      "question": "what was the name of martin luther king jr parents",
+      "seed_entities": [
+        "Martin Luther King, Jr."
+      ],
+      "answers": [
+        "Alberta Williams King",
+        "Martin Luther King, Sr."
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_139",
+      "question": "what techniques did frida kahlo use in her paintings",
+      "seed_entities": [
+        "Frida Kahlo"
+      ],
+      "answers": [
+        "Modern art",
+        "Magic realism",
+        "Surrealism"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_101",
+      "question": "what was francisco vasquez de coronado known for",
+      "seed_entities": [
+        "Francisco Vázquez de Coronado"
+      ],
+      "answers": [
+        "Conquistador"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_114",
+      "question": "when did aldi originate",
+      "seed_entities": [
+        "ALDI"
+      ],
+      "answers": [
+        "Essen"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_136",
+      "question": "where does luke skywalker live in star wars",
+      "seed_entities": [
+        "Luke Skywalker"
+      ],
+      "answers": [
+        "Tatooine"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_180",
+      "question": "what government did japan have",
+      "seed_entities": [
+        "Japan"
+      ],
+      "answers": [
+        "Parliamentary system",
+        "Unitary state",
+        "Constitutional monarchy"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_112",
+      "question": "what years did jackie robinson play baseball",
+      "seed_entities": [
+        "Jackie Robinson"
+      ],
+      "answers": [
+        "1955 Major League Baseball season",
+        "1951 Major League Baseball season",
+        "1947 Major League Baseball season",
+        "1954 Major League Baseball season",
+        "1952 Major League Baseball season",
+        "1948 Major League Baseball season",
+        "1956 Major League Baseball Season",
+        "1950 Major League Baseball season",
+        "1949 Major League Baseball Season",
+        "1953 Major League Baseball season"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_135",
+      "question": "what club team does ronaldinho play for",
+      "seed_entities": [
+        "Ronaldinho"
+      ],
+      "answers": [
+        "Brazil national football team",
+        "Querétaro F.C."
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_094",
+      "question": "what happened at fukushima daiichi nuclear plant",
+      "seed_entities": [
+        "Fukushima Daiichi Nuclear Power Plant"
+      ],
+      "answers": [
+        "Disaster-affected structure"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_069",
+      "question": "what language do denmark",
+      "seed_entities": [
+        "Denmark"
+      ],
+      "answers": [
+        "Danish Language",
+        "German Language",
+        "Faroese",
+        "Greenlandic language"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_022",
+      "question": "what states does the missouri river touch",
+      "seed_entities": [
+        "Missouri River"
+      ],
+      "answers": [
+        "South Dakota",
+        "Montana",
+        "North Dakota",
+        "Kansas",
+        "Missouri",
+        "Nebraska",
+        "Iowa"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_162",
+      "question": "what did sammy davis jr die of",
+      "seed_entities": [
+        "Sammy Davis, Jr."
+      ],
+      "answers": [
+        "Laryngeal cancer",
+        "Complication"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_078",
+      "question": "what state did woodrow wilson represent",
+      "seed_entities": [
+        "Woodrow Wilson"
+      ],
+      "answers": [
+        "New Jersey"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_010",
+      "question": "what are all the names of harry potter",
+      "seed_entities": [
+        "Harry Potter"
+      ],
+      "answers": [
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Deathly Hallows",
+        "Harry Potter and the Order of the Phoenix",
+        "Harry Potter and the Half-Blood Prince",
+        "Harry Potter and the Goblet of Fire",
+        "Harry Potter and the Prisoner of Azkaban"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_083",
+      "question": "where was the roman empire centered",
+      "seed_entities": [
+        "Roman Empire"
+      ],
+      "answers": [
+        "Ravenna",
+        "Constantinople",
+        "Rome"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_149",
+      "question": "what money does guatemala use",
+      "seed_entities": [
+        "Guatemala"
+      ],
+      "answers": [
+        "Guatemalan quetzal"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_090",
+      "question": "who is prime minister of japan 2011",
+      "seed_entities": [
+        "Japan"
+      ],
+      "answers": [
+        "Yoshihiko Noda",
+        "Naoto Kan"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_035",
+      "question": "what is anderson silva trained in",
+      "seed_entities": [
+        "Anderson Silva"
+      ],
+      "answers": [
+        "Mixed Martial Artist",
+        "Actor"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_086",
+      "question": "what did king george vi die of",
+      "seed_entities": [
+        "George VI"
+      ],
+      "answers": [
+        "Lung cancer"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_160",
+      "question": "who was francis drake married to",
+      "seed_entities": [
+        "Francis Drake"
+      ],
+      "answers": [
+        "Elizabeth Sydenham",
+        "Mary Newman"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_046",
+      "question": "who did michael jordan marry",
+      "seed_entities": [
+        "Michael Jordan"
+      ],
+      "answers": [
+        "Yvette Prieto",
+        "Juanita Vanoy"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_048",
+      "question": "what 3 states border the pacific ocean",
+      "seed_entities": [
+        "Pacific Ocean"
+      ],
+      "answers": [
+        "Oregon",
+        "California",
+        "Washington"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_133",
+      "question": "what happened to nagasaki",
+      "seed_entities": [
+        "Nagasaki"
+      ],
+      "answers": [
+        "Shinee World 2014",
+        "Miss International 1986",
+        "Atomic bombings of Hiroshima and Nagasaki"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_047",
+      "question": "what date did the san francisco giants win the world series",
+      "seed_entities": [
+        "San Francisco Giants"
+      ],
+      "answers": [
+        "2014 World Series"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_107",
+      "question": "what has ian somerhalder played in",
+      "seed_entities": [
+        "Ian Somerhalder"
+      ],
+      "answers": [
+        "Pulse",
+        "Time Framed",
+        "The Tournament",
+        "Changing Hearts",
+        "Lost City Raiders",
+        "The Sensation of Sight",
+        "The Lost Samaritan",
+        "Celebrity",
+        "National Lampoon's TV: The Movie",
+        "In Enemy Hands",
+        "Life as a House",
+        "Caught on Tape",
+        "How to Make Love to a Woman",
+        "Marco Polo",
+        "Fearless",
+        "Recess",
+        "Anatomy of a Hate Crime",
+        "The Old Man and the Studio",
+        "Wake",
+        "The Rules of Attraction",
+        "The Anomaly",
+        "Fireball"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_082",
+      "question": "what is the braves mascot",
+      "seed_entities": [
+        "Atlanta Braves"
+      ],
+      "answers": [
+        "Homer",
+        "Chief Noc-A-Homa",
+        "Rally"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_059",
+      "question": "what movie did marlee matlin won an academy award for",
+      "seed_entities": [
+        "Marlee Matlin"
+      ],
+      "answers": [
+        "Children of a Lesser God"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_174",
+      "question": "what is the buddhist holy book",
+      "seed_entities": [
+        "Buddhism"
+      ],
+      "answers": [
+        "Gangōji Garan Engi",
+        "Longchen Nyingthig",
+        "Chinese Buddhist canon",
+        "Nīlakaṇṭha Dhāraṇī",
+        "Mahāvastu",
+        "Pāli Canon",
+        "Dhammapada",
+        "Āgama",
+        "Amitabha Sutra",
+        "Uṣṇīṣa Vijaya Dhāraṇī Sūtra",
+        "Vimalakirti Sutra",
+        "Śrīmālādevī Siṃhanāda Sūtra",
+        "Mahāyāna sūtras",
+        "Tibetan Buddhist canon"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_049",
+      "question": "where was avril lavigne born",
+      "seed_entities": [
+        "Avril Lavigne"
+      ],
+      "answers": [
+        "Belleville"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_013",
+      "question": "what language they speak in the philippines",
+      "seed_entities": [
+        "Philippines"
+      ],
+      "answers": [
+        "Filipino language",
+        "English Language"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_111",
+      "question": "who played andy in toy story 3",
+      "seed_entities": [
+        "Toy Story 3"
+      ],
+      "answers": [
+        "John Morris",
+        "Charlie Bright"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_126",
+      "question": "who is golfer dustin johnson dating",
+      "seed_entities": [
+        "Dustin Johnson"
+      ],
+      "answers": [
+        "Paulina Gretzky"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_110",
+      "question": "who the voice of jack skellington",
+      "seed_entities": [
+        "Jack Skellington"
+      ],
+      "answers": [
+        "Danny Elfman",
+        "Chris Sarandon"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_011",
+      "question": "who is tia and tamera mowry parents",
+      "seed_entities": [
+        "Tia Mowry"
+      ],
+      "answers": [
+        "Darlene Mowry",
+        "Tim Mowry"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_038",
+      "question": "who played luke skywalker in star wars episode 4",
+      "seed_entities": [
+        "Luke Skywalker"
+      ],
+      "answers": [
+        "Mark Hamill"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_099",
+      "question": "what to do when traveling to london",
+      "seed_entities": [
+        "London"
+      ],
+      "answers": [
+        "Whetstone, London",
+        "London Zoo",
+        "National Maritime Museum",
+        "London Palladium",
+        "Apsley House",
+        "London Marathon",
+        "Polish Institute and Sikorski Museum",
+        "Barbican Centre",
+        "G-A-Y",
+        "Madame Tussauds London",
+        "Chessington World of Adventures",
+        "Hippodrome, London",
+        "Jewish Museum London",
+        "Science Museum, London",
+        "London Underground",
+        "Design Museum",
+        "Sutcliffe Park",
+        "Natural History Museum, London",
+        "Diana, Princess of Wales Memorial Fountain",
+        "University of London",
+        "Euston railway station",
+        "Chokushi-Mon",
+        "New London Architecture",
+        "Imperial College London",
+        "Strand, London",
+        "Victoria and Albert Museum",
+        "Serpentine Galleries",
+        "London School of Economics and Political Science",
+        "Royal Institution",
+        "Royal Albert Hall, London",
+        "William Wilkins's Building",
+        "Sainsbury Wing",
+        "St Paul's Cathedral",
+        "Wallace Collection",
+        "National Portrait Gallery, London",
+        "Tate Gallery, Britain",
+        "Wallington, London",
+        "Tate Modern, London",
+        "Holloway",
+        "Newington, London",
+        "London Paddington station",
+        "Big Ben",
+        "Duke of York's Headquarters",
+        "Sir John Soane's Museum",
+        "Henman Hill",
+        "Wimbledon",
+        "Liverpool Street station",
+        "Horniman Museum",
+        "Selfridges, Oxford Street",
+        "Regent's Park",
+        "Tramp",
+        "Waterlily House",
+        "Imperial War Museum London",
+        "Bank of England Museum",
+        "The Clink",
+        "London Victoria station",
+        "Churchill War Rooms",
+        "St. James's Park",
+        "Trafalgar Square",
+        "Hyde Park",
+        "University College London",
+        "British Museum",
+        "The Building Centre",
+        "Museum of London",
+        "Victoria and Albert Museum",
+        "London Charterhouse",
+        "Travefy",
+        "Palace of Westminster",
+        "Tower of London",
+        "London Bridge",
+        "Central London",
+        "Olympia",
+        "National Police Memorial",
+        "British Museum Reading Room",
+        "Smithfield, London",
+        "Queen's House",
+        "City University London",
+        "Crystal Palace Park",
+        "Museum of London Docklands",
+        "Wasps RFC",
+        "Wellcome Collection",
+        "Chinawhite",
+        "RAF Bomber Command Memorial",
+        "Buckingham Palace",
+        "V&A Museum of Childhood",
+        "The Nash Conservatory",
+        "Westminster Abbey",
+        "Earls Court Exhibition Centre",
+        "Leighton House Museum",
+        "Southgate, London",
+        "Tower Bridge",
+        "London Eye"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_030",
+      "question": "who did ayrton senna drive for",
+      "seed_entities": [
+        "Ayrton Senna"
+      ],
+      "answers": [
+        "McLaren",
+        "Williams F1",
+        "Team Lotus",
+        "Toleman"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_085",
+      "question": "where was the gallipoli campaign waged",
+      "seed_entities": [
+        "Gallipoli Campaign"
+      ],
+      "answers": [
+        "Gallipoli"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_137",
+      "question": "what films has morgan freeman narrated",
+      "seed_entities": [
+        "Morgan Freeman"
+      ],
+      "answers": [
+        "High Crimes",
+        "Batman Begins",
+        "Hard Rain",
+        "Along Came a Spider",
+        "Clinton and Nadine",
+        "The Lego Movie",
+        "Olympus Has Fallen",
+        "Outbreak",
+        "The Love Guru",
+        "A Raisin in the Sun",
+        "Million Dollar Baby",
+        "Evan Almighty",
+        "Cosmic Voyage",
+        "The Contract",
+        "America Beyond the Color Line",
+        "Driving Miss Daisy",
+        "Dolphin Tale 2",
+        "Conan the Barbarian",
+        "Thick as Thieves",
+        "The Execution of Raymond Graham",
+        "London Has Fallen",
+        "We the People",
+        "The Dark Knight Rises",
+        "Johnny Handsome",
+        "The Shawshank Redemption",
+        "Last Knights",
+        "Chain Reaction",
+        "Feast of Love",
+        "Lean on Me",
+        "National Geographic: Inside the White House",
+        "The Dark Knight",
+        "Death of a Prophet",
+        "Transcendence",
+        "Street Smart",
+        "That Was Then... This Is Now",
+        "Dolphin Tale",
+        "Wish Wizard",
+        "RED",
+        "Under Suspicion",
+        "The Maiden Heist",
+        "Seven",
+        "War of the Worlds",
+        "Heart Stopper",
+        "Resting Place",
+        "Magnificent Desolation: Walking On The Moon 3D",
+        "Soul Brothas and Sistas: Vol. 4: Quadruple Feature",
+        "The Pawnbroker",
+        "Kiss the Girls",
+        "Eyewitness",
+        "Harry & Son",
+        "A Man Called Adam",
+        "The Magic of Belle Isle",
+        "Moll Flanders",
+        "For Love of Liberty: The Story of America's Black Patriots",
+        "Deep Impact",
+        "The Sum of All Fears",
+        "The Bucket List",
+        "Lucky Number Slevin",
+        "Glory",
+        "Island of Lemurs: Madagascar 3D",
+        "Bruce Almighty",
+        "Lucy",
+        "Guilty by Association",
+        "The Big Bounce",
+        "The Long Way Home",
+        "Now You See Me",
+        "Where Were You When the Lights Went Out?",
+        "Nurse Betty",
+        "Marie",
+        "The Hunting of the President",
+        "The Bonfire of the Vanities",
+        "Unleashed",
+        "Fight for Life",
+        "Attica",
+        "Robin Hood: Prince of Thieves",
+        "An Unfinished Life",
+        "Ted 2",
+        "Invictus",
+        "Amistad",
+        "Levity",
+        "5 Flights Up",
+        "Clean and Sober",
+        "Dreamcatcher",
+        "Teachers",
+        "All About Us",
+        "Edison",
+        "The Art of Romare Bearden",
+        "Gone Baby Gone",
+        "Ben-Hur",
+        "Unforgiven",
+        "Roll Of Thunder, Hear My Cry",
+        "The Power of One",
+        "Last Vegas",
+        "Now You See Me: The Second Act",
+        "Brubaker",
+        "10 Items or Less",
+        "Wanted",
+        "The Civil War",
+        "Oblivion"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_018",
+      "question": "what did obama study in school",
+      "seed_entities": [
+        "Barack Obama"
+      ],
+      "answers": [
+        "Political Science"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_050",
+      "question": "which countries does south africa export to",
+      "seed_entities": [
+        "South Africa"
+      ],
+      "answers": [
+        "Angola",
+        "Tanzania"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_093",
+      "question": "what is the zip code for trenton ga",
+      "seed_entities": [
+        "Trenton"
+      ],
+      "answers": [
+        "08607",
+        "08650",
+        "08611",
+        "08691",
+        "08628",
+        "08641",
+        "08690",
+        "08608",
+        "08645",
+        "08646",
+        "08605",
+        "08629",
+        "08695",
+        "08638",
+        "08610",
+        "08647",
+        "08606",
+        "08666",
+        "08609",
+        "08604",
+        "08625",
+        "08619",
+        "08603",
+        "08601",
+        "08620",
+        "08602",
+        "08618"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_076",
+      "question": "what is the northeast of the united states",
+      "seed_entities": [
+        "Northeastern United States"
+      ],
+      "answers": [
+        "New Hampshire",
+        "Mason",
+        "New England",
+        "Milford",
+        "Maine",
+        "Hillsborough County",
+        "Merrimack",
+        "Waltham",
+        "Rhode Island"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_021",
+      "question": "who speaks farsi",
+      "seed_entities": [
+        "Persian Language"
+      ],
+      "answers": [
+        "Tajikistan",
+        "Seljuk Empire",
+        "Canada",
+        "Oman",
+        "Uzbekistan",
+        "Bahrain",
+        "Iraq",
+        "Iran"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_097",
+      "question": "who was the president of pakistan in 1980",
+      "seed_entities": [
+        "Pakistan"
+      ],
+      "answers": [
+        "Muhammad Zia-ul-Haq"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_032",
+      "question": "what type of music did richard wagner play",
+      "seed_entities": [
+        "Richard Wagner"
+      ],
+      "answers": [
+        "Opera",
+        "Classical music",
+        "Romantic music"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_118",
+      "question": "who played carlton banks",
+      "seed_entities": [
+        "Carlton Banks"
+      ],
+      "answers": [
+        "Alfonso Ribeiro"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_012",
+      "question": "what other countries does canada trade with",
+      "seed_entities": [
+        "Canada"
+      ],
+      "answers": [
+        "Japan",
+        "United States of America",
+        "United Kingdom"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_068",
+      "question": "who are senators from new jersey",
+      "seed_entities": [
+        "New Jersey"
+      ],
+      "answers": [
+        "Bob Menendez",
+        "Cory Booker"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_089",
+      "question": "what language do you speak in iran",
+      "seed_entities": [
+        "Iran"
+      ],
+      "answers": [
+        "Pashto language",
+        "Luri language",
+        "Azerbaijani language",
+        "Arabic Language",
+        "Assyrian Neo-Aramaic Language",
+        "Mazanderani Language",
+        "Qashqa'i Language",
+        "Kumzari Language",
+        "Gilaki Language",
+        "Balochi language",
+        "Armenian Language",
+        "Khalaj, Turkic Language",
+        "Kurdish languages",
+        "Talysh language",
+        "Persian Language",
+        "Khorasani Turkish Language",
+        "Afshar language",
+        "Turkmen Language"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_092",
+      "question": "what all does google have",
+      "seed_entities": [
+        "Google"
+      ],
+      "answers": [
+        "Google AdWords",
+        "Google Apps for Work",
+        "Google Maps API for Business",
+        "Google Earth Enterprise",
+        "Google Chrome",
+        "Google Maps Engine"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_025",
+      "question": "who was judy garland married to",
+      "seed_entities": [
+        "Judy Garland"
+      ],
+      "answers": [
+        "Sidney Luft",
+        "Mickey Deans",
+        "Mark Herron",
+        "Vincente Minnelli",
+        "David Rose"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_098",
+      "question": "what does the adriatic sea border",
+      "seed_entities": [
+        "Adriatic Sea"
+      ],
+      "answers": [
+        "Albania"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_166",
+      "question": "what was eli whitney job",
+      "seed_entities": [
+        "Eli Whitney"
+      ],
+      "answers": [
+        "Teacher",
+        "Inventor",
+        "Engineer"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_173",
+      "question": "where kurdish people from",
+      "seed_entities": [
+        "Kurds"
+      ],
+      "answers": [
+        "Asia"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_087",
+      "question": "where did brad paisley graduate from college",
+      "seed_entities": [
+        "Brad Paisley"
+      ],
+      "answers": [
+        "Belmont University"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_165",
+      "question": "who won the presidential race in venezuela",
+      "seed_entities": [
+        "Venezuela"
+      ],
+      "answers": [
+        "Rafael Caldera",
+        "Luis Herrera Campins",
+        "Nicolás Maduro",
+        "Carlos Andrés Pérez",
+        "Hugo Chávez",
+        "Jaime Lusinchi"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_040",
+      "question": "where do audi come from",
+      "seed_entities": [
+        "Audi"
+      ],
+      "answers": [
+        "Ingolstadt"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_153",
+      "question": "what school does bart simpson go to",
+      "seed_entities": [
+        "Bart Simpson"
+      ],
+      "answers": [
+        "Springfield Elementary School",
+        "Springfield High School"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_088",
+      "question": "what type of music is tchaikovsky",
+      "seed_entities": [
+        "Pyotr Ilyich Tchaikovsky"
+      ],
+      "answers": [
+        "Ballet",
+        "Art song",
+        "Opera",
+        "Classical music"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_169",
+      "question": "who is playing bilbo in the hobbit movie",
+      "seed_entities": [
+        "Old Bilbo"
+      ],
+      "answers": [
+        "Mikhail Danilov"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_041",
+      "question": "who played juni in spy kids 4",
+      "seed_entities": [
+        "Spy Kids: All the Time in the World"
+      ],
+      "answers": [
+        "Daryl Sabara"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_002",
+      "question": "what is nina dobrev nationality",
+      "seed_entities": [
+        "Nina Dobrev"
+      ],
+      "answers": [
+        "Bulgaria",
+        "Canada"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_072",
+      "question": "what is the currency used in tunisia",
+      "seed_entities": [
+        "Tunisia"
+      ],
+      "answers": [
+        "Tunisian dinar"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_151",
+      "question": "what party was winston churchill in politics",
+      "seed_entities": [
+        "Winston Churchill"
+      ],
+      "answers": [
+        "Liberal Party",
+        "Conservative Party"
+      ],
+      "hops": 2,
+      "answerable": true,
+      "category": "2-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_115",
+      "question": "who controls panama",
+      "seed_entities": [
+        "Panama"
+      ],
+      "answers": [
+        "Juan Carlos Varela"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_057",
+      "question": "where is the head office of hsbc bank",
+      "seed_entities": [
+        "HSBC"
+      ],
+      "answers": [
+        "8 Canada Square",
+        "London"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_108",
+      "question": "what form of government exists in china",
+      "seed_entities": [
+        "China"
+      ],
+      "answers": [
+        "Single-party state",
+        "Communist state",
+        "Socialist state"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_172",
+      "question": "what airport does southwest fly to in denver",
+      "seed_entities": [
+        "Denver"
+      ],
+      "answers": [
+        "Denver International Airport"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_051",
+      "question": "what a city in montana",
+      "seed_entities": [
+        "Montana"
+      ],
+      "answers": [
+        "Three Forks",
+        "Cohagen, Montana",
+        "St. Ignatius",
+        "Windham",
+        "Kevin",
+        "Luther, Montana",
+        "Lolo Hot Springs",
+        "Kingsbury Colony",
+        "Hunters Hot Springs",
+        "Loring, Montana",
+        "Grantsdale, Montana",
+        "Elkhorn",
+        "Alpine Mobile Manor",
+        "Gunsight",
+        "Santa Rita",
+        "Bison",
+        "Savoy",
+        "Roundup",
+        "Bridger View Trailer Court",
+        "Sylvanite, Montana",
+        "Drexel",
+        "Park City",
+        "Norris",
+        "Montaqua",
+        "Holiday Trailer Court",
+        "Ninemile",
+        "Fort Peck",
+        "Rexford",
+        "Yakt",
+        "Johnson",
+        "Reistad Trailer Court",
+        "Shigley Mobile Home Park",
+        "Elkhorn Hot Springs",
+        "Tobacco",
+        "Beaverton",
+        "Chadborn",
+        "Apgar Village",
+        "Angela, Montana",
+        "Green Acres",
+        "Fishtail",
+        "Calais",
+        "Forest Grove, Montana",
+        "Livingston",
+        "Murphys Trailer Court",
+        "Hunters Trailer Court",
+        "Fox, Montana",
+        "Patterson",
+        "Big Sky Mobile Home Park",
+        "Allentown",
+        "Henderson",
+        "Sourdough, Montana",
+        "Ant Flat",
+        "Polaris, Montana",
+        "Billings",
+        "Sohon",
+        "Flatwillow Colony",
+        "Waterloo, Montana",
+        "Ayers Ranch Colony",
+        "Sidney",
+        "Mill Creek",
+        "Harrison Mill",
+        "Hidden Valley Mobile Estates",
+        "Grannis",
+        "East Evergreen Mobile Home Park",
+        "Fairfield",
+        "Gallatin Gateway Inn Park",
+        "Sheridan Trailer Court",
+        "Grayling",
+        "Hanover",
+        "Troy",
+        "Hillside",
+        "Freds Trailer Court",
+        "Dunkirk",
+        "Meltons",
+        "Aloe",
+        "Brenna Trailer Court",
+        "Clasoil",
+        "Piche",
+        "Lodge Grass",
+        "Tiber",
+        "Thompson Falls",
+        "Hoffmanville",
+        "Craig, Montana",
+        "Westmore",
+        "Sawyers Trailer Park",
+        "Cozy Court",
+        "Birdseye",
+        "Broadus",
+        "Maudlow",
+        "Forest Acres Mobile Home Park",
+        "Busteed",
+        "Melrose, Montana",
+        "Lakeside Plaza Mobile Home Park",
+        "Goldstone",
+        "Flynn",
+        "Cherry Ridge Ranch",
+        "Dillon",
+        "Mine Creek",
+        "Amherst",
+        "Pats Trailer Park",
+        "Highview",
+        "Lohman",
+        "Wooley",
+        "Bighorn",
+        "Star",
+        "Pioneer",
+        "Rose Crossing",
+        "Pleasant Park Mobile Home Court",
+        "Greenland Park Trailer Court",
+        "Anaconda Trailer Court",
+        "Washoe, Montana",
+        "Eden",
+        "Lombard",
+        "Daleview",
+        "Alhambra, Montana",
+        "Laredo",
+        "Volborg",
+        "Nagos",
+        "Colgate",
+        "Lanark",
+        "Kiowa",
+        "Verona",
+        "Whitetail, Montana",
+        "White",
+        "Woods Place",
+        "Argenta",
+        "Chelsea",
+        "Story",
+        "Summit",
+        "Cleveland",
+        "Newlon Junction",
+        "Childs",
+        "Polson",
+        "Unionville, Montana",
+        "Giltedge",
+        "Pappas Place",
+        "Blair Crossing",
+        "Volmer",
+        "High Ground Addition",
+        "Star Mobile Home Park",
+        "Fergus",
+        "Old Banks Place",
+        "Mill Iron, Montana",
+        "Iliad",
+        "Polebridge",
+        "Wolf Point",
+        "Straw",
+        "Redstone, Montana",
+        "Blackleaf",
+        "Woodworth",
+        "Park Addition",
+        "Dodson",
+        "Walker Mobile Home Park",
+        "Tyman Place",
+        "Beebe",
+        "Shepherd Crossing",
+        "Lux",
+        "Deer Lodge",
+        "Bozeman",
+        "Bond",
+        "Donlan",
+        "Burns",
+        "Dutton",
+        "McMullan",
+        "Swan Lake, Montana",
+        "Benteen",
+        "Chapman",
+        "Hillside Trailer Court",
+        "Dutton",
+        "Flaxville",
+        "Thoeny",
+        "Cut Bank",
+        "Springdale, Montana",
+        "Summit",
+        "Louisville",
+        "Jessup",
+        "Camas Prairie",
+        "Alberton",
+        "Frigon Trailer Court",
+        "Westlake",
+        "Haxby",
+        "Arnold",
+        "Kenilworth",
+        "Wilborn",
+        "Red Rock Point",
+        "Brandon",
+        "Geyser Trailer Park",
+        "Arrow Creek",
+        "Gilroy",
+        "Eightmile Saddle",
+        "Belle Creek, Montana",
+        "Eastham Junction",
+        "Hinsdale, Montana",
+        "Schley",
+        "Sieben",
+        "Shonkin",
+        "Eddy",
+        "Rockport Colony",
+        "Ashuelot",
+        "Ozan",
+        "Ford",
+        "Romsett Summer Home Area",
+        "Rochester",
+        "Cameron Park",
+        "Seville Colony",
+        "Queen",
+        "Stipes Trailer Court",
+        "Morgan, Montana",
+        "York",
+        "Brockway",
+        "Cordova",
+        "Skyland Trailer Park",
+        "Blossburg",
+        "Pipestone Hot Springs",
+        "Potts Trailer Court",
+        "Fee",
+        "Country Estates Mobile Home Park",
+        "Sanders, Montana",
+        "Fischer Park",
+        "Williams",
+        "Lewistown",
+        "Springhill Park",
+        "Jimtown",
+        "Lowry",
+        "Hilldale Colony",
+        "Richey",
+        "Elton",
+        "Singleshot",
+        "Wagner, Montana",
+        "Wheelers Trailer Court",
+        "A and B Trailer Court Number One",
+        "Gallup City",
+        "Blair",
+        "Three Forks Junction",
+        "Prairie Mobile Village",
+        "Fairmont Hot Springs",
+        "Simpson",
+        "Lozeau",
+        "McElroy",
+        "Sundance",
+        "St. Mary, Montana",
+        "East Helena",
+        "Conner",
+        "Tunis",
+        "Muir",
+        "Woodward Place",
+        "Poplars Trailer Court",
+        "Larslan",
+        "Westview Park",
+        "Laurin",
+        "Quinns",
+        "Loring Colony",
+        "Berts Trailer Court",
+        "Raynesford",
+        "Vivs Trailer Court",
+        "Lake McDonald, Montana",
+        "Ashfield",
+        "Dry Lake",
+        "Willow Crossing",
+        "Watkins",
+        "Ollie",
+        "Kyle",
+        "Rocks Trailer Court",
+        "Nickwall",
+        "Great Falls",
+        "Heads Trailer Court",
+        "Ahles",
+        "Sand Springs, Montana",
+        "Tungsten",
+        "Staton",
+        "Kens Trailer Court",
+        "Perma",
+        "Alzada",
+        "Whites City",
+        "Wolf Creek, Montana",
+        "Belltower",
+        "Rowley",
+        "Glentana, Montana",
+        "Girard",
+        "Vista",
+        "Anaconda",
+        "Landusky",
+        "False Summit",
+        "Marsh",
+        "Rock Crossing",
+        "Agawam",
+        "Winifred",
+        "Roosville, Montana",
+        "Navy",
+        "Gibson Flats, Montana",
+        "Hoosac",
+        "Nashua",
+        "Weeksville",
+        "Castner Falls",
+        "Bear Creek Village",
+        "Joliet",
+        "Branding Iron Addition",
+        "Twin Creeks",
+        "Colstrip",
+        "McCabe",
+        "Sage Creek Colony",
+        "Number Seven",
+        "Becket",
+        "Roy-Winifred Junction",
+        "Springdale Colony",
+        "Leonard Place",
+        "Bruce Place",
+        "Springtown",
+        "Lakeview, Montana",
+        "Ware",
+        "University Heights",
+        "Lothair, Montana",
+        "Chimney Rock",
+        "Wood Place",
+        "Ruby",
+        "Milford Colony",
+        "Doak Trailer Court",
+        "Pownal",
+        "Hingham",
+        "Blackwood",
+        "Spring Creek Junction",
+        "Torens Trailer Park",
+        "Kelley",
+        "Chestnut",
+        "Big Timber",
+        "Copper Cliff",
+        "Sayle",
+        "Fort Lazy Y Trailer Park",
+        "Murray Trailer Park",
+        "Barker",
+        "Weed",
+        "Baxter",
+        "Kerns",
+        "Canyon Ferry",
+        "Frenchie Place",
+        "Plevna",
+        "Coloma, Montana",
+        "Edith Nelson Trailer Court",
+        "Stoner Place",
+        "Ross Hall",
+        "Garnet",
+        "Westfall",
+        "Peterson Place",
+        "Cottonwood",
+        "Crain Place",
+        "Cole",
+        "Weldon",
+        "Spartan Manor Trailer Park",
+        "Vananda",
+        "Caldwell",
+        "Carr Trailer Court",
+        "Castle Town",
+        "Ronan",
+        "Moose Town",
+        "Sixteen",
+        "East End Colony",
+        "McCloud",
+        "Wall City",
+        "Coffee Creek, Montana",
+        "Barretts",
+        "Big Sky Meadow Village",
+        "Diamond Valley",
+        "Stipek",
+        "Glendale Colony",
+        "Waco, Montana",
+        "Chimney Crossing",
+        "Sheffield",
+        "Orinoco",
+        "Old Weiss and French Place",
+        "Crystal Point",
+        "Giffen",
+        "Salem",
+        "Shaws",
+        "Thurlow",
+        "Carols Court",
+        "Tusler",
+        "Pacific Junction",
+        "Kalispell",
+        "Ridge",
+        "Broadwater",
+        "Durham",
+        "Beaver Creek",
+        "Moyne",
+        "Upper Ellis Place",
+        "Fox Crossing",
+        "Kingrey Place",
+        "Rocker, Butte",
+        "Utica, Montana",
+        "Spear",
+        "Melville, Montana",
+        "Frontier Town",
+        "Roberts, Montana",
+        "Simko Trailer Court",
+        "Lost Creek",
+        "Drummond",
+        "Capitol, Montana",
+        "Beacon Point",
+        "Gloss Place",
+        "Lipske Trailer Court",
+        "Galata, Montana",
+        "Feely",
+        "Belgrade Trailer Court",
+        "Pony",
+        "Trego, Montana",
+        "Smiths Trailer Court",
+        "Meaderville",
+        "Dewey",
+        "Donald",
+        "Trask",
+        "Ball Place",
+        "Forest Hill Village, Montana",
+        "Cline",
+        "Crane, Montana",
+        "Spring Grove Trailer Court",
+        "Tampico",
+        "Reynolds City",
+        "Big Sag",
+        "Garneill, Montana",
+        "Hammond",
+        "Menard",
+        "Warm Springs, Montana",
+        "Trident",
+        "Centerville",
+        "Edwards",
+        "Milltown, Montana",
+        "Ford Place",
+        "Sperry Chalets",
+        "Anita",
+        "Meriwether",
+        "Meyers Creek",
+        "Watson",
+        "Brooks",
+        "Hilger, Montana",
+        "Vincent",
+        "Richland, Montana",
+        "Peerless, Montana",
+        "Park Road Trailer Court",
+        "Greenwood",
+        "Miles Crossing",
+        "Cartersville",
+        "Scholtztown",
+        "Ulmer",
+        "Quast",
+        "Duffy Trailer Court",
+        "Moes Trailer Court",
+        "Proctor, Montana",
+        "Ripley",
+        "Nelson",
+        "Reeder Place",
+        "Biddle",
+        "Hillside Colony",
+        "Crow Rock",
+        "Kirby, Montana",
+        "Big Arm Mobile Home Park",
+        "Indian Arrow",
+        "Armington Junction",
+        "Brady, Montana",
+        "Tiber Dam Camp",
+        "Living Springs",
+        "White Haven",
+        "Hagans Crossing",
+        "Bruno",
+        "Whitewater, Montana",
+        "Travellers Rest Trailer Court",
+        "Green Field Mobile Home Park",
+        "Medicine Hot Springs",
+        "Moore",
+        "Stacey",
+        "Spring Gulch",
+        "Guntner Place",
+        "Lazy Day Court",
+        "Bradman",
+        "Bitterroot Gateway Trailer Court",
+        "Burns Trailer Court",
+        "Dodge Summit",
+        "Leroy",
+        "Phillips",
+        "Cliff Lake",
+        "West Acres Trailer Park",
+        "Old Hellgate Village Trailer Park",
+        "Springtime, Montana",
+        "Cowboys Heaven",
+        "Jefferson Island",
+        "Hauck",
+        "Bear Dance, Montana",
+        "Skones",
+        "Woodville",
+        "La Bree Mobile Homes Incorporated",
+        "Barker",
+        "Outlook",
+        "Saco",
+        "Buelow",
+        "Wise River",
+        "Riverdale",
+        "Nine-mile",
+        "Emerson Junction",
+        "Waltham",
+        "Tate Place",
+        "Ross Fork",
+        "West Lewistown",
+        "Horton",
+        "Jackson, Montana",
+        "Steve Forks",
+        "Geraldine",
+        "Leary Place",
+        "Bitterroot Court",
+        "Bisel",
+        "Maiden",
+        "Riceville",
+        "Shields Crossing",
+        "Big Sky Mobile Home Court",
+        "Warrick",
+        "Riders Trailer Court",
+        "Hamen",
+        "Yates, Montana",
+        "Apple Blossom Court",
+        "Alta",
+        "Meadow Manor Incorporated",
+        "Jeffers",
+        "Froid",
+        "Bryson",
+        "Old Ford Place",
+        "McQueen",
+        "Woods Place",
+        "Old Town",
+        "Yegen",
+        "Medicine Lake",
+        "MJB Trailer Court",
+        "Calamity Janes Trailer Court",
+        "Nyack",
+        "Jordan Crossing",
+        "Zero, Montana",
+        "Toole",
+        "Blacktail",
+        "Cowan",
+        "Hecla, Montana",
+        "Midale",
+        "Cold Spring",
+        "Culbertson",
+        "Lakeview",
+        "Monarch, Montana",
+        "Spurling",
+        "Morel",
+        "Pierce Crossing",
+        "Marysville",
+        "McClain",
+        "Minden",
+        "Samples Crossing",
+        "La Hood Park",
+        "Mission Meadows Trailer Park",
+        "Shady Lane Mobile Home Park",
+        "Brusett, Montana",
+        "Belmont",
+        "Sunburst",
+        "Stranahan",
+        "Watkins",
+        "Mountain View",
+        "Peaceful Haven Mobile Home Park",
+        "George Place",
+        "Wickes, Montana",
+        "Jens",
+        "Hiland Trailer Court",
+        "Vandalia, Montana",
+        "Shambo Springs",
+        "Warren, Montana",
+        "Sappington",
+        "Huletts Trailer Court",
+        "Mountain View Mobile Home Park",
+        "Pondera Colony",
+        "Sunlight",
+        "Butte Creek",
+        "Mossmain, Montana",
+        "Rice Motel and Trailer Court",
+        "Cabin City",
+        "Oilmont, Montana",
+        "Clear Creek Terrace Trailer Court",
+        "Hill",
+        "Pendroy, Montana",
+        "Happy Haven",
+        "Bitterroot Pines",
+        "Mann",
+        "Fairview",
+        "Sunset Trailer Court",
+        "A and B Trailer Court Number Two",
+        "Conkelley",
+        "Hobson",
+        "Hodges",
+        "Gearing",
+        "Brockton",
+        "Stark",
+        "Pleasant Prairie",
+        "AA Westside Mobile Estates",
+        "Pinegrove Trailer Park",
+        "La Chapelle Place",
+        "Fries Place",
+        "Opheim",
+        "Green Star Trailer Court",
+        "Roy, Montana",
+        "Ridgewood Terrace",
+        "Kenspur",
+        "McLeod, Montana",
+        "Salmon Prairie",
+        "Glacier Colony",
+        "Travois Village",
+        "Rothiemay",
+        "Chance",
+        "Riverview",
+        "Five Acre Tracts/Acreville Addition",
+        "Coal Banks Landing",
+        "Old Whitcomb Place",
+        "Ringling",
+        "Beals",
+        "Quartz",
+        "Riverside Trailer Court",
+        "Hackney",
+        "Clyde Park",
+        "Centerville",
+        "North West Mobile Home Park",
+        "McDonald",
+        "Rock Springs",
+        "Manchester",
+        "I-94 Trailer Park",
+        "Lothrop, Montana",
+        "Sciuchetti Place",
+        "Belgrade Village Mobile Home Park",
+        "Gird Point",
+        "Del Bonita, Montana",
+        "Cope Trailer Park",
+        "Jellison Place",
+        "Jerry Mallo Trailer Court",
+        "Top O'Deep",
+        "Opportunity",
+        "Montague",
+        "Iverness",
+        "Tucker",
+        "Finn",
+        "Philipsburg",
+        "Bundy",
+        "Glendive",
+        "Richey Trailer Court",
+        "Hillman",
+        "Riverview Trailer Park",
+        "Larchwood",
+        "Biem",
+        "Hidden Lake Colony",
+        "Content",
+        "Greenough",
+        "Sumner",
+        "Countryside Village",
+        "Outback Mobile Home Settlement",
+        "Wagon Wheel Trailer Court",
+        "Piltzville",
+        "Jennings",
+        "Riverview Colony",
+        "Boyes, Montana",
+        "Bredette",
+        "Saint Johns",
+        "Homestake",
+        "Baylor",
+        "Ferndale",
+        "Leiterville",
+        "Boyd, Montana",
+        "Danielsville",
+        "Corbin, Montana",
+        "McClave",
+        "Hamblin Heights Mobile Village",
+        "Lower Ellis Place",
+        "Rim Rock Colony",
+        "East Community",
+        "Flatwillow, Montana",
+        "Farmington",
+        "Stones Trailer Park",
+        "Diamond City",
+        "Richards Trailer Court",
+        "Turner Colony",
+        "Moulton",
+        "Rieder",
+        "Snowslip",
+        "Wagon Wheel Trailer Court",
+        "Saypo",
+        "Cameron",
+        "Vendome",
+        "Camona",
+        "Buell",
+        "Bald Butte",
+        "Mount Jumbo Trailer Court",
+        "Harveys Mobile Home Court",
+        "Riebeling",
+        "Country Court",
+        "Blackfoot",
+        "Curdys Cove",
+        "Apex",
+        "Hedgesville",
+        "Ferndale Mobile Court",
+        "Mountain Acres Mobile Home Park",
+        "Idlewise Court",
+        "Valentine",
+        "Orchard Hills Mobile Home Park",
+        "Allard",
+        "Korner Kourt",
+        "Hysham",
+        "Molt, Montana",
+        "Cyr",
+        "Hamilton Mobile Home Park",
+        "Rainbows End Mobile Home Park",
+        "Hall, Montana",
+        "Cooper",
+        "West End",
+        "Williamsburg",
+        "Accola",
+        "Skyline Trailer Court",
+        "Sixmile Crossing",
+        "King Colony Ranch",
+        "Rumsey",
+        "Shelby",
+        "Eustis",
+        "Lindsay, Montana",
+        "Palace Addition",
+        "Dryer Place",
+        "Lehigh",
+        "Oswego, Montana",
+        "Big Pines Mobile Court",
+        "Spion Kop",
+        "Whitehall",
+        "Neihart",
+        "Intake",
+        "Carbella",
+        "Miles Crossing",
+        "Taft, Montana",
+        "Forest Heights",
+        "Casitas Del Rio East Mobile Home Park",
+        "Finlen",
+        "Carlyle, Montana",
+        "Coughlin",
+        "Westwood Estates",
+        "Pipestone",
+        "Noble",
+        "Blanchards Corner",
+        "Anceney",
+        "Ridgeway",
+        "Miles City",
+        "X Crossing",
+        "Christina",
+        "Swiftcurrent",
+        "Lonesome Hurst Summer Home Area",
+        "Independence",
+        "White Sulphur Springs",
+        "Buxton",
+        "Bay Horse",
+        "Princeton",
+        "Armstead",
+        "Libby",
+        "Posts Trailer Court",
+        "Chico, Montana",
+        "Leibrands Trailer Court",
+        "Cavetown",
+        "Lloyd, Montana",
+        "Cobb",
+        "Yarnell",
+        "Knox",
+        "New Miami Colony",
+        "Jardine, Montana",
+        "Kippen",
+        "Friendly Trailer Court",
+        "Comanche, Montana",
+        "Lima",
+        "Sunnyside",
+        "Pompey's Pillar",
+        "Glengarry",
+        "Soudan",
+        "Pine Grove Trailer Court",
+        "Geary",
+        "Springwater Colony",
+        "Monida, Montana",
+        "Piedmont",
+        "West Valley",
+        "Mobile City Home Park",
+        "Newton",
+        "Stockett, Montana",
+        "Valley Vista Mobile Home Community",
+        "Urback Place",
+        "Leisure Village Mobile Home Park",
+        "Yogo Crossing",
+        "Austin",
+        "Hoffman",
+        "Benchland",
+        "Wagon Wheel Trailer Court",
+        "Busch",
+        "Kilby Butte Colony",
+        "Kingley",
+        "Otter, Montana",
+        "Maus Trailer Court",
+        "Brewer",
+        "Gold Butte",
+        "Garrett Mobile Home Park",
+        "Archer",
+        "Belgrade Junction",
+        "Bainville",
+        "Sunset Trailer Court",
+        "Stephensons Trailer Court",
+        "Nichols",
+        "Janney",
+        "Silver Bow Park",
+        "Blythe",
+        "Creston",
+        "Moorhead, Montana",
+        "Porters Corner",
+        "Mannix",
+        "Ingomar",
+        "Georgetown",
+        "Hiline Trailer Park",
+        "Nelsons Trailer Court",
+        "Campbell Place",
+        "Byrne",
+        "Quigley",
+        "Mikesell Trailer Court",
+        "White Pine",
+        "Dalys",
+        "Fields",
+        "Webster",
+        "Helmville, Montana",
+        "Rosebud, Montana",
+        "Acton, Montana",
+        "Portage",
+        "Springhill",
+        "Fresno",
+        "Red Bluff",
+        "Gloster",
+        "Bynum",
+        "Newtown",
+        "McGillvary",
+        "Packers",
+        "Selmes",
+        "La Casa Trailer Park",
+        "Ravenna",
+        "Hollyhock Trailer Court",
+        "Red Rock",
+        "Bowdoin",
+        "Bone Crossing",
+        "Vida",
+        "Merriman",
+        "Lakeside",
+        "Bole",
+        "Raymond, Montana",
+        "Lolo Peak Trailer Court",
+        "Van Norman",
+        "Wayne",
+        "Billings Heights",
+        "Gordon",
+        "West Yellowstone",
+        "Strom",
+        "Iron",
+        "Northeast Annexation Trailer Court",
+        "Countryside Court Mobile Home Park",
+        "Welch",
+        "Queens Point",
+        "Pleasant Valley Colony",
+        "Calypso",
+        "Clearwater",
+        "Rhodes",
+        "New Year",
+        "Conrad",
+        "Dunmore",
+        "Piegan",
+        "Galbraith",
+        "Tattnall",
+        "Catron",
+        "Four Seasons Trailer Court",
+        "Mildred, Montana",
+        "Post Creek",
+        "French Town",
+        "Cat Creek, Montana",
+        "Big Mountain Trailer Park",
+        "Shepherds Trailer Court",
+        "Fort Piegan",
+        "Decker, Montana",
+        "Fishtrap",
+        "Kootenai Falls",
+        "Navajo",
+        "Park Grove",
+        "Ramsey, Montana",
+        "Faith Mobile Home Court",
+        "Buckingham",
+        "New Chicago",
+        "Benzien",
+        "Woodside",
+        "Craver",
+        "Corvallis Mobile Home Park",
+        "Big Sky Colonial Manor",
+        "Dover",
+        "Woodside Crossing",
+        "Nohly",
+        "Bend",
+        "Rainbow",
+        "Limestone, Montana",
+        "North Fork",
+        "Ennis",
+        "Ricci Trailer Terraces",
+        "Holden Place",
+        "Macon",
+        "Potomac",
+        "Sweet Grass",
+        "Parker",
+        "Wheeler",
+        "Delano Place",
+        "Fairview Terrace Trailer Court",
+        "Sonnette, Montana",
+        "Hopkins",
+        "Bernice",
+        "Woodin",
+        "Mar-Le Villa",
+        "Whately",
+        "Hale Place",
+        "Chinatown",
+        "Surprise Creek Colony",
+        "Riverside",
+        "Bannack",
+        "Covered Wagon Mobile Home Park",
+        "Hollingshead Trailer Court",
+        "Plains",
+        "Rockvale, Montana",
+        "Wade",
+        "Ponderosa Mobile Home Park",
+        "Eagleton",
+        "Sleeping Buffalo",
+        "Groveland",
+        "Yreka",
+        "Higgins",
+        "Sodak Mill",
+        "Riverside Addition",
+        "Prison Farm",
+        "Town and Country Trailer Park",
+        "Manson",
+        "Hamilton",
+        "Columbia Falls",
+        "Kidd",
+        "Pray, Montana",
+        "Twin Bridges",
+        "Northridge Heights",
+        "Andes",
+        "Valley Vista Trailer Park",
+        "Anderson",
+        "Melstone",
+        "Sprinkle Trailer Court",
+        "Agency",
+        "Grant",
+        "Happys Inn",
+        "Coalwood",
+        "New Rockport Colony",
+        "Whitefish",
+        "Hildreth",
+        "Rocky Crossing",
+        "Cree Crossing",
+        "Bellevue Manor Trailer Park",
+        "Eddies Corner",
+        "Pine Creek",
+        "Terry",
+        "Rocky Mountain Pipe Mobile Home Court",
+        "Robinson",
+        "Choteau Junction",
+        "Brenchley Mobile Home Park",
+        "Leisure Village",
+        "Four Buttes, Montana",
+        "H and H Trailer Court",
+        "Cedric",
+        "Darby",
+        "Adel",
+        "Kershaw",
+        "Garland",
+        "Bowler, Montana",
+        "Comertown",
+        "Comet",
+        "Olive, Montana",
+        "Big Sky Mountain Village",
+        "Emigrant",
+        "Ohio Camp",
+        "Myers, Montana",
+        "Siyeh Bend",
+        "Belt Creek",
+        "Chinook",
+        "Schusters Place",
+        "Quigley",
+        "Albion",
+        "Aberdeen",
+        "Powers",
+        "Ismay",
+        "Big Stone Colony",
+        "Delphia",
+        "Round Butte",
+        "Collins",
+        "Schubring Trailer Court",
+        "Junction",
+        "Eureka",
+        "Deer Park",
+        "Haugan, Montana",
+        "Bascom, Montana",
+        "Yukon Saddle",
+        "Elso",
+        "Epsie",
+        "Bitterroot Trailer Court",
+        "Twin Acres Mobile Home Park",
+        "Malone",
+        "Crackerville",
+        "Hoppers",
+        "Ludington",
+        "Babb",
+        "Lexley Acres Mobile Home Park",
+        "Forest Green",
+        "Peaks and Pines Park",
+        "Scobey",
+        "Halfmoon",
+        "Aubrey Crossing",
+        "Valier",
+        "Millegan",
+        "Snowden",
+        "Ward",
+        "Huson, Montana",
+        "Tippet Place",
+        "Lander Crossing",
+        "Mobile City Trailer Park",
+        "Bull Mountain",
+        "Robinsons Trailer Park",
+        "Borax",
+        "Sunset",
+        "Truly",
+        "Big Sky Canyon Village",
+        "Red Lodge",
+        "Bill Bracket Place",
+        "Forest Park",
+        "Martinsdale Colony",
+        "Lebo",
+        "La Salle",
+        "Superior",
+        "Mountain Valley Trailer Court",
+        "Roanwood",
+        "Stevensville",
+        "Devon",
+        "Canton, Montana",
+        "West Gallatin",
+        "Ekalaka",
+        "Fort Benton",
+        "Holtet Court",
+        "McAllister, Montana",
+        "Gilman",
+        "Loweth",
+        "Bueno Vista Acres Trailer Court",
+        "Harlowton",
+        "Crystal Ford",
+        "Hot Springs",
+        "Amazon",
+        "Pine Grove",
+        "Lavina",
+        "Murray Place",
+        "Canyon Creek Boat Landing",
+        "Lindisfarne, Montana",
+        "Talc",
+        "Chicory",
+        "Soda Springs",
+        "Harlem",
+        "McHugh Trailer Court",
+        "Manger",
+        "Blatchford",
+        "Stanford",
+        "Riverside, Montana",
+        "Cameron Crossing",
+        "Schilling",
+        "Whitlash",
+        "Como",
+        "Highwoods Mobile Home Park",
+        "Duncan Ranch Colony",
+        "Zurich, Montana",
+        "Pine Prairie",
+        "West College Park",
+        "Denton",
+        "Pleasant View",
+        "Gage",
+        "Portal",
+        "Eagle Creek Colony",
+        "Bearmouth, Montana",
+        "Lupfer",
+        "Pinnacle",
+        "Foraker",
+        "Ledger, Montana",
+        "Dean, Montana",
+        "Reynolds Trailer Court",
+        "Ponderosa Trailer Court",
+        "Rocky Creek Trailer Court",
+        "Celander Trailer Court",
+        "Dooley",
+        "Pinesdale",
+        "Mountain View Trailer Court",
+        "Coalridge",
+        "East Glacier Park",
+        "Barber",
+        "Circle 'J' Mobile Park",
+        "Lennep, Montana",
+        "Burdick Place",
+        "Round Prairie",
+        "Essex, Montana",
+        "Split Rock Junction",
+        "Bluffport",
+        "West Glacier",
+        "Carlton",
+        "Sheridan",
+        "Star Addition",
+        "Hughesville",
+        "Big Sandy",
+        "Shennum Trailer Court",
+        "Moccasin, Montana",
+        "Big Sky Colony",
+        "Stryker, Montana",
+        "Townsend",
+        "Valley Drive Mobile Home Park",
+        "Smelter Hill",
+        "Three Forks",
+        "Sloan",
+        "Copper City",
+        "Varney",
+        "Patterson Corner",
+        "Missouri Meadows Trailer Park",
+        "Knowles",
+        "Cascade",
+        "Sioux Pass",
+        "Big Sandy Trailer Court",
+        "Maddux",
+        "Rankin Place",
+        "Hirsch",
+        "Corette",
+        "Poplar",
+        "Miller Colony",
+        "Belle-Vue Court",
+        "Valleytown",
+        "Elkhorn",
+        "Rivershore Mobile Home Park",
+        "Mount Aqua Trailer Court",
+        "Riverside Trailer Court",
+        "DY Junction",
+        "Naismith, Montana",
+        "Nimrod",
+        "Shields",
+        "Geyser, Montana",
+        "Danvers",
+        "Clarkston",
+        "Ermont Mill",
+        "Saugus",
+        "Holland",
+        "Deerfield Colony",
+        "Keystone",
+        "Mid Canon",
+        "Thiels West Trailer Court",
+        "Turah, Montana",
+        "Lingenpolter",
+        "Savage, Montana",
+        "Fromberg",
+        "Hesper, Montana",
+        "West Fork",
+        "Truchot Hill",
+        "Mosby, Montana",
+        "Hogeland, Montana",
+        "Barite",
+        "Armington, Montana",
+        "Church Hill",
+        "Buffalo, Montana",
+        "Bridger",
+        "Knowlton",
+        "Checkerboard",
+        "Forty Mile Colony",
+        "Farralltown",
+        "Sheffels",
+        "Bearcreek",
+        "Sipple",
+        "Minnesota Addition",
+        "Westby",
+        "Haley Subdivision Trailer Court",
+        "Hillsboro",
+        "Mountain View Trailer Court",
+        "Willow Creek Mobile Home Park",
+        "Carbon Hill Trailer Court",
+        "Chester",
+        "Stumps Subdivision",
+        "Beartown",
+        "Alpine",
+        "Roscoe, Montana",
+        "Simpkins Place",
+        "Malta",
+        "Virden",
+        "Cleiv",
+        "Lake Mary Ronan, Montana",
+        "Holker",
+        "Kila, Montana",
+        "Columbia Gardens",
+        "North Harlem Colony",
+        "Lippard",
+        "Durant",
+        "Green Acres Addition",
+        "Gregson",
+        "Nimrod",
+        "Golden Ridge",
+        "Kingston",
+        "Mountain Shadows Estates",
+        "Mountain View Trailer Court",
+        "Corwin Springs",
+        "Highland Mobile Home Park",
+        "Merino",
+        "Dagmar, Montana",
+        "Grace",
+        "Riverside Trailer Court",
+        "Teigen, Montana",
+        "Alex Boggio Place",
+        "Red Top",
+        "Radnor",
+        "Belgrade",
+        "Bishop Place",
+        "Cassidy Curve",
+        "Reed Trailer Court",
+        "Rimrock, Montana",
+        "Electric",
+        "Goldcreek",
+        "Enid",
+        "Gallatin Gateway",
+        "Bonfield",
+        "Sunrise Trailer Court",
+        "Wibaux",
+        "J and M Trailer Court",
+        "Shawmut, Montana",
+        "Westana Mobile Home Park",
+        "Maiden Rock",
+        "Grass Range",
+        "Floweree, Montana",
+        "Riverside",
+        "Brandenberg",
+        "Wurtz Hill",
+        "Granite",
+        "McNamara",
+        "Nissler",
+        "Keiley",
+        "Shaw Place",
+        "Minnie Rahn Place",
+        "Circle Trailer Court",
+        "Four Range",
+        "Valley View Castle Mobile Home Park",
+        "Meadowlark Mobile Home Park",
+        "Rattlesnake",
+        "East Portal",
+        "Tuscor",
+        "Condon, Montana",
+        "King Arthur Park, Montana",
+        "Pack and Lacey Crossing",
+        "Silver Star, Montana",
+        "Silver City",
+        "Skyline",
+        "Two River Trailer Park",
+        "Baker",
+        "Virgelle",
+        "Lewistown Junction",
+        "Hollywood Trailer Court",
+        "Gorus",
+        "Finnicum Mobile Home Park",
+        "Carney, Montana",
+        "Gildford Colony",
+        "Ford",
+        "Olson Place",
+        "Laurel",
+        "Volt",
+        "Central Avenue Trailer Court",
+        "Sioux Crossing",
+        "Foleys Trailer Court",
+        "Tee Pee Trailer Court",
+        "Galen",
+        "Helena",
+        "Bedford",
+        "Pinegrove",
+        "Marion, Montana",
+        "Gibbtown",
+        "Ridgelawn",
+        "Rogers",
+        "Missoula",
+        "Rivers Edge Mobile Home Park",
+        "Hardin",
+        "Nye",
+        "Foster Mobile Home Park",
+        "Canyon View Trailer Court",
+        "Browning",
+        "Fort Kipp",
+        "Suffolk",
+        "Speer Trailer Park",
+        "Huckleberry Trailer Court",
+        "Baseline",
+        "Broadview",
+        "Grass Valley",
+        "Fife",
+        "Kuka Crossing",
+        "Snider",
+        "Virginia City",
+        "Kolin",
+        "Corral",
+        "Slab Crossing",
+        "Boulder",
+        "Aldridge, Montana",
+        "Cinnabar Court",
+        "Ahern Trailer Court",
+        "Voegeles Trailer Court",
+        "Edgar, Montana",
+        "Dunham",
+        "Alpine Trailer Court",
+        "Blazing Place",
+        "Matthews",
+        "Evergreen Court",
+        "Victor Crossing",
+        "Carpenter",
+        "Brisbin",
+        "Woods Crossing",
+        "Bell Crossing",
+        "Edwards Crossing",
+        "Sumatra",
+        "Pine Park",
+        "Racetrack",
+        "Evans",
+        "Saint Peter",
+        "Lakeshore Summer Home Area",
+        "Eldridge Trailer Court",
+        "Piper",
+        "Snowberg Court",
+        "Grayling",
+        "Martinsdale",
+        "Leadville",
+        "Kinsey, Montana",
+        "B and R Subdivision",
+        "Tobin",
+        "Rapelje",
+        "Walkerville",
+        "Circle",
+        "Glasgow",
+        "Sula, Montana",
+        "Winnett",
+        "Plentywood",
+        "Olney, Montana",
+        "Three Forks",
+        "Foster",
+        "Trails End Trailer Court",
+        "Hartmann Mobile Home Parks",
+        "Quebec, Montana",
+        "White City",
+        "Miller",
+        "Birch Creek Colony",
+        "Menard Wye",
+        "Fowler",
+        "Mountain View Court",
+        "Divide, Montana",
+        "Francis",
+        "Beehive, Montana",
+        "Greenfield",
+        "Eagle Lake Ranch",
+        "Finch",
+        "Rocky Mountain Trailer Park",
+        "Kotke",
+        "Lingshire",
+        "Tracy",
+        "Mammoth",
+        "Sapphire Village",
+        "Golden Valley Colony",
+        "Saint Phillip",
+        "Moss Agate",
+        "Bing",
+        "Preston",
+        "Wolsey",
+        "Shirley",
+        "Garryowen",
+        "Stuart",
+        "McDonald",
+        "Cascade Colony",
+        "Richel Lodge",
+        "Burnham",
+        "Forest Park Mobile Home and RV Park",
+        "Valley West Trailer Court",
+        "Miner",
+        "Ryegate",
+        "Choteau",
+        "Toluca",
+        "Tarkio, Montana",
+        "Cotton Trailer Court",
+        "Hoyt",
+        "Sherryl",
+        "Quintonkon",
+        "Stump Town",
+        "Homestead, Montana",
+        "Heath",
+        "Hacienda Trailer Court",
+        "Fort Logan",
+        "Railroad Summer Home Area",
+        "Bowman Place",
+        "Logan",
+        "Bell Ranch Colony",
+        "Midway",
+        "East Butte",
+        "Glen, Montana",
+        "Sipes",
+        "Maxville",
+        "Staley Place",
+        "Hathaway, Montana",
+        "Holt",
+        "Hoffman Place",
+        "Elk Park",
+        "Quinn",
+        "Jordan",
+        "Benz",
+        "Half Moon Mobile Home Park",
+        "Pioneer",
+        "Mizpah",
+        "Contact",
+        "Oliverville",
+        "Two Dot",
+        "Moiese",
+        "Fuller",
+        "Franklin",
+        "Primrose",
+        "Brock Creek",
+        "Summit Valley",
+        "Madoc",
+        "Golden Age Village Trailer Park",
+        "Atkins",
+        "Iris",
+        "Vista",
+        "Horse Butte Acres Trailer Court",
+        "Square Butte, Montana",
+        "Winnecook",
+        "Butte",
+        "Ethridge, Montana",
+        "Fair Haven Colony",
+        "Lakeside",
+        "Saltese, Montana",
+        "Canyon Creek, Montana",
+        "Gerber",
+        "Dell, Montana",
+        "Willow Wynn Trailer Park",
+        "Paragon",
+        "Balmont",
+        "Hall Trailer Court",
+        "Bonner Junction",
+        "De Smet",
+        "Willard, Montana",
+        "Bloomfield, Montana",
+        "Kountz Trailer Park",
+        "Sprole",
+        "Floral Park",
+        "Newcomb",
+        "Belt",
+        "Cushman",
+        "Rimini, Montana",
+        "Judith Gap",
+        "Stone",
+        "George Norman Trailer Court",
+        "Hassel",
+        "Paul Place",
+        "Edilou",
+        "Columbus",
+        "Renova",
+        "Calvert",
+        "Mountain View Mobile Home Park",
+        "Powderville, Montana",
+        "Curry",
+        "Wisner Crossing",
+        "Dahl Place",
+        "Birney Day School",
+        "Packers Roost",
+        "Sphinx",
+        "Trailcreek",
+        "Corinth, Montana",
+        "Glendale",
+        "Forsyth",
+        "Koyl",
+        "Grahams Place",
+        "Lustre",
+        "East Malta Colony",
+        "Wetzel",
+        "Ferdig",
+        "Manhattan",
+        "Coburg",
+        "Quietus, Montana",
+        "Cabin Creek",
+        "Carbert",
+        "Blue Mountain Trailer Park",
+        "Sterling"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_144",
+      "question": "what is st mary mascot",
+      "seed_entities": [
+        "Saint Mary's College of California"
+      ],
+      "answers": [
+        "Saint Mary's College of California Gael"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_178",
+      "question": "what do you speak in singapore",
+      "seed_entities": [
+        "Singapore"
+      ],
+      "answers": [
+        "Chinese language",
+        "Standard Chinese",
+        "English Language",
+        "Tamil Language",
+        "Malay Language"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_155",
+      "question": "where does sam shepard live",
+      "seed_entities": [
+        "Sam Shepard"
+      ],
+      "answers": [
+        "Manhattan",
+        "Guam",
+        "South Dakota",
+        "Fort Sheridan",
+        "South Pasadena",
+        "Stillwater",
+        "Florida",
+        "Duarte",
+        "Utah"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_130",
+      "question": "what ethnicity are people from iran",
+      "seed_entities": [
+        "Iranian peoples"
+      ],
+      "answers": [
+        "Irani",
+        "Tajiks",
+        "Pashtun",
+        "Baloch people",
+        "Hazaras",
+        "Parsi"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_060",
+      "question": "who is the head coach of the tennessee titans",
+      "seed_entities": [
+        "Tennessee Titans"
+      ],
+      "answers": [
+        "Ken Whisenhunt"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_056",
+      "question": "where to travel around sydney",
+      "seed_entities": [
+        "Sydney"
+      ],
+      "answers": [
+        "Sydney Markets",
+        "Kamay Botany Bay National Park",
+        "Australian National Maritime Museum",
+        "City2Surf",
+        "Oatley Park, New South Wales",
+        "Luna Park Sydney",
+        "Sydney Film Festival",
+        "Sydney Harbour Bridge",
+        "Featherdale Wildlife Park",
+        "Powerhouse Museum",
+        "Darling Harbour",
+        "Hillsong Church",
+        "Port Jackson",
+        "Rose Seidler House",
+        "St Mary's Cathedral, Sydney",
+        "Bondi Beach",
+        "North Head Quarantine Station",
+        "Wild Life Sydney",
+        "Sydney Opera House",
+        "The Rocks"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_024",
+      "question": "where was john lennon standing when he was shot",
+      "seed_entities": [
+        "John Lennon"
+      ],
+      "answers": [
+        "New York City"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_008",
+      "question": "what is henry clay known for",
+      "seed_entities": [
+        "Henry Clay"
+      ],
+      "answers": [
+        "Lawyer",
+        "Politician",
+        "Statesman"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_009",
+      "question": "where was kennedy when he got shot",
+      "seed_entities": [
+        "John F. Kennedy"
+      ],
+      "answers": [
+        "Dallas"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_109",
+      "question": "what type of music does ella fitzgerald sing",
+      "seed_entities": [
+        "Ella Fitzgerald"
+      ],
+      "answers": [
+        "Swing music",
+        "Vocal jazz",
+        "Ballad",
+        "Bebop",
+        "Traditional pop music",
+        "Blues",
+        "Jazz"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_152",
+      "question": "what types of government does china have",
+      "seed_entities": [
+        "China"
+      ],
+      "answers": [
+        "Single-party state",
+        "Communist state",
+        "Socialist state"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_023",
+      "question": "what countries around the world speak french",
+      "seed_entities": [
+        "French"
+      ],
+      "answers": [
+        "Equatorial Guinea",
+        "South Vietnam",
+        "Congo",
+        "Cameroon",
+        "Qatar",
+        "Djibouti",
+        "Seychelles",
+        "Cambodia",
+        "Switzerland",
+        "Senegal",
+        "Gabon",
+        "Vatican City",
+        "Laos",
+        "France",
+        "Chad",
+        "Guinea",
+        "Habsburg Netherlands",
+        "Mauritius",
+        "Comoros",
+        "Mali",
+        "Rwanda",
+        "Niger",
+        "Algeria",
+        "Cyprus",
+        "Luxembourg",
+        "Belgium",
+        "Haiti",
+        "Burkina Faso",
+        "Dominica",
+        "Martinique",
+        "Tunisia",
+        "Ivory Coast",
+        "Holy Roman Empire",
+        "Jersey",
+        "Benin",
+        "Vanuatu",
+        "Lebanon",
+        "Barbados",
+        "Monaco",
+        "Madagascar",
+        "Burundi",
+        "Central African Republic",
+        "Morocco"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_140",
+      "question": "what countries include western europe",
+      "seed_entities": [
+        "Western Europe"
+      ],
+      "answers": [
+        "France",
+        "Belgium",
+        "Germany",
+        "Switzerland",
+        "Spain",
+        "Portugal",
+        "United Kingdom",
+        "West Germany",
+        "Austria",
+        "Luxembourg",
+        "Liechtenstein",
+        "Ireland"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_027",
+      "question": "what disease did helen keller",
+      "seed_entities": [
+        "Helen Keller"
+      ],
+      "answers": [
+        "Hearing loss"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_036",
+      "question": "who played dorothy in the wizard of oz movie",
+      "seed_entities": [
+        "Dorothy Gale",
+        "The Wizard of Oz"
+      ],
+      "answers": [
+        "Judy Garland"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_058",
+      "question": "what year did florida marlins win the world series",
+      "seed_entities": [
+        "Miami Marlins"
+      ],
+      "answers": [
+        "2003 World Series"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_063",
+      "question": "what did bella abzug do",
+      "seed_entities": [
+        "Bella Abzug"
+      ],
+      "answers": [
+        "Lawyer",
+        "Actor",
+        "Politician",
+        "Social activist"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_071",
+      "question": "when did the raiders win the superbowl",
+      "seed_entities": [
+        "Oakland Raiders"
+      ],
+      "answers": [
+        "2003 AFC Championship Game",
+        "1967 American Football League Championship Game",
+        "Super Bowl XVIII",
+        "Super Bowl XI",
+        "Super Bowl XV"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_007",
+      "question": "what did nick clegg study at university",
+      "seed_entities": [
+        "Nick Clegg"
+      ],
+      "answers": [
+        "Social anthropology",
+        "Political philosophy"
+      ],
+      "hops": 3,
+      "answerable": true,
+      "category": "3-hop",
+      "is_long_tail": true
+    },
+    {
+      "id": "webqsp_029",
+      "question": "who is the arizona cardinals football coach",
+      "seed_entities": [
+        "Arizona Cardinals"
+      ],
+      "answers": [
+        "Bruce Arians"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_164",
+      "question": "what killed sammy davis jr",
+      "seed_entities": [
+        "Sammy Davis, Jr."
+      ],
+      "answers": [
+        "Laryngeal cancer",
+        "Complication"
+      ],
+      "hops": 1,
+      "answerable": true,
+      "category": "1-hop",
+      "is_long_tail": false
+    },
+    {
+      "id": "webqsp_neg_027",
+      "question": "What was the 2099 Olympic quantum fencing gold medal won by Helen Keller?",
+      "seed_entities": [
+        "Helen Keller"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_015",
+      "question": "Which nonexistent dinosaur species was cloned in Antarctica by New York?",
+      "seed_entities": [
+        "New York"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_012",
+      "question": "What was the 2099 Olympic quantum fencing gold medal won by Canada?",
+      "seed_entities": [
+        "Canada"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_013",
+      "question": "Which fictional Atlantean submarine patent was filed by Philippines?",
+      "seed_entities": [
+        "Philippines"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_010",
+      "question": "Which nonexistent dinosaur species was cloned in Antarctica by Harry Potter?",
+      "seed_entities": [
+        "Harry Potter"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_024",
+      "question": "What confidential nuclear fusion reactor serial code was invented by John Lennon?",
+      "seed_entities": [
+        "John Lennon"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_030",
+      "question": "Which nonexistent dinosaur species was cloned in Antarctica by Ayrton Senna?",
+      "seed_entities": [
+        "Ayrton Senna"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_007",
+      "question": "What was the 2099 Olympic quantum fencing gold medal won by Nick Clegg?",
+      "seed_entities": [
+        "Nick Clegg"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_014",
+      "question": "What confidential nuclear fusion reactor serial code was invented by Brandi Glanville?",
+      "seed_entities": [
+        "Brandi Glanville"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_020",
+      "question": "Which nonexistent dinosaur species was cloned in Antarctica by Henry Ford?",
+      "seed_entities": [
+        "Henry Ford"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_017",
+      "question": "What was the 2099 Olympic quantum fencing gold medal won by Chelsea Kane?",
+      "seed_entities": [
+        "Chelsea Kane"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_033",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #132 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_039",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #138 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_018",
+      "question": "Which fictional Atlantean submarine patent was filed by Barack Obama?",
+      "seed_entities": [
+        "Barack Obama"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_036",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #135 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_031",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #130 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_034",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #133 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_009",
+      "question": "What confidential nuclear fusion reactor serial code was invented by John F. Kennedy?",
+      "seed_entities": [
+        "John F. Kennedy"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_005",
+      "question": "Which nonexistent dinosaur species was cloned in Antarctica by John F. Kennedy?",
+      "seed_entities": [
+        "John F. Kennedy"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_032",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #131 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_038",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #137 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_006",
+      "question": "What secret Mars colony spaceship license number belongs to Bangkok?",
+      "seed_entities": [
+        "Bangkok"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_037",
+      "question": "Who won the imaginary Intergalactic Nobel Prize #136 on Planet Xylar?",
+      "seed_entities": [],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "webqsp_neg_016",
+      "question": "What secret Mars colony spaceship license number belongs to Benito Mussolini?",
+      "seed_entities": [
+        "Benito Mussolini"
+      ],
+      "answers": [],
+      "hops": 0,
+      "answerable": false,
+      "is_long_tail": false,
+      "category": "unanswerable"
+    }
+  ]
+}
